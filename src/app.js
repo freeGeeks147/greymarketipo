@@ -1,0 +1,120 @@
+/* Refreshes date-based views and runs the calculators. Pages still work without it. */
+(function () {
+  'use strict';
+  var L = window.IPO, D = window.IPO_DATA, base = document.body.getAttribute('data-base');
+  if (!L || !D) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var IN = D.ipos.filter(function (i) { return i.market === 'IN'; });
+  function bySlug(s) { return D.ipos.filter(function (i) { return i.slug === s; })[0]; }
+
+  function refresh() {
+    var now = L.nowIST();
+    var key = function (i) { return L.status(i, now).key; };
+    var views = {
+      timeline: function () { return L.timeline(IN, now, base); },
+      home: function () { return L.groups(IN.filter(function (i) { return key(i) === 'open' || key(i) === 'soon'; }), now, base); },
+      main: function () { return L.groups(IN.filter(function (i) { return i.board === 'Mainboard'; }), now, base); },
+      sme: function () { return L.groups(IN.filter(function (i) { return i.board === 'SME'; }), now, base); },
+      unlocks: function () { return L.unlockTable(D.ipos, now, base); }
+    };
+    document.querySelectorAll('[data-view]').forEach(function (el) {
+      var html = views[el.getAttribute('data-view')]();
+      if (el._html !== html) { el.innerHTML = html; el._html = html; }
+    });
+    document.querySelectorAll('[data-badge]').forEach(function (el) { el.innerHTML = L.badge(bySlug(el.getAttribute('data-badge')), now); });
+  }
+  refresh();
+  setInterval(refresh, 60000);
+
+  /* checklist */
+  var cl = document.querySelector('[data-checklist]');
+  if (cl) {
+    var ck = 'check:' + cl.getAttribute('data-checklist'), saved = {};
+    try { saved = JSON.parse(localStorage.getItem(ck)) || {}; } catch (e) { /* storage off */ }
+    var boxes = cl.querySelectorAll('input'), note = cl.querySelector('textarea');
+    boxes.forEach(function (b) { b.checked = (saved.done || []).indexOf(b.dataset.k) >= 0; });
+    note.value = saved.note || '';
+    cl.addEventListener('input', function () {
+      var done = [].filter.call(boxes, function (b) { return b.checked; }).map(function (b) { return b.dataset.k; });
+      try { localStorage.setItem(ck, JSON.stringify({ done: done, note: note.value })); } catch (e) { /* storage off */ }
+    });
+  }
+
+  function val(id) { return Math.max(0, parseFloat($(id).value) || 0); }
+  function rows(list) { return '<dl>' + list.map(function (r) { return '<div><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>'; }).join('') + '</dl>'; }
+  function big(label, v) { return '<p>' + label + '</p><p class="big">' + v + '</p>'; }
+  function p100(x) { return (x * 100 >= 10 || x === 0 ? (x * 100).toFixed(0) : (x * 100).toFixed(1)) + '%'; }
+
+  var calcs = {
+    odds: function () {
+      var t = val('times'), n = Math.max(1, Math.min(20, Math.round(val('pans')) || 1)), r = L.odds(t, n);
+      return big(n > 1 ? 'Chance that at least one of you gets a lot' : 'Chance of getting a lot', p100(r.any)) +
+        rows([['Chance for each application', t > 1 ? '1 in ' + L.num(t, 1) : 'Everyone gets shares'], ['Similar IPOs to try for an even chance of one lot, with one application', L.num(r.triesForHalf, 0)]]);
+    },
+    profit: function () {
+      var o = { issue: val('issue'), qty: val('qty'), sell: val('sell'), fees: val('fees') };
+      if (!o.issue || !o.qty) return '<p>Enter the issue price and number of shares.</p>';
+      var r = L.profit(o);
+      return big(r.net >= 0 ? 'You keep a profit of' : 'You lose', L.inr(Math.abs(r.net))) +
+        rows([['You paid', L.inr(r.buy)], ['Sale amount', L.inr(r.sell)], ['Transaction tax and charges', L.inr(r.costs)], ['Tax on the gain', L.inr(r.tax)], ['Price at which you break even', L.inr(r.breakeven, 2)]]);
+    },
+    us: function () {
+      var o = { amount: val('amount'), sent: val('sent'), rate: val('rate'), markup: val('markup'), fee: val('fee'), offer: val('offer'), opening: val('opening') };
+      if (!o.rate) return '<p>Enter the rupee rate for one dollar.</p>';
+      var r = L.usCost(o);
+      return big('Money you need ready', L.inr(r.needed)) +
+        rows([['Of which tax collected at source, claimable later', L.inr(r.tcs)], ['Lost to transfer fee and currency markup', L.inr(r.lost)], ['Dollars that reach your broker', '$' + r.usd.toFixed(2)], ['Shares at the offer price', L.num(r.atOffer)], ['Shares at the price you expect to pay', L.num(r.atOpen)]]);
+    },
+    planner: function () {
+      var cash = val('cash'), when = $('when').value, picks = [];
+      document.querySelectorAll('.pick').forEach(function (el) {
+        var i = bySlug(el.getAttribute('data-slug')), c = Math.round(parseFloat(el.querySelector('[type=number]').value) || 0);
+        if (!el.querySelector('[type=checkbox]').checked || c < 1) return;
+        var b = L.blockDates(i, when, D.holidays);
+        picks.push({ amount: L.minAmount(i) * c, from: b.from, release: b.release });
+      });
+      if (!picks.length) return '<p>Tick an IPO to see your money by day.</p>';
+      var r = L.plan(picks, cash), top = Math.max(r.peak, cash) || 1;
+      return big(r.short ? 'You are short by' : 'Your cash covers it. Most blocked at once', L.inr(r.short || r.peak)) +
+        '<div class="bars" role="img" aria-label="Money blocked on each day. The table below has the same figures.">' + r.days.map(function (d) {
+          return '<i style="height:' + (d.blocked / top * 100) + '%" title="' + L.fmt(d.day, 'dow') + ': ' + L.inr(d.blocked) + ' blocked"></i>';
+        }).join('') + '<div class="cash" style="bottom:' + (cash / top * 100) + '%"><span>Your cash</span></div></div><div class="ends"><span>' + L.fmt(r.days[0].day) + '</span><span>' + L.fmt(r.days[r.days.length - 1].day) + '</span></div>' +
+        rows(r.days.filter(function (d, k) { return !k || d.blocked !== r.days[k - 1].blocked; }).map(function (d) {
+          return ['From ' + L.fmt(d.day, 'dow'), L.inr(d.blocked) + ' blocked' + (d.over ? ', more than you have' : '')];
+        }));
+    }
+  };
+  var form = document.querySelector('[data-calc]');
+  if (form) {
+    var kind = form.getAttribute('data-calc');
+    if (kind === 'planner') {
+      var now = L.nowIST();
+      var can = IN.filter(function (i) { var k = L.status(i, now).key; return L.minAmount(i) && (k === 'open' || k === 'soon'); });
+      $('picks').innerHTML = can.map(function (i, k) {
+        return '<div class="pick" data-slug="' + i.slug + '"><input type="checkbox" id="p' + k + '"><label for="p' + k + '"><b>' + L.esc(i.name) + '</b><small>' + L.inr(L.minAmount(i)) + ' each, closes ' + L.fmt(i.close) + '</small></label><input type="number" min="1" max="20" value="1" aria-label="Applications for ' + L.esc(i.name) + '"></div>';
+      }).join('') || '<p>No IPO with a confirmed lot size is open or coming up.</p>';
+    }
+    if (kind === 'odds') { var q = parseFloat(new URLSearchParams(location.search).get('times')); if (q > 0) $('times').value = q; }
+    var run = function () { $('out').innerHTML = calcs[kind](); };
+    form.addEventListener('input', function (e) {
+      if (e.target.id === 'pick') { var i = bySlug(e.target.value); if (i) { $('offer').value = i.high; $('opening').value = i.listPrice; } }
+      run();
+    });
+    run();
+  }
+
+  /* compare */
+  if ($('cmp')) {
+    var order = IN.filter(function (i) { return i.listPrice == null; });
+    $('cmp-pick').innerHTML = [0, 1, 2].map(function (n) {
+      return '<label class="field"><span>IPO ' + (n + 1) + '</span><select><option value="">None</option>' + order.map(function (i, k) { return '<option value="' + i.slug + '"' + (k === n ? ' selected' : '') + '>' + L.esc(i.name) + '</option>'; }).join('') + '</select></label>';
+    }).join('');
+    var draw = function () {
+      var list = [].map.call($('cmp-pick').querySelectorAll('select'), function (s) { return bySlug(s.value); }).filter(Boolean), nw = L.nowIST();
+      var f = [['Status', function (i) { return L.badge(i, nw); }], ['Type', function (i) { return i.board; }], ['Bidding', function (i) { return L.fmt(i.open) + ' to ' + L.fmt(i.close); }], ['Allotment', function (i) { return L.fmt(i.allotment); }], ['Listing', function (i) { return L.fmt(i.listing); }], ['Price band', L.band], ['Smallest bid', function (i) { var m = L.minAmount(i); return m ? L.inr(m) : 'Not confirmed'; }], ['Issue size', L.size], ['Goes to the company', function (i) { return i.fresh == null ? 'Not confirmed' : Math.round(i.fresh / (i.fresh + i.ofs) * 100) + '%'; }]];
+      $('cmp').innerHTML = list.length ? '<div class="scroll"><table><thead><tr><th></th>' + list.map(function (i) { return '<th><a href="' + base + 'ipo/' + i.slug + '/">' + L.esc(i.name) + '</a></th>'; }).join('') + '</tr></thead><tbody>' + f.map(function (r) { return '<tr><th scope="row">' + r[0] + '</th>' + list.map(function (i) { return '<td>' + r[1](i) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' : '<p>Choose at least one IPO.</p>';
+    };
+    $('cmp-pick').addEventListener('input', draw);
+    draw();
+  }
+})();

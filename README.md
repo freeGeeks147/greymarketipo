@@ -1,0 +1,59 @@
+# GreyMarketIPO
+
+A static website that tracks Indian and US IPOs. No server, no database, nothing to install except Node.js.
+
+The owner is not registered with SEBI, so the site shows facts with sources. It has no ratings, no
+recommendations, no listing predictions and no grey market premium. `src/validate.js` checks the data for
+these and stops the build if it finds any.
+
+## Update the IPOs
+
+Edit `data/ipos.json`, then:
+
+```
+node --test        # checks the maths and the data rules
+node build.js      # rebuilds site/
+npm run serve      # look at it on http://localhost:8000
+```
+
+- Amounts are in ₹ crore for India and $ million for the US. Dates are `YYYY-MM-DD`.
+- Use `null` for anything not confirmed. The site then says "Not confirmed".
+- Open / closed / listed status is worked out from the dates, in India time.
+- An IPO counts as listed only once `listPrice` is filled in.
+- Update `holidays` in `site.config.json` when exchanges publish the new year's list.
+
+`.github/ipo-agent.md` has instructions for a scheduled Claude session that does this daily.
+
+## Go live on GitHub Pages
+
+1. Push to `main`.
+2. Settings → Pages → Source: **GitHub Actions**. The workflow tests, builds and deploys.
+3. Custom domain: put `https://yourdomain.com` in `baseUrl` in `site.config.json` and push. Then enter the
+   domain in Settings → Pages → Custom domain, and set these DNS records at the registrar:
+
+   | Type | Name | Value |
+   | --- | --- | --- |
+   | A | `@` | `185.199.108.153` |
+   | A | `@` | `185.199.109.153` |
+   | A | `@` | `185.199.110.153` |
+   | A | `@` | `185.199.111.153` |
+   | CNAME | `www` | `<github-username>.github.io` |
+
+4. When the DNS check passes, tick **Enforce HTTPS**.
+5. Submit `sitemap.xml` in Google Search Console.
+
+Optional in `site.config.json`: `contactEmail` (adds a contact page; the address will be public),
+`adsenseClient`, `googleSiteVerification`.
+
+## Files
+
+```
+data/ipos.json      the IPOs
+src/lib.js          dates, status, calculators, timeline (browser, build and tests)
+src/pages.js        page text
+src/layout.js       header, footer, disclaimer
+src/app.js          browser behaviour
+src/style.css       design
+src/validate.js     data rules
+site/               the finished website (generated)
+```

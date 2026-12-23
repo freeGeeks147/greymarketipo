@@ -1,0 +1,62 @@
+'use strict';
+const test = require('node:test');
+const assert = require('node:assert');
+const L = require('../src/lib.js');
+const { validate } = require('../src/validate.js');
+const data = require('../data/ipos.json');
+const H = ['2026-12-25'];
+const near = (a, b, e = 0.01) => assert.ok(Math.abs(a - b) < e, `${a} vs ${b}`);
+
+test('published data passes the rules', () => assert.deepStrictEqual(validate(data), []));
+test('rules reject grey market figures, opinions and single sources', () => {
+  const base = data.ipos[0];
+  const bad = (x) => validate({ ipos: [{ ...base, ...x }], listed: [] }).length;
+  assert.equal(bad({}), 0);
+  assert.ok(bad({ gmp: 15 }));
+  assert.ok(bad({ notes: ['GMP is ₹15'] }));
+  assert.ok(bad({ notes: ['You should apply'] }));
+  assert.ok(bad({ sources: base.sources.slice(0, 1) }));
+  assert.ok(bad({ listing: '2026-12-01' }));
+});
+test('IST clock and working days', () => {
+  assert.deepStrictEqual(L.nowIST(new Date('2026-12-23T20:00:00Z')), { day: '2026-12-24', min: 90 });
+  assert.equal(L.addWorking('2026-12-24', 1, H), '2026-12-28');
+});
+test('status follows the dates', () => {
+  const i = { market: 'IN', open: '2026-12-22', close: '2026-12-24', allotment: '2026-12-28', listing: '2026-12-30' };
+  const s = (day, min = 720) => L.status(i, { day, min }).key + ':' + L.status(i, { day, min }).label;
+  assert.equal(s('2026-12-21'), 'soon:Opens 22 Dec');
+  assert.equal(s('2026-12-22', 500), 'soon:Opens 22 Dec');
+  assert.equal(s('2026-12-23'), 'open:Open');
+  assert.equal(s('2026-12-24'), 'open:Last day');
+  assert.equal(s('2026-12-24', 1030), 'wait:Closed');
+  assert.equal(s('2026-12-28'), 'wait:Allotment today');
+  assert.equal(s('2026-12-30'), 'wait:Listing due');
+});
+test('allotment odds', () => {
+  near(L.odds(25, 1).each, 0.04, 1e-9);
+  near(L.odds(25, 4).any, 1 - 0.96 ** 4, 1e-9);
+  assert.equal(L.odds(0.7, 2).any, 1);
+});
+test('blocked money overlaps and releases', () => {
+  const ipo = data.ipos.find((x) => x.slug === 'supreet-chemicals');
+  assert.deepStrictEqual(L.blockDates(ipo, 'last', H), { from: '2026-12-24', release: '2026-12-29' });
+  const p = L.plan([{ amount: 100, from: '2026-12-24', release: '2026-12-29' }, { amount: 50, from: '2026-12-28', release: '2027-01-01' }], 120);
+  assert.equal(p.peak, 150);
+  assert.equal(p.short, 30);
+  assert.equal(p.days.find((d) => d.day === '2026-12-29').blocked, 50);
+});
+test('listing sale: costs, tax and break-even', () => {
+  const o = { qty: 100, issue: 100, sell: 120, fees: 36 };
+  const r = L.profit(o);
+  near(r.costs, 48); near(r.tax, (2000 - 36) * 0.208); near(r.net, 2000 - 48 - r.tax);
+  near(L.profit({ ...o, sell: r.breakeven }).net, 0, 0.001);
+  assert.equal(L.profit({ ...o, sell: 90 }).tax, 0);
+});
+test('US cost: TCS only above ₹10 lakh', () => {
+  const o = { amount: 1500000, sent: 0, fee: 0, rate: 90, markup: 0, offer: 83, opening: 111.5 };
+  assert.equal(L.usCost(o).tcs, 100000);
+  assert.equal(L.usCost({ ...o, amount: 200000, sent: 900000 }).tcs, 20000);
+  assert.equal(L.usCost({ ...o, amount: 200000, sent: 1200000 }).tcs, 40000);
+  assert.equal(L.usCost({ ...o, amount: 200000 }).tcs, 0);
+});
