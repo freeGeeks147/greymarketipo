@@ -2,28 +2,28 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//GreyMarketIPO//IPO dates//EN
 BEGIN:VEVENT
-UID:krishna-buildspace-0@aprakhar801-sudo.github.io
+UID:krishna-buildspace-0@freegeeks147.github.io
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Krishna Buildspace IPO opens
 END:VEVENT
 BEGIN:VEVENT
-UID:krishna-buildspace-1@aprakhar801-sudo.github.io
+UID:krishna-buildspace-1@freegeeks147.github.io
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Krishna Buildspace IPO last day to bid\, by 5 pm
 END:VEVENT
 BEGIN:VEVENT
-UID:krishna-buildspace-2@aprakhar801-sudo.github.io
+UID:krishna-buildspace-2@freegeeks147.github.io
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Krishna Buildspace IPO allotment expected
 END:VEVENT
 BEGIN:VEVENT
-UID:krishna-buildspace-3@aprakhar801-sudo.github.io
+UID:krishna-buildspace-3@freegeeks147.github.io
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
