@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-24",
   "ipos": [
     {
       "slug": "supreet-chemicals",
@@ -40,8 +40,19 @@
         {
           "name": "SEBI-hosted document",
           "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Supreet%20Chemicals%20Limited_AP_p.pdf"
+        },
+        {
+          "name": "IPO Market",
+          "url": "https://www.ipomarket.in/ipo/supreet-chemicals-ipo"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 18.41,
+        "nii": 118.34,
+        "qib": 27.38,
+        "total": 42.39,
+        "asOf": "24 December 2026, at close"
+      }
     },
     {
       "slug": "krishna-buildspace",
@@ -77,8 +88,19 @@
         {
           "name": "Paytm Money",
           "url": "https://www.paytmmoney.com/blog/krishna-buildspace-ipo/"
+        },
+        {
+          "name": "IPO Market",
+          "url": "https://www.ipomarket.in/ipo/krishna-buildspace-ipo"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 7.44,
+        "nii": 9.98,
+        "qib": 1.9,
+        "total": 6.4,
+        "asOf": "24 December 2026, at close"
+      }
     },
     {
       "slug": "sagar-defence-engineering",
@@ -116,8 +138,19 @@
         {
           "name": "Zee Business",
           "url": "https://www.zeebiz.com/markets/ipo/news-sagar-defence-engineering-ipo-rs-3409-crore-issue-opens-check-price-band-lot-size-and-more-407461"
+        },
+        {
+          "name": "IPO Market",
+          "url": "https://www.ipomarket.in/ipo/sagar-defence-engineering-ipo"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 2.76,
+        "nii": 1.72,
+        "qib": 1.4,
+        "total": 1.73,
+        "asOf": "24 December 2026, at close"
+      }
     },
     {
       "slug": "maharaja-polyfab",
@@ -136,14 +169,17 @@
       "ofs": null,
       "open": "2026-12-22",
       "close": "2026-12-24",
-      "allotment": null,
+      "allotment": "2026-12-28",
       "listing": null,
       "registrar": "",
       "leads": "",
       "notes": [
-        "Fixed price issue."
+        "Fixed price issue.",
+        "Bids came to 1.31 times the shares on offer in total, and 1.84 times for retail, when bidding closed on 24 December."
       ],
-      "check": [],
+      "check": [
+        "The allotment date and the bid figures come from one source."
+      ],
       "sources": [
         {
           "name": "IPO Ji",
@@ -210,14 +246,12 @@
       "close": "2026-12-23",
       "allotment": "2026-12-24",
       "listing": "2026-12-29",
-      "registrar": "",
+      "registrar": "Skyline Financial Services",
       "leads": "Arihant Capital Markets",
       "notes": [
         "The company withdrew an earlier IPO filing in May 2025."
       ],
-      "check": [
-        "We have not confirmed the registrar yet."
-      ],
+      "check": [],
       "sources": [
         {
           "name": "IPO Market",
@@ -227,7 +261,14 @@
           "name": "Chittorgarh",
           "url": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 4.42,
+        "nii": 2.99,
+        "qib": 4.35,
+        "total": 3.92,
+        "asOf": "23 December 2026, at close"
+      }
     },
     {
       "slug": "oswal-cables",
@@ -543,6 +584,71 @@
       ]
     },
     {
+      "slug": "artios-pharma",
+      "name": "Artios Pharma",
+      "market": "US",
+      "board": "US",
+      "exchange": "Nasdaq",
+      "ticker": "DDR",
+      "business": "UK company developing cancer medicines. It has no product sales yet.",
+      "currency": "USD",
+      "low": null,
+      "high": null,
+      "size": null,
+      "stage": "filed",
+      "notes": [
+        "Filed its F-1 on 18 December 2026 and wants to raise up to $100 million.",
+        "The filing warns of material uncertainty about whether it can keep operating without new money."
+      ],
+      "check": [
+        "No price range or listing date has been set."
+      ],
+      "sources": [
+        {
+          "name": "Renaissance Capital",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/123186/uk-based-cancer-biotech-artios-pharma-files-for-a-100-million-us-ipo"
+        },
+        {
+          "name": "Fierce Biotech",
+          "url": "https://www.fiercebiotech.com/biotech/big-pharma-backed-artios-diagonal-round-year-unveiling-ipo-ambitions"
+        }
+      ]
+    },
+    {
+      "slug": "diagonal-therapeutics",
+      "name": "Diagonal Therapeutics",
+      "market": "US",
+      "board": "US",
+      "exchange": "Nasdaq",
+      "ticker": "DIAG",
+      "business": "US company developing medicines for blood vessel diseases. It has no revenue yet.",
+      "currency": "USD",
+      "low": null,
+      "high": null,
+      "size": null,
+      "stage": "filed",
+      "notes": [
+        "Filed its S-1 on 18 December 2026 and wants to raise up to $100 million."
+      ],
+      "check": [
+        "No price range or listing date has been set."
+      ],
+      "sources": [
+        {
+          "name": "SEC EDGAR, S-1",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002153984/000119312526503343/na-20261218.htm"
+        },
+        {
+          "name": "Renaissance Capital",
+          "url": "https://renaissancecapital.com/IPO-Center/News/123189/vascular-diseases-biotech-diagonal-therapeutics-files-for-a-100-million-ipo"
+        },
+        {
+          "name": "Fierce Biotech",
+          "url": "https://www.fiercebiotech.com/biotech/big-pharma-backed-artios-diagonal-round-year-unveiling-ipo-ambitions"
+        }
+      ]
+    },
+    {
       "slug": "lis-technologies",
       "name": "LIS Technologies",
       "market": "US",
@@ -680,6 +786,48 @@
     }
   ],
   "listed": [
+    {
+      "name": "Carlsberg India",
+      "date": "2026-12-24",
+      "issue": 425,
+      "list": 509,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "APPL Containers",
+      "date": "2026-12-24",
+      "issue": 819,
+      "list": 850,
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
+      }
+    },
+    {
+      "name": "Ujin Pharma",
+      "date": "2026-12-24",
+      "issue": 153,
+      "list": 166,
+      "other": 165.05,
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
+      }
+    },
+    {
+      "name": "Hotel Polo Towers",
+      "date": "2026-12-24",
+      "issue": 268,
+      "list": 240,
+      "other": 241,
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
+      }
+    },
     {
       "name": "Svatantra Microfin",
       "date": "2026-12-23",
