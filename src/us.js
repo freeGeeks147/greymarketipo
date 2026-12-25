@@ -13,6 +13,8 @@ const GROUPS = {
   shop: ['shops-and-brands', 'Shops and brands', 'Names you could walk into, ride or drink.'],
   prop: ['property', 'Property', 'Trusts that own buildings and pay out most of the rent.']
 };
+/* how people search for each group */
+const SEARCH = { ai: 'AI and software', bio: 'Biotech', health: 'Medical device and healthcare', space: 'Space and defence', energy: 'Energy and nuclear', build: 'Data centre and industrial', mine: 'Mining', bank: 'Fintech, bank and insurance', shop: 'Consumer and retail', prop: 'Property and REIT' };
 const CUR = { JPY: 'yen', KRW: 'won', CNY: 'yuan', BRL: 'reais', AUD: 'Australian dollars', EUR: 'euros' };
 const unit = (max) => (max >= 1e7 ? [1e6, 'trillion'] : max >= 1e4 ? [1e3, 'billion'] : [1, 'million']);
 const usd = (m) => (m == null ? null : m >= 1e6 ? `$${(m / 1e6).toFixed(2)} trillion` : m >= 1000 ? `$${(m / 1000).toFixed(m >= 1e5 ? 0 : 1)} billion` : `$${L.num(m, m < 10 ? 1 : 0)} million`);
@@ -35,4 +37,4 @@ module.exports = function load(us, text, ipos) {
   const groups = Object.entries(GROUPS).map(([k, [slug, name, blurb]]) => { const l = list.filter((r) => r.g === k); return { k, slug, name, blurb, list: l, ...stat(l) }; });
   return { list, by, unlocks, stats, groups, group: Object.fromEntries(groups.map((g) => [g.k, g])), asOf: us.asOf, source: us.source, year: us.year, raw: us };
 };
-Object.assign(module.exports, { GROUPS, CUR, unit, usd, mid });
+Object.assign(module.exports, { GROUPS, SEARCH, CUR, unit, usd, mid });

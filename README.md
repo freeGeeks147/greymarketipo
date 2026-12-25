@@ -70,6 +70,11 @@ site/               the finished website (generated)
 - `data/listing-stats.json`: counts of how IPOs opened.
 - `src/guides.js`: guides and glossary. `src/registrars.json`: allotment status links.
 
+## Logo and search results
+
+- The logo is `static/favicon.svg`. After changing it or the site name, run `node scripts/brand-images.js` (needs Playwright) to redraw the PNG files and the share image.
+- `src/seo.js` picks titles of 60 characters or fewer and descriptions of 158 or fewer, and writes the structured data for search engines.
+
 ## Comments
 
 Put your Disqus short name in `disqusShortname` in `site.config.json` and run `node build.js`. Empty means no comment box.

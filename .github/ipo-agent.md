@@ -41,7 +41,10 @@ The US is the main focus of the site. Do this as well as the steps above.
 6. Rewrite `us` in `data/briefing.json`: it is the lead story on the front page. `{count}`, `{below}`, `{above}`,
    `{halved}`, `{doubled}` and `{median}` are filled in from the data. Say something a table cannot.
 7. SpaceX, Anthropic, LIS Technologies and companies still waiting to list also have entries in `data/ipos.json` and `data/companies.json`. Keep both in step.
-8. In January 2027 the year in `scripts/us-update.js` stays 2026 until there are about 20 new listings. Ask the owner before changing it.
+8. `data/us-lockups.json` holds the step-by-step lock-up schedules (Anthropic, SpaceX). When a company announces a results date,
+   or a step passes, correct the rows and `points`, and set `checked`. A step with no fixed date uses `when` and `after`.
+   Add a company only if it frees shares in several steps and two sources agree.
+9. In January 2027 the year in `scripts/us-update.js` stays 2026 until there are about 20 new listings. Ask the owner before changing it.
 
 ## Rules
 

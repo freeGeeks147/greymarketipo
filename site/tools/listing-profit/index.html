@@ -1,35 +1,45 @@
 <!doctype html>
-<html lang="en-IN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IPO listing profit calculator after tax and charges</title>
+<title>IPO profit calculator: after tax and charges</title>
 <meta name="description" content="Work out what is left after tax and charges if you sell IPO shares, and the price at which you break even.">
 <link rel="canonical" href="https://usipotracker.com/tools/listing-profit/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="IPO listing profit calculator after tax and charges">
+<meta property="og:title" content="IPO profit calculator: after tax and charges">
 <meta property="og:description" content="Work out what is left after tax and charges if you sell IPO shares, and the price at which you break even.">
 <meta property="og:url" content="https://usipotracker.com/tools/listing-profit/">
 <meta property="og:site_name" content="US IPO Tracker">
+<meta property="og:image" content="https://usipotracker.com/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="US IPO Tracker logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6647">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=5fd89b6b">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css?v=90ef594d">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://usipotracker.com/#org","name":"US IPO Tracker","url":"https://usipotracker.com/","logo":{"@type":"ImageObject","url":"https://usipotracker.com/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://usipotracker.com/#site","name":"US IPO Tracker","alternateName":"USIPOTracker","url":"https://usipotracker.com/","publisher":{"@id":"https://usipotracker.com/#org"},"inLanguage":"en"},{"@type":"WebApplication","@id":"https://usipotracker.com/tools/listing-profit/#page","url":"https://usipotracker.com/tools/listing-profit/","name":"IPO profit calculator: after tax and charges","description":"Work out what is left after tax and charges if you sell IPO shares, and the price at which you break even.","inLanguage":"en","isPartOf":{"@id":"https://usipotracker.com/#site"},"applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":0,"priceCurrency":"INR"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://usipotracker.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://usipotracker.com/tools/"},{"@type":"ListItem","position":3,"name":"IPO profit calculator","item":"https://usipotracker.com/tools/listing-profit/"}]}]}</script>
 </head>
 <body data-base="../../">
 <a class="skip" href="#main">Skip to content</a>
 <div class="notice"><div class="wrap">We are not registered with SEBI. This site shows facts, not advice on what to buy. <a href="../../disclaimer/">Read the disclaimer</a></div></div>
-<header class="top"><div class="wrap"><a class="brand" href="../../">US IPO Tracker<i></i></a>
+<header class="top"><div class="wrap"><a class="brand" href="../../"><svg aria-hidden="true" width="30" height="30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0b6647"/><path fill="#fff" d="M18.6 5.4h8v3.6h-8zM18.6 11.6h4.6v3.6h-4.6zM5.2 18.9h15.4v3.6H5.2zM5.2 24.4h21.4V28H5.2z"/><polygon fill="#ffb224" points="10.40,4.70 12.05,8.73 16.39,9.05 13.06,11.87 14.10,16.10 10.40,13.80 6.70,16.10 7.74,11.87 4.41,9.05 8.75,8.73"/></svg><span>US IPO <span>Tracker</span></span></a>
 <nav class="main" aria-label="Main"><a href="../../us/">US IPOs</a><a href="../../india/">India IPOs</a><a href="../../guides/">Guides</a><a href="../../tools/" aria-current="page">Calculators</a></nav>
 <form class="find" role="search" action="../../us/listed/" hidden><input type="search" aria-label="Find a company" placeholder="Find a company or ticker" autocomplete="off"><ul hidden></ul></form></div>
 </header>
 <main id="main" class="wrap">
-<p class="crumb"><a href="../../tools/">Calculators</a></p><h1>Profit after tax and charges</h1><p class="lead">Try any selling price, including one below the issue price.</p>
+<p class="crumb"><a href="../../tools/">Calculators</a></p><h1>IPO profit after tax and charges</h1><p class="lead">Try any selling price, including one below the issue price.</p>
 <div class="calc" data-calc="profit"><div class="panel"><label class="field"><span>Issue price (₹)</span><input id="issue" type="number" inputmode="decimal" min="0" step="any" value="106" ></label><label class="field"><span>Shares allotted</span><input id="qty" type="number" inputmode="decimal" min="0" step="any" value="141" ></label><label class="field"><span>Selling price (₹)</span><input id="sell" type="number" inputmode="decimal" min="0" step="any" value="100" ><small>Your own figure. We do not predict listing prices.</small></label><label class="field"><span>Broker and demat charges for the sale (₹)</span><input id="fees" type="number" inputmode="decimal" min="0" step="any" value="40" ><small>See your broker's charges list.</small></label></div><div class="panel out" aria-live="polite" id="out"></div></div>
 <h2>How we count</h2><p>For Indian shares sold on the exchange within 12 months: securities transaction tax of 0.1% of the sale, and 20% tax plus 4% cess on the gain. We leave out surcharge, small exchange fees and losses you can set off. If you hold for more than 12 months, the rate is 12.5% on gains above ₹1.25 lakh a year.</p>
 </main>
-<footer><div class="wrap"><nav aria-label="Footer"><a href="../../about/">About and sources</a><a href="../../disclaimer/">Disclaimer</a><a href="../../privacy/">Privacy</a><a href="../../us/listed/">US listings</a><a href="../../us/lockups/">US lock-ups</a><a href="../../india/">India IPOs</a><a href="../../guides/glossary/">Glossary</a></nav>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="../../about/">About and sources</a><a href="../../disclaimer/">Disclaimer</a><a href="../../privacy/">Privacy</a><a href="../../us/listed/">US listings</a><a href="../../us/lockups/">US lock-ups</a><a href="../../us/pipeline/">Upcoming US IPOs</a><a href="../../india/">India IPOs</a><a href="../../allotment/">IPO allotment</a><a href="../../guides/glossary/">Glossary</a></nav>
 <p>US IPO Tracker is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with any government, SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
-<script src="../../assets/lib.js?v=5fd89b6b"></script>
-<script src="../../assets/data.js?v=5fd89b6b"></script>
-<script src="../../assets/app.js?v=5fd89b6b"></script>
+<script src="../../assets/lib.js?v=90ef594d"></script>
+<script src="../../assets/data.js?v=90ef594d"></script>
+<script src="../../assets/app.js?v=90ef594d"></script>
 </body>
 </html>

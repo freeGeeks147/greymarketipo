@@ -7,7 +7,7 @@ const { esc, pct } = L;
 const go = (b, r) => `<a href="${b}ipo/${r.slug}/">${esc(r.n)}</a>`;
 
 module.exports = [
-  { us: true, path: 'guides/us-first-day/', name: 'Offer price, first trade, first close', blurb: 'Why the price in the news is not the price you pay.', title: 'US IPO first day explained: offer price, first trade and first close',
+  { us: true, path: 'guides/us-first-day/', name: 'Offer price, first trade, first close', blurb: 'Why the price in the news is not the price you pay.', title: 'US IPO first day: offer price, first trade, first close',
     desc: 'The difference between a US IPO\'s offer price, first trade and first close, with real examples from 2026.',
     body: (b, x) => {
       const l = x.us.list.filter((r) => r.first && r.day1 && !r.unusual).sort((p, q) => q.first / q.offer - p.first / p.offer), up = l.filter((r) => r.first > r.offer), under = up.filter((r) => r.last < r.first), c = x.us.by.CBRS;
@@ -19,6 +19,18 @@ module.exports = [
 ${table(['Company', 'Offer', 'First trade', 'First close', 'Latest', 'Since first trade'], l.map((r) => [go(b, r), usd(r.offer), usd(r.first), usd(r.day1), usd(r.last), chg((r.last / r.first - 1) * 100)]))}
 <p><small>These are larger, better-known listings, not a random sample.</small></p>
 <h2>What it means from India</h2><p>Your order goes in at the first trade or later. A "market" order takes whatever price is there, which can move by several dollars in seconds. A "limit" order names the most you will pay. If the price never comes down to it, you simply do not buy.</p><p><a href="${b}tools/us-ipo-cost/">Work out the full cost in rupees</a></p>`;
+    } },
+  { us: true, path: 'guides/us-ipo-gmp/', name: 'Do US IPOs have a GMP or a lot size?', blurb: 'Two Indian ideas that do not carry over.', title: 'US IPO GMP and lot size: do they exist?',
+    desc: 'US IPOs have no GMP like Indian ones and no fixed lot size. What Americans mean by grey market, what to look at instead, and the smallest order.',
+    body: (b, x) => {
+      const a = x.us.by.ANT, s = x.us.by.SPCX, f = (r) => r.first || (r.ipo && r.ipo.listPrice);
+      return `<p class="lead">No. A US IPO has no grey market premium of the Indian kind, and no fixed lot size either.</p>
+<h2>Why there is no GMP</h2><p>In India there are several days between bidding and listing. Private dealers use that gap to trade applications and shares that have not been allotted yet, and the extra price they quote is called GMP.</p><p>In the US the gap is about one night. Banks set the price in the evening, hand out the shares, and trading starts the next day. There is little time for a private market to form. Anyone showing you a "US IPO GMP" is not quoting an exchange, and there is no official figure to check it against.</p><p>Some websites do let people trade stakes in private companies, or bets on them, before they list. Those are separate products. They are not the IPO shares.</p>
+<h2>"Grey market" means something else in America</h2><p>There, the words usually describe shares that trade outside the exchanges with no broker publishing a price. It has nothing to do with a new listing.</p>
+<h2>What you can look at instead</h2><ul><li><b>The price range.</b> The company files a range, then a final price. ${go(b, a)} showed $70 to $78 and sold at ${usd(a.offer)}. That is public, and it is in the filing.</li><li><b>The first trade.</b> ${go(b, s)} was sold at ${usd(s.offer)} and first traded at ${usd(f(s))}. ${a.n} was sold at ${usd(a.offer)} and first traded at ${usd(f(a))}. Most people can buy only from there. <a href="${b}guides/us-first-day/">How the first day works</a></li><li><b>How many shares come later.</b> <a href="${b}us/lockups/">Lock-up dates</a> are known months ahead.</li></ul>
+<h2>What is the lot size?</h2><p>There is no lot. In India you bid for 141 shares, or 282, because the company fixes a lot. In the US you ask your broker for any number of shares, and once the share is trading you can buy just one. Many apps that serve Indian residents also sell part of a share. If a broker does offer you shares at the IPO price, it sets its own smallest order.</p>
+<h2>So what does one share cost?</h2><p>One ${a.n} share last traded at ${usd(a.last)} and one ${s.n} share at ${usd(s.last)}, on ${L.fmt(x.us.asOf, 'year')}. Add your bank's charges and currency cost. <a href="${b}tools/us-ipo-cost/">Work it out in rupees</a></p>
+<p>We do not publish GMP for Indian IPOs either. <a href="${b}guides/no-grey-market-premium/">Why not, and what SEBI said</a></p>`;
     } },
   { us: true, path: 'guides/us-lock-ups/', name: 'How US lock-ups work', blurb: 'Why a share can have many more sellers on one known day.', title: 'What is an IPO lock-up? How US lock-up dates work',
     desc: 'How US IPO lock-ups work, why some end early or in steps, and how to find the date in the prospectus.',
@@ -42,7 +54,7 @@ ${table(['Company', 'Offer', 'First trade', 'First close', 'Latest', 'Since firs
 <h2>5. Principal stockholders</h2><p>Who owns it, and how many votes they have. Some founders hold shares with ten or more votes each, so they can win any vote while owning far less than half.</p>
 <h2>6. Dilution</h2><p>What earlier investors paid on average, next to what you would pay.</p>
 <h2>Where to get it</h2><p>All of it is free on <a href="https://www.sec.gov/edgar/search/" rel="nofollow noopener">SEC EDGAR</a>. Every company page here links to its filing.</p>` },
-  { us: true, path: 'guides/drug-company-ipos/', name: 'How to read a drug company IPO', blurb: 'No sales, no profit: what to look at instead.', title: 'Biotech IPOs explained: trial phases, cash and what can go wrong',
+  { us: true, path: 'guides/drug-company-ipos/', name: 'How to read a drug company IPO', blurb: 'No sales, no profit: what to look at instead.', title: 'Biotech IPOs explained: trial phases, cash and risks',
     desc: 'How to read a biotech IPO: what trial phases mean, how often drugs succeed, and how long the cash will last.',
     body: (b, x) => {
       const g = x.us.group.bio, f = (r) => r.fin && r.fin.cur === 'USD' && r.fin.fcf < 0 && r.fin.cash && r.fin.latest && r.fin.latest.to >= r.date && r.fin.latest.net < 0, l = g.list.filter(f).map((r) => [r, r.fin.cash / -r.fin.fcf]).sort((p, q) => q[1] - p[1]);

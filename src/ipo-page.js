@@ -2,6 +2,7 @@
 /* One page for each IPO. Text comes from data/companies.json, figures from data/ipos.json. */
 const L = require('./lib.js');
 const REG = require('./registrars.json');
+const S0 = require('./seo.js');
 const { esc, fmt, inr, price, band, size } = L;
 
 const CHECKLIST = [
@@ -97,10 +98,11 @@ module.exports = function ipoPage(i, c, data, now) {
   const steps = us ? [['Priced', i.pricedOn], ['Started trading', i.listing]]
     : [['Bidding opens', i.open], ['Bidding closes', i.close], ['Allotment', i.allotment], ['Listing', i.listing]];
   return {
-    path: `ipo/${i.slug}/`, nav: us ? 'us' : 'in',
-    title: us ? `${i.name} IPO (${i.ticker}): what it does, price and lock-up` : `${i.name} IPO: price, dates, accounts and allotment`,
-    description: us ? `${c.line}. ${i.name} IPO on ${i.exchange}: offer price ${band(i)}, sales and losses, lock-up dates and sources.`
-      : `${c.line}. ${i.name} IPO: ${fmt(i.open)} to ${fmt(i.close, 'year')}, price ${band(i)}, three years of accounts, use of the money, lot size and allotment.`,
+    path: `ipo/${i.slug}/`, nav: us ? 'us' : 'in', kind: 'Article', updated: i.checkedOn, about: [i.name, us ? `${i.exchange.toUpperCase()}:${i.ticker}` : null], crumb: i.name, trail: [us ? ['us/', 'US IPOs'] : i.board === 'SME' ? ['sme/', 'SME IPOs'] : ['india/', 'Mainboard IPOs']],
+    title: us ? S0.title(`${i.name} (${i.ticker}) IPO: date, price and what it does`, `${i.name} (${i.ticker}) IPO: date and price`, `${i.name} (${i.ticker}) IPO`)
+      : S0.title(`${i.name} IPO: date, price band, lot size and allotment`, `${i.name} IPO: date, price, lot size and allotment`, `${i.name} IPO: date, price and allotment`, `${i.name} IPO: date and price`, `${i.name} IPO`),
+    description: us ? S0.desc(`${i.name} IPO${i.high ? ` at ${band(i)}` : ': no price or date set yet'}.`, `${c.line}.`, 'What has been filed, sales and losses, and sources.')
+      : S0.desc(`${i.name} IPO: ${fmt(i.open)} to ${fmt(i.close, 'year')}, price band ${band(i)}${i.lot ? `, lot of ${L.num(i.lot)} shares` : ''}.`, `${c.line}.`, 'Accounts, dates and allotment.'),
     body: (base) => {
       const sections = [
         ['business', 'The business', `<section id="business"><h2>What it does</h2>${paras(c.what)}</section>`],

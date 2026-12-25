@@ -101,3 +101,18 @@ test('comment box shows only with a Disqus name, on company and guide pages', ()
   assert.match(layout(on, page('ipo/a/'), '1'), /data-disqus="my-site" data-id="ipo\/a\/"/);
   assert.doesNotMatch(layout(on, page('us/listed/'), '1'), /data-disqus/);
 });
+
+test('every page has a title and description that fit in search results, and valid structured data', () => {
+  const read = (f) => require('../data/' + f + '.json'), cfg = { siteName: 'US IPO Tracker', baseUrl: 'https://x.test' }, { graph, title, desc } = require('../src/seo.js');
+  assert.equal(title('x'.repeat(61), 'short'), 'short');
+  assert.equal(desc('One.', 'y'.repeat(158), 'Two.'), 'One. Two.');
+  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups') }, cfg, L.nowIST()).filter((p) => !p.absolute);
+  const seen = new Set(), paths = new Set(pages.map((p) => p.path));
+  for (const p of pages) {
+    assert.ok(p.title.length <= 60, `title too long: ${p.title}`);
+    assert.ok(p.description.length >= 60 && p.description.length <= 160, `description ${p.description.length}: ${p.path}`);
+    assert.ok(!seen.has(p.title), `same title twice: ${p.title}`); seen.add(p.title);
+    const crumbs = graph(cfg, p, `${cfg.baseUrl}/${p.path}`)['@graph'].find((x) => x['@type'] === 'BreadcrumbList');
+    if (crumbs) for (const c of crumbs.itemListElement) assert.ok(paths.has(c.item.replace('https://x.test/', '')), `breadcrumb to a missing page: ${c.item}`);
+  }
+});

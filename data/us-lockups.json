@@ -1,0 +1,53 @@
+{
+ "checked": "2026-12-25",
+ "ANT": {
+  "lead": "Anthropic did not set one lock-up date. Its prospectus frees shares in up to 23 steps between November 2026 and November 2027.",
+  "rows": [
+   { "date": "2026-11-19", "who": "Staff and directors who are not founders, for part of their shares", "shares": 315 },
+   { "date": "2026-12-15", "who": "Other early shareholders, first step", "shares": 303 },
+   { "date": "2027-01-05", "who": "Other early shareholders, second step", "shares": 303 },
+   { "date": "2027-01-19", "who": "Other early shareholders, third step", "shares": 354 },
+   { "date": "2027-02-02", "who": "Other early shareholders, fourth step", "shares": 354 },
+   { "when": "Second trading day after the 2026 results", "after": "2027-02-02", "who": "The largest early release", "shares": 1700 },
+   { "date": "2027-05-17", "when": "17 May 2027, or the second trading day after the January to March results if that is sooner", "who": "Most other holders: the rest of their shares", "shares": null },
+   { "date": "2027-11-18", "when": "In steps until 18 Nov 2027", "who": "The founders, and holders of more than 0.5% of the company", "shares": null }
+  ],
+  "points": [
+   ["The biggest step has no date yet", "Up to 1.7 billion shares are tied to the 2026 results. The date is known only when Anthropic announces when it will report."],
+   ["\"Up to\" matters", "These figures are the most that could be sold. Holders may sell fewer, or none."],
+   ["It can end sooner", "Goldman Sachs and Morgan Stanley can release holders before the planned dates."]
+  ],
+  "check": ["Sources differ on some sizes: 353 or 354 million shares for 19 January and 2 February, and 1.6 or 1.7 billion for the largest step. Counts for 19 November vary too.", "We show the main steps, not all 23.", "We could not open the prospectus itself. The dates come from sites that quote it."],
+  "sources": [
+   { "name": "Stock Analysis, lock-up dates", "url": "https://stockanalysis.com/ipos/lockups/" },
+   { "name": "Yahoo Finance, six releases", "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-lock-dates-6-releases-000000021.html" },
+   { "name": "Highwire", "url": "https://www.highwire.news/insights/anthropic-lockup-schedule" },
+   { "name": "Anthropic prospectus on SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm" }
+  ]
+ },
+ "SPCX": {
+  "lead": "The main SpaceX lock-up ended on 8 December 2026. What is left belongs to some large investors and to Elon Musk.",
+  "rows": [
+   { "date": "2026-12-08", "who": "Last step of the main 180-day lock-up", "shares": 797.6 },
+   { "when": "Second trading day after the October to December results", "after": "2026-12-08", "who": "Large investors who agreed to wait longer", "shares": 351.9 },
+   { "date": "2027-03-18", "who": "The same large investors", "shares": 176 },
+   { "when": "Second trading day after the January to March results", "after": "2027-03-18", "who": "The same large investors", "shares": 351.9 },
+   { "date": "2027-05-17", "who": "The same large investors", "shares": 176 },
+   { "date": "2027-06-12", "who": "The same large investors", "shares": 351.9 },
+   { "date": "2027-06-12", "who": "Elon Musk, including share options", "shares": 6400, "options": true },
+   { "when": "Second trading day after the April to June results", "after": "2027-06-12", "who": "The same large investors: what remains", "shares": null }
+  ],
+  "points": [
+   ["12 June is a Saturday", "The first day those shares could trade is Monday 14 June 2027."],
+   ["One holder is far larger than the rest", "Elon Musk's shares and options come to about 6.4 billion. All the other releases still to come add up to about 1.8 billion."],
+   ["Three steps depend on results", "We found no announced dates for them. An exact day on another site is probably an estimate."]
+  ],
+  "check": ["Sources disagree on the size of the steps between August and October 2026, so we leave those out.", "We could not open the prospectus itself. The dates come from sites that quote it."],
+  "sources": [
+   { "name": "Leverage Shares, lock-up dates", "url": "https://leverageshares.com/us/insights/spacex-lock-up/" },
+   { "name": "Orbit Economics", "url": "https://orbiteconomics.com/spacex-lockup-schedule/" },
+   { "name": "Stock Analysis, lock-up dates", "url": "https://stockanalysis.com/ipos/lockups/" },
+   { "name": "SpaceX prospectus on SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm" }
+  ]
+ }
+}
