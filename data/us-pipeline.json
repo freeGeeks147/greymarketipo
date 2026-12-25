@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "filed": [
   {
    "n": "American Barrick Gold",
@@ -24,7 +24,7 @@
    "filed": "2026-09-18",
    "g": "ai",
    "what": "British company that builds and rents out data centres for AI.",
-   "state": "No price yet. Updated its papers in November"
+   "state": "Bloomberg reports the listing has slipped to 2027, possibly March. No price yet"
   },
   {
    "n": "DayOne Data Centers",
@@ -32,7 +32,7 @@
    "filed": "2026-10-05",
    "g": "build",
    "what": "Runs data centres in ten markets outside the US and China, mostly rented by seven very large technology companies.",
-   "state": "No price yet"
+   "state": "Delayed, according to Renaissance Capital. No price yet"
   },
   {
    "n": "Aggreko",
@@ -131,6 +131,22 @@
    "g": "build",
    "what": "Makes metal body parts for electric cars. It works with Tesla.",
    "state": "Has shown a range of $18 to $22"
+  },
+  {
+   "n": "ReadySpaces",
+   "t": "RIGP",
+   "filed": "2026-12-23",
+   "g": "prop",
+   "what": "Rents big warehouses, splits them into small units and lets them to small firms, mostly month by month. It had 38 sites in September and sales of $91 million over twelve months.",
+   "state": "Could raise up to $100 million, Renaissance Capital reports. No price yet"
+  },
+  {
+   "n": "Pilothouse Real Estate Trust",
+   "t": "PHNL",
+   "filed": "2026-12-22",
+   "g": "prop",
+   "what": "A property trust, known before as Four Springs Capital Trust. It plans a direct listing on Nasdaq: existing shares start trading without the usual IPO sale.",
+   "state": "Waiting for Nasdaq to approve the listing"
   }
  ],
  "talked": [
@@ -161,6 +177,10 @@
   {
    "name": "Renaissance Capital news",
    "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "name": "Yahoo Finance, on the Nscale delay",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nscale-delays-ipo-30-billion-160610382.html"
   }
  ]
 }

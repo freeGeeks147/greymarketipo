@@ -23,12 +23,12 @@
   ]
  ],
  "us": {
-  "title": "America's biggest year for IPOs left most new shares below their price",
+  "title": "No US IPOs are due until January, and one large one has slipped",
   "paras": [
-   "US IPOs raised about $230 billion in 2026, more than in any year before. One company, [SpaceX](spacex), raised a third of it. [Anthropic](anthropic) raised a little more than that again.",
-   "The buyers have done less well. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more.",
-   "The best of the year is not an AI company. [Veradermics](veradermics), which is testing a pill for hair loss, was sold at $17 and now trades above $150. It still has nothing on sale.",
-   "US markets are shut today. On Monday, insiders of [ITG](itg), which lays fibre cables, can sell for the first time. Those shares are most of the company, and the price has already halved."
+   "US markets are shut for Christmas and nothing is scheduled to list next week. [Nscale](nscale), a British company that builds data centres for AI, had been expected this year. Bloomberg reports it now aims for early 2027.",
+   "The reason is money. Nscale needs at least $30 billion to finish a site for its largest customer, [Anthropic](anthropic). The [queue for 2027](us/pipeline/) also has Barrick's American gold mines and SB Energy, a data centre builder backed by SoftBank.",
+   "They follow a record year that was hard on buyers. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more.",
+   "On Monday, insiders of [ITG](itg), which lays fibre cables, can sell for the first time. Those shares are most of the company, and the price has already halved."
   ]
  }
 }

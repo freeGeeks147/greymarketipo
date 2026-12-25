@@ -598,7 +598,7 @@
         "Filed its S-1 on 18 September 2026 and an amended S-1/A on 12 November 2026."
       ],
       "check": [
-        "No price range or listing date in the filings we found. Reports of a listing by year end are not confirmed."
+        "No price range or listing date has been filed. Bloomberg reports that the listing has slipped to 2027, possibly March."
       ],
       "sources": [
         {
@@ -608,6 +608,10 @@
         {
           "name": "SEC EDGAR, S-1/A",
           "url": "https://www.sec.gov/Archives/edgar/data/0002110365/000119312526458722/ck0002110365-20261112.htm"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nscale-delays-ipo-30-billion-160610382.html"
         }
       ]
     },
@@ -864,7 +868,7 @@
       "name": "Harit Industries",
       "board": "SME",
       "date": "2026-12-24",
-      "issue": 120.0,
+      "issue": 120,
       "list": 114,
       "source": {
         "name": "IPO Track",
@@ -897,7 +901,7 @@
       "name": "Meta Tech Ventures",
       "board": "SME",
       "date": "2026-12-22",
-      "issue": 77.0,
+      "issue": 77,
       "list": 61.6,
       "source": {
         "name": "IPO Track",
@@ -908,7 +912,7 @@
       "name": "Dasra Healthcare",
       "board": "SME",
       "date": "2026-12-22",
-      "issue": 194.0,
+      "issue": 194,
       "list": 180,
       "source": {
         "name": "IPO Track",
@@ -919,7 +923,7 @@
       "name": "Alps Digital Devices",
       "board": "SME",
       "date": "2026-12-22",
-      "issue": 118.0,
+      "issue": 118,
       "list": 118,
       "source": {
         "name": "IPO Track",
@@ -930,7 +934,7 @@
       "name": "Paptech Corp",
       "board": "SME",
       "date": "2026-12-22",
-      "issue": 100.0,
+      "issue": 100,
       "list": 100.08,
       "source": {
         "name": "IPO Track",
@@ -964,7 +968,7 @@
       "name": "Govindah Nutrition",
       "board": "SME",
       "date": "2026-12-18",
-      "issue": 178.0,
+      "issue": 178,
       "list": 178,
       "source": {
         "name": "IPO Track",
@@ -997,7 +1001,7 @@
       "name": "SOBO Films Holding",
       "board": "SME",
       "date": "2026-12-16",
-      "issue": 81.0,
+      "issue": 81,
       "list": 79,
       "source": {
         "name": "IPO Track",
@@ -1008,7 +1012,7 @@
       "name": "Aditya Creative Ornaments",
       "board": "SME",
       "date": "2026-12-16",
-      "issue": 106.0,
+      "issue": 106,
       "list": 105.9,
       "source": {
         "name": "IPO Track",
@@ -1019,7 +1023,7 @@
       "name": "InCred Holdings",
       "board": "Mainboard",
       "date": "2026-12-16",
-      "issue": 130.0,
+      "issue": 130,
       "list": 129.8,
       "source": {
         "name": "IPO Track",
@@ -1030,7 +1034,7 @@
       "name": "Veritas Finance",
       "board": "Mainboard",
       "date": "2026-12-16",
-      "issue": 351.0,
+      "issue": 351,
       "list": 325,
       "source": {
         "name": "IPO Track",
@@ -1041,7 +1045,7 @@
       "name": "Milestone Gears",
       "board": "Mainboard",
       "date": "2026-12-15",
-      "issue": 222.0,
+      "issue": 222,
       "list": 227,
       "source": {
         "name": "IPO Track",
@@ -1052,7 +1056,7 @@
       "name": "Mehta Hitech Industries",
       "board": "Mainboard",
       "date": "2026-12-15",
-      "issue": 240.0,
+      "issue": 240,
       "list": 270,
       "source": {
         "name": "IPO Track",
@@ -1063,7 +1067,7 @@
       "name": "Mother Agri Food",
       "board": "SME",
       "date": "2026-12-15",
-      "issue": 42.0,
+      "issue": 42,
       "list": 45,
       "source": {
         "name": "IPO Track",
@@ -1074,7 +1078,7 @@
       "name": "Shreyas Fabtech",
       "board": "SME",
       "date": "2026-12-14",
-      "issue": 70.0,
+      "issue": 70,
       "list": 79.95,
       "source": {
         "name": "IPO Track",
@@ -1085,7 +1089,7 @@
       "name": "Gujarat Victory Forgings",
       "board": "Mainboard",
       "date": "2026-12-14",
-      "issue": 152.0,
+      "issue": 152,
       "list": 152,
       "source": {
         "name": "IPO Track",
@@ -1096,7 +1100,7 @@
       "name": "Yogiraj Powertech",
       "board": "SME",
       "date": "2026-12-14",
-      "issue": 81.0,
+      "issue": 81,
       "list": 81,
       "source": {
         "name": "IPO Track",
@@ -1107,7 +1111,7 @@
       "name": "Cloud Interiors",
       "board": "SME",
       "date": "2026-12-14",
-      "issue": 66.0,
+      "issue": 66,
       "list": 63,
       "source": {
         "name": "IPO Track",
@@ -1130,7 +1134,7 @@
       "name": "Shree Balajee Tapes & Packaging",
       "board": "SME",
       "date": "2026-12-11",
-      "issue": 114.0,
+      "issue": 114,
       "list": 114,
       "source": {
         "name": "IPO Track",
@@ -1141,7 +1145,7 @@
       "name": "Integris Medtech",
       "board": "Mainboard",
       "date": "2026-12-11",
-      "issue": 473.0,
+      "issue": 473,
       "list": 480,
       "source": {
         "name": "IPO Track",
@@ -1152,7 +1156,7 @@
       "name": "Travelstack Tech",
       "board": "Mainboard",
       "date": "2026-12-11",
-      "issue": 175.0,
+      "issue": 175,
       "list": 173.9,
       "source": {
         "name": "IPO Track",
@@ -1163,7 +1167,7 @@
       "name": "Vishwas Refoils & Consumer",
       "board": "SME",
       "date": "2026-12-10",
-      "issue": 90.0,
+      "issue": 90,
       "list": 96,
       "source": {
         "name": "IPO Track",
@@ -1174,7 +1178,7 @@
       "name": "Encube Ethicals",
       "board": "Mainboard",
       "date": "2026-12-10",
-      "issue": 657.0,
+      "issue": 657,
       "list": 945,
       "source": {
         "name": "IPO Track",
@@ -1196,7 +1200,7 @@
       "name": "Swara Baby Products",
       "board": "Mainboard",
       "date": "2026-12-09",
-      "issue": 111.0,
+      "issue": 111,
       "list": 112.1,
       "source": {
         "name": "IPO Track",
@@ -1207,7 +1211,7 @@
       "name": "A J Packaging",
       "board": "SME",
       "date": "2026-12-08",
-      "issue": 180.0,
+      "issue": 180,
       "list": 200,
       "source": {
         "name": "IPO Track",
@@ -1218,7 +1222,7 @@
       "name": "Matangi Rubber",
       "board": "Mainboard",
       "date": "2026-12-08",
-      "issue": 172.0,
+      "issue": 172,
       "list": 172,
       "source": {
         "name": "IPO Track",
@@ -1229,7 +1233,7 @@
       "name": "Airpro Technology India",
       "board": "SME",
       "date": "2026-12-04",
-      "issue": 99.0,
+      "issue": 99,
       "list": 99.9,
       "source": {
         "name": "IPO Track",
@@ -1240,7 +1244,7 @@
       "name": "Foodlink F&B Holdings (India)",
       "board": "Mainboard",
       "date": "2026-12-03",
-      "issue": 191.0,
+      "issue": 191,
       "list": 192,
       "source": {
         "name": "IPO Track",
@@ -1251,7 +1255,7 @@
       "name": "Shree Siddhivinayak Greentech Industries",
       "board": "SME",
       "date": "2026-12-02",
-      "issue": 142.0,
+      "issue": 142,
       "list": 141,
       "source": {
         "name": "IPO Track",
