@@ -49,7 +49,7 @@ ${SUB[sec] ? `<nav class="sub" aria-label="${sec === 'us' ? 'US IPOs' : 'India I
 ${page.body(base)}
 ${comments(cfg, page, url)}</main>
 <footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}india/">India IPOs</a><a href="${base}guides/glossary/">Glossary</a>${contact}</nav>
-<p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
+<p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with any government, SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
 <script src="${base}assets/lib.js?v=${ver}"></script>
 <script src="${base}assets/data.js?v=${ver}"></script>
 <script src="${base}assets/app.js?v=${ver}"></script>

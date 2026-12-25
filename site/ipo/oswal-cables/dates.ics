@@ -1,29 +1,29 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//GreyMarketIPO//IPO dates//EN
+PRODID:-//US IPO Tracker//IPO dates//EN
 BEGIN:VEVENT
-UID:oswal-cables-0@freegeeks147.github.io
+UID:oswal-cables-0@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Oswal Cables IPO opens
 END:VEVENT
 BEGIN:VEVENT
-UID:oswal-cables-1@freegeeks147.github.io
+UID:oswal-cables-1@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Oswal Cables IPO last day to bid\, by 5 pm
 END:VEVENT
 BEGIN:VEVENT
-UID:oswal-cables-2@freegeeks147.github.io
+UID:oswal-cables-2@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Oswal Cables IPO allotment expected
 END:VEVENT
 BEGIN:VEVENT
-UID:oswal-cables-3@freegeeks147.github.io
+UID:oswal-cables-3@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105

@@ -1,4 +1,4 @@
-# GreyMarketIPO
+# US IPO Tracker
 
 A static website that tracks Indian and US IPOs. No server, no database, nothing to install except Node.js.
 

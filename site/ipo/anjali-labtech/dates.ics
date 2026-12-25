@@ -1,29 +1,29 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//GreyMarketIPO//IPO dates//EN
+PRODID:-//US IPO Tracker//IPO dates//EN
 BEGIN:VEVENT
-UID:anjali-labtech-0@freegeeks147.github.io
+UID:anjali-labtech-0@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Anjali Labtech IPO opens
 END:VEVENT
 BEGIN:VEVENT
-UID:anjali-labtech-1@freegeeks147.github.io
+UID:anjali-labtech-1@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Anjali Labtech IPO last day to bid\, by 5 pm
 END:VEVENT
 BEGIN:VEVENT
-UID:anjali-labtech-2@freegeeks147.github.io
+UID:anjali-labtech-2@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Anjali Labtech IPO allotment expected
 END:VEVENT
 BEGIN:VEVENT
-UID:anjali-labtech-3@freegeeks147.github.io
+UID:anjali-labtech-3@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229

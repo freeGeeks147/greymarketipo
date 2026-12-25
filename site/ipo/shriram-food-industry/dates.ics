@@ -1,29 +1,29 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//GreyMarketIPO//IPO dates//EN
+PRODID:-//US IPO Tracker//IPO dates//EN
 BEGIN:VEVENT
-UID:shriram-food-industry-0@freegeeks147.github.io
+UID:shriram-food-industry-0@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Shriram Food Industry IPO opens
 END:VEVENT
 BEGIN:VEVENT
-UID:shriram-food-industry-1@freegeeks147.github.io
+UID:shriram-food-industry-1@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Shriram Food Industry IPO last day to bid\, by 5 pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shriram-food-industry-2@freegeeks147.github.io
+UID:shriram-food-industry-2@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Shriram Food Industry IPO allotment expected
 END:VEVENT
 BEGIN:VEVENT
-UID:shriram-food-industry-3@freegeeks147.github.io
+UID:shriram-food-industry-3@usipotracker.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
