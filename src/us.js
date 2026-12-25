@@ -22,7 +22,7 @@ module.exports = function load(us, text, ipos) {
   const mine = Object.fromEntries(ipos.filter((i) => i.market === 'US').map((i) => [i.ticker, i]));
   const list = us.list.filter((r) => text[r.t]).map((r) => {
     const x = text[r.t];
-    return { ...r, ...x, legal: r.n, day1: x.day1 || r.day1, ipo: mine[r.t] || null, ret: x.unusual ? null : (r.last / r.offer - 1) * 100 };
+    return { ...r, ...x, asOf: r.asOf || us.asOf, legal: r.n, day1: x.day1 || r.day1, ipo: mine[r.t] || null, ret: x.unusual ? null : (r.last / r.offer - 1) * 100 };
   });
   const by = Object.fromEntries(list.map((r) => [r.t, r])), seen = {};
   const unlocks = [...us.unlocks, ...ipos.filter((i) => i.market === 'US').flatMap((i) => (i.unlocks || []).map((u) => ({ t: i.ticker, date: u.date, text: u.text })))]

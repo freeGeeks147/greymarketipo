@@ -38,7 +38,7 @@ function path(r, base) {
   return `<section id="price"><h2>What the share has done</h2>${r.unusual ? `<p>${esc(r.unusual)}</p>` : ''}
 <div class="path">${pts.map(([n, v]) => `<div class="${n === 'Latest' ? 'last' : n === 'Offer' ? 'off' : ''}"><span>${n}</span><i style="width:${(v / Math.max(...pts.map((p) => p[1])) * 100).toFixed(1)}%"></i><b>${usd(v)}</b></div>`).join('')}</div>
 <p>$1,000 put in at the ${r.unusual ? 'first trade' : 'offer price'} was worth ${s} on ${fmt(r.asOf)}.${r.day1 ? ` Bought at the first day's close, it would be <b>${a100(1000 * r.last / r.day1)}</b>.` : ''} ${!r.unusual && (first || r.day1) ? `Few people in India can buy at the offer price. <a href="${base}guides/us-first-day/">Why that matters</a>` : ''}</p>
-<p><small>Highest and lowest are the extremes since listing. Prices are closing prices for ${fmt(r.asOf, 'year')}, not live.</small></p></section>`;
+<p><small>${r.hi ? 'Highest and lowest are the extremes since listing. ' : ''}Prices are closing prices for ${fmt(r.asOf, 'year')}, not live.</small></p></section>`;
 }
 
 function locks(r, us, now, base) {
