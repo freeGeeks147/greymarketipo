@@ -106,3 +106,27 @@ table.plain tbody th{font-weight:500}.pl{font-weight:650}.scroll tbody th small{
 @media(max-width:60rem){.front,.doc{grid-template-columns:minmax(0,1fr);gap:1.5rem}.doc aside{order:0;position:static}.doc .side{display:grid;grid-template-columns:1fr 1fr;gap:0 1.25rem}}
 @media(max-width:44rem){.ipos tbody th{min-width:0}table.stack th:first-child{grid-column:1}.brief p{font-size:1.04rem}}
 .doc aside ol.steps li{font-size:1rem;line-height:1.45}.doc article p.key{font-size:.95rem}
+/* two-level menu and search */
+nav.main{gap:.15rem 1.5rem}nav.main a{font-weight:650;font-size:1.05rem}header.top{position:relative;z-index:5}
+.sub{background:var(--soft);border-top:1px solid var(--line)}.sub .wrap{display:flex;flex-wrap:nowrap;gap:0 1.4rem;overflow-x:auto;padding-block:0;scrollbar-width:none}
+.sub a{color:var(--ink);text-decoration:none;padding:.55rem 0;white-space:nowrap;font-size:.95rem;border-bottom:2px solid transparent}.sub a:hover,.sub a[aria-current]{border-color:var(--bid)}.sub a[aria-current]{font-weight:650}
+.find{position:relative;width:17rem}.find input{padding:.45rem .7rem}
+.find ul{position:absolute;inset:calc(100% + .3rem) 0 auto auto;width:min(26rem,92vw);margin:0;padding:.3rem;list-style:none;background:var(--card);border:1px solid var(--mute);border-radius:10px;box-shadow:0 10px 28px rgb(0 0 0/.18)}
+.find li a{display:block;padding:.5rem .7rem;border-radius:7px;text-decoration:none;color:var(--ink);font-weight:650}.find li a:hover,.find li a:focus{background:var(--soft)}.find li small{display:block;font-weight:400}.find .none{padding:.6rem .7rem;color:var(--mute)}
+/* US section */
+.up{color:var(--bidink)}.dn{color:var(--listink)}.up,.dn{font-weight:650;white-space:nowrap}
+.tick{font-size:.62em;font-weight:600;color:var(--mute);letter-spacing:0}th .tick{font-size:.82rem;font-weight:500}h1 .tick{white-space:nowrap}
+.tiles{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15.5rem),1fr));gap:.8rem}
+.tiles a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.85rem 1rem;text-decoration:none;color:var(--ink)}.tiles a:hover{border-color:var(--bid)}.tiles b{display:block;font-size:1.05rem;color:var(--link)}.tiles span{font-size:.92rem}.tiles small{display:block;margin-top:.25rem}
+.rank{list-style:none;margin:0;padding:0}.rank li{display:grid;grid-template-columns:1fr auto;gap:0 1rem;border-top:1px solid var(--line);padding:.55rem 0}.rank a{font-weight:650}.rank small{grid-column:1/-1}
+.path{margin:.5rem 0 1rem;max-width:34rem}.path div{display:grid;grid-template-columns:6.5rem minmax(0,1fr) 4.8rem;align-items:center;gap:.7rem;padding:.2rem 0;font-size:.98rem}.path i{height:1.15rem;border-radius:3px;background:var(--mute);opacity:.45;min-width:2px}.path .off i,.path .last i{background:var(--bid);opacity:1}.path .last i{background:var(--list)}.path b{text-align:right;font-weight:650}
+.tools{display:grid;grid-template-columns:2fr 1.5fr 1.3fr 1fr;gap:.8rem;margin:1.25rem 0 .5rem}.tools label{font-size:.88rem;font-weight:600}.tools input,.tools select{margin-top:.2rem;font-weight:400;background:var(--card)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;max-width:none}.crumb span{color:var(--mute)}
+[hidden]{display:none!important}
+table.us td{white-space:nowrap}h2.first{margin-top:.5rem}.front>div{min-width:0}
+.land{border-top:4px solid var(--ink);margin-top:3rem;padding-top:1.25rem}.land .front{margin-top:0}.land .brief h2{margin:0 0 .5rem;font-size:1.7rem}.land .front aside{border-top-width:1px}
+@media(max-width:60rem){.tools{grid-template-columns:1fr 1fr}}
+@media(max-width:44rem){.find{width:100%;order:3}nav.main{justify-content:space-between;gap:0 .8rem}nav.main a{font-size:1rem}.sub .wrap{gap:0 1.15rem}table.us td{white-space:normal}table.stack th[scope=row]{grid-column:1/-1}table.stack:not(.us):not(.lk) th[scope=row]:has(+td.st){grid-column:1}table.lk th[scope=row]{order:-1}}
+.path .last span{font-weight:650}
+header.top .sub .wrap{flex-wrap:wrap;gap:0 1.4rem;padding-block:0}
+@media(max-width:44rem){header.top .sub .wrap{gap:0 1.1rem;padding-block:.25rem}.sub a{padding:.4rem 0}table.us tr{grid-template-columns:1fr 1fr 1.25fr}table.us td[data-l=Offer],table.us td[data-l=Latest],table.us td[data-l=Change]{order:1}table.us td[data-l=Industry],table.us td[data-l=Listed],table.us td[data-l^=Company]{order:2}table.us td{font-size:.95rem}}

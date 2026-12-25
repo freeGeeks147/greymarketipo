@@ -85,6 +85,10 @@ function allot(i) {
   return `<section id="allotment"><h2>Checking your allotment</h2><p>${esc(i.registrar)} handles allotment, planned for ${fmt(i.allotment, 'dow')}. ${u ? `<a href="${u}" rel="nofollow noopener">Open its status page</a>, choose the company and enter your PAN or application number.` : 'Its website has a status page where you enter your PAN or application number.'} The company appears in the list only once allotment is done.</p><p>If you get nothing, the block on your money should be lifted by the next working day.</p></section>`;
 }
 
+const notes = (slug, us) => `<section data-checklist="${slug}"><h2>Your own notes</h2><p>We do not say whether to ${us ? 'buy' : 'apply'}. These are questions only you can settle, with the part of the ${us ? 'filing' : 'prospectus'} that helps. Ticks and notes stay in this browser.</p>
+<ul class="check">${CHECKLIST.map(([q, w], k) => `<li><label><input type="checkbox" data-k="${k}"><span>${us ? q.replace('or its promoters', 'or its owners') : q}</span><small>${us && k < 5 ? ['"Business" and "Risk Factors"', 'Cash flow statement, near the end', '"Principal and Selling Stockholders" and "Dilution"', '"Competition", then those companies\' own accounts', '"Legal Proceedings"'][k] : us ? 'Your own answer. Write it down before you buy' : w}</small></label></li>`).join('')}</ul>
+<label class="field"><span>My notes</span><textarea rows="3"></textarea></label></section>`;
+
 module.exports = function ipoPage(i, c, data, now) {
   const us = i.market === 'US', min = L.minAmount(i);
   const facts = us
@@ -93,7 +97,7 @@ module.exports = function ipoPage(i, c, data, now) {
   const steps = us ? [['Priced', i.pricedOn], ['Started trading', i.listing]]
     : [['Bidding opens', i.open], ['Bidding closes', i.close], ['Allotment', i.allotment], ['Listing', i.listing]];
   return {
-    path: `ipo/${i.slug}/`,
+    path: `ipo/${i.slug}/`, nav: us ? 'us' : 'in',
     title: us ? `${i.name} IPO (${i.ticker}): what it does, price and lock-up` : `${i.name} IPO: price, dates, accounts and allotment`,
     description: us ? `${c.line}. ${i.name} IPO on ${i.exchange}: offer price ${band(i)}, sales and losses, lock-up dates and sources.`
       : `${c.line}. ${i.name} IPO: ${fmt(i.open)} to ${fmt(i.close, 'year')}, price ${band(i)}, three years of accounts, use of the money, lot size and allotment.`,
@@ -117,13 +121,11 @@ ${us ? '' : `<p><a class="btn" href="dates.ics" download="${i.slug}-ipo.ics">Add
 <article><nav class="jump" aria-label="On this page">${sections.map((s) => `<a href="#${s[0]}">${s[1]}</a>`).join('')}</nav>
 ${sections.map((s) => s[2]).join('\n')}
 ${i.notes.length ? `<section><h2>Also worth knowing</h2><ul>${i.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : ''}
-<section data-checklist="${i.slug}"><h2>Your own notes</h2><p>We do not say whether to apply. These are questions only you can settle, with the part of the ${us ? 'filing' : 'prospectus'} that helps. Ticks and notes stay in this browser.</p>
-<ul class="check">${CHECKLIST.map(([q, w], k) => `<li><label><input type="checkbox" data-k="${k}"><span>${q}</span><small>${us && k < 5 ? 'S-1 or final prospectus on SEC EDGAR' : w}</small></label></li>`).join('')}</ul>
-<label class="field"><span>My notes</span><textarea rows="3"></textarea></label></section>
+${notes(i.slug, us)}
 <section><h2>Sources</h2>${i.check.length ? `<h3>Where sources disagree or fall short</h3><ul>${i.check.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
 <p>${L.sources(i, c).map((x) => `<a href="${esc(x.url)}" rel="nofollow noopener">${esc(x.name)}</a>`).join(', ')}</p><p><small>Last checked ${fmt(data.lastChecked, 'year')}. ${us ? '' : 'Company details and accounts mostly come from websites that summarise the prospectus. '}The prospectus is the final word.</small></p></section>
 </article></div>`;
     }
   };
 };
-module.exports.table = table;
+Object.assign(module.exports, { table, bars, paras, notes, accounts });

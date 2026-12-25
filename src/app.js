@@ -16,7 +16,7 @@
       home: function () { return L.groups(IN.filter(function (i) { return key(i) === 'open' || key(i) === 'soon'; }), now, base); },
       main: function () { return L.groups(IN.filter(function (i) { return i.board === 'Mainboard'; }), now, base); },
       sme: function () { return L.groups(IN.filter(function (i) { return i.board === 'SME'; }), now, base); },
-      unlocks: function () { return L.unlockTable(D.ipos, now, base); }
+      unlocks: function () { return L.unlockTable(IN, now, base); }
     };
     document.querySelectorAll('[data-view]').forEach(function (el) {
       var html = views[el.getAttribute('data-view')]();
@@ -26,6 +26,53 @@
   }
   refresh();
   setInterval(refresh, 60000);
+
+  /* search box */
+  var find = document.querySelector('.find');
+  if (find) {
+    var box = find.querySelector('input'), menu = find.querySelector('ul');
+    find.hidden = false;
+    var esc = L.esc, hits = [];
+    var look = function () {
+      var q = box.value.trim().toLowerCase();
+      hits = !q ? [] : D.find.map(function (f) {
+        var n = f[0].toLowerCase(), s = f[1].toLowerCase();
+        return [n === q || s.indexOf(q + ',') === 0 ? 0 : n.indexOf(q) === 0 ? 1 : (' ' + n).indexOf(' ' + q) >= 0 ? 2 : n.indexOf(q) >= 0 && q.length > 2 ? 3 : (' ' + s).indexOf(' ' + q) >= 0 && q.length > 2 ? 4 : 9, f];
+      }).filter(function (h) { return h[0] < 9; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 8);
+      menu.innerHTML = hits.length ? hits.map(function (h) { return '<li><a href="' + base + h[1][2] + '">' + esc(h[1][0]) + '<small>' + esc(h[1][1]) + '</small></a></li>'; }).join('') : '<li class="none">Nothing found. Try a shorter word.</li>';
+      menu.hidden = !q;
+    };
+    box.addEventListener('input', look); box.addEventListener('focus', look);
+    find.addEventListener('submit', function (e) { e.preventDefault(); look(); if (hits.length) location.href = base + hits[0][1][2]; });
+    find.addEventListener('keydown', function (e) {
+      var l = [box].concat([].slice.call(menu.querySelectorAll('a'))), k = l.indexOf(document.activeElement);
+      if (e.key === 'Escape') { menu.hidden = true; box.focus(); menu.hidden = true; }
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); var t = l[k + (e.key === 'ArrowDown' ? 1 : -1)]; if (t) t.focus(); }
+    });
+    document.addEventListener('click', function (e) { if (!find.contains(e.target)) menu.hidden = true; });
+    find.addEventListener('focusout', function (e) { if (e.relatedTarget && !find.contains(e.relatedTarget)) menu.hidden = true; });
+  }
+
+  /* list of US companies: filter and sort */
+  var tool = document.querySelector('[data-filter]');
+  if (tool) {
+    tool.hidden = false;
+    var tb = document.querySelector('[data-sortable] tbody'), trs = [].slice.call(tb.rows);
+    var run = function () {
+      var q = $('q').value.trim().toLowerCase(), g = $('g').value, w = $('w').value, k = $('s').value, n = 0, key = k.charAt(0), dir = k.charAt(1) === '-' ? -1 : 1;
+      trs.sort(function (a, b) {
+        var x = a.dataset[key], y = b.dataset[key];
+        if (key === 'n' || key === 'd') return (x < y ? -1 : x > y ? 1 : 0) * dir;
+        return x === '' ? 1 : y === '' ? -1 : (x - y) * dir;
+      }).forEach(function (r) {
+        var d = r.dataset, ok = (!q || d.s.indexOf(q) >= 0) && (!g || d.g === g) && (!w || (d.c !== '' && (w === 'up' ? d.c > 0 : d.c < 0)));
+        r.hidden = !ok; if (ok) n++; tb.appendChild(r);
+      });
+      $('shown').textContent = n === trs.length ? n + ' companies' : n ? n + ' of ' + trs.length + ' companies' : 'No company matches. Clear a filter to see more.';
+    };
+    tool.addEventListener('input', run); tool.addEventListener('submit', function (e) { e.preventDefault(); });
+    run();
+  }
 
   /* checklist */
   var cl = document.querySelector('[data-checklist]');
@@ -98,7 +145,7 @@
     if (kind === 'odds') { var q = parseFloat(new URLSearchParams(location.search).get('times')); if (q > 0) $('times').value = q; }
     var run = function () { $('out').innerHTML = calcs[kind](); };
     form.addEventListener('input', function (e) {
-      if (e.target.id === 'pick') { var i = bySlug(e.target.value); if (i) { $('offer').value = i.high; $('opening').value = i.listPrice; } }
+      if (e.target.id === 'pick') { var v = e.target.value.split(','); if (v[1]) { $('offer').value = v[0]; $('opening').value = v[1]; } }
       run();
     });
     run();

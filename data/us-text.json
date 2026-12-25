@@ -1,0 +1,1879 @@
+{
+ "SKHY": {
+  "n": "SK hynix",
+  "g": "ai",
+  "line": "Makes memory chips for AI computers and phones",
+  "what": [
+   "SK hynix is a South Korean company that makes the memory inside servers, phones and PCs. AI computers need a great deal of fast memory, and that has changed the size of this business.",
+   "It was already listed in Seoul. This was a second listing in New York, not a young company going public. Ten of the US shares equal one Korean share."
+  ],
+  "raised": 26500,
+  "first": 170,
+  "numbers": [
+   "Sales tripled in two years, from 32.8 trillion won in 2023 to 97.1 trillion in 2025. The twelve months to September 2026 brought in 269 trillion won, close to three times the year before.",
+   "In 2023 it made an operating loss of 7.7 trillion won. Memory prices swing widely, and the profit swings with them."
+  ],
+  "watch": [
+   [
+    "Memory is a boom-and-bust trade",
+    "The loss of 2023 and the record profit of 2026 are three years apart."
+   ],
+   [
+    "A stake in someone else's boom",
+    "The company plans to put $10 billion into AI and chip investments, on top of its factories."
+   ],
+   [
+    "It has already gone below its offer price",
+    "It jumped to $170 at the start, reached $199.87, and fell as low as $101.91."
+   ]
+  ],
+  "source": {
+   "name": "New Straits Times",
+   "url": "https://www.nst.com.my/amp/business/corporate/2026/07/1484990/sk-hynix-raises-us265-billion-us-offering-after-pricing-adrs"
+  },
+  "slug": "sk-hynix"
+ },
+ "CBRS": {
+  "n": "Cerebras Systems",
+  "g": "ai",
+  "line": "Makes giant chips for running AI models",
+  "what": [
+   "Most chips are cut from a silicon disc by the hundred. Cerebras uses almost the whole disc as one chip, so that data has less far to travel. It sells the machines and also rents out computing time.",
+   "It first tried to go public in 2024 and withdrew. OpenAI has since agreed to buy 750 megawatts of its computing over several years."
+  ],
+  "raised": 5550,
+  "first": 350,
+  "day1": 311.07,
+  "numbers": [
+   "Sales rose from $79 million in 2023 to $510 million in 2025. In the twelve months to September 2026 they were $756 million, and the operating loss was $750 million: about a dollar lost for each dollar sold.",
+   "More than half of recent sales come from renting out computing, up from less than a third in 2025."
+  ],
+  "watch": [
+   [
+    "Two buyers were most of 2025",
+    "Two organisations in the United Arab Emirates made up 86% of sales between them. The OpenAI contract adds a third large one."
+   ],
+   [
+    "The first day was the wrong day for many buyers",
+    "It opened at $350, nearly double the offer price. It has since been as low as $77.84."
+   ],
+   [
+    "It now works with its rival",
+    "In December it announced a multi-year deal with Nvidia, and the share jumped. It also fell about 15% in one day that month."
+   ]
+  ],
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-just-pulled-off-biggest-041800597.html"
+  },
+  "slug": "cerebras-systems"
+ },
+ "BSP": {
+  "n": "Bending Spoons",
+  "g": "ai",
+  "line": "Buys tired internet brands and reworks them",
+  "what": [
+   "This Italian company owns AOL, Vimeo, Evernote and Brightcove. It buys apps and websites that people still pay for but whose growth has stalled, then rebuilds them with its own engineers.",
+   "In late 2026 it agreed to buy the email marketing service Mailchimp for $3.68 billion. The seller had paid $12 billion for it in 2021."
+  ],
+  "raised": 1680,
+  "numbers": [
+   "Sales went from $387 million in 2023 to $1.3 billion in 2025, and $2.5 billion in the twelve months to September 2026. Much of that was bought, not grown.",
+   "Debt was about $5.0 billion at the latest count, against $400 million at the end of 2023."
+  ],
+  "watch": [
+   [
+    "Growth depends on the next purchase",
+    "When a company grows by buying, compare the sales with the debt that paid for them."
+   ],
+   [
+    "The share release came early",
+    "Most insiders were freed to sell in November, before the usual 180 days, because of a clause in the prospectus."
+   ],
+   [
+    "It has asked for more money since",
+    "It sold $1.3 billion of new shares privately and added to its loans around the Mailchimp deal."
+   ]
+  ],
+  "source": {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/07/01/bending-spoons-defies-saas-slump-surges-40-on-first-day-of-trading/"
+  },
+  "slug": "bending-spoons"
+ },
+ "LIME": {
+  "n": "Lime",
+  "g": "shop",
+  "line": "Rents out electric scooters and bikes by the minute",
+  "what": [
+   "Lime is the green scooter seen on pavements in many cities. Riders unlock one with a phone and pay by the minute. The legal name is Neutron Holdings.",
+   "Uber has been a large shareholder for years, and owned about a quarter before the IPO."
+  ],
+  "raised": 174,
+  "numbers": [
+   "Sales rose from $522 million in 2023 to $887 million in 2025, and passed $1 billion in the twelve months to September 2026. About a quarter comes from the US and a fifth from Britain.",
+   "It shows a net profit of $223 million for those twelve months but an operating profit of only $35 million. The gap comes from items outside the scooter business, so it says little about a normal year."
+  ],
+  "watch": [
+   [
+    "It needed this IPO",
+    "The filing warned that it might not survive without new money. About $676 million of debt was due by the end of 2026."
+   ],
+   [
+    "Cities can say no",
+    "Lime needs permits, and a city can cap the number of scooters or end the scheme."
+   ],
+   [
+    "From $44 to $16",
+    "The share climbed to $44.38 and has since fallen below its $25 offer price. The board has approved a $100 million share buyback."
+   ]
+  ],
+  "source": {
+   "name": "Morningstar",
+   "url": "https://www.morningstar.com/stocks/limes-muted-ipo-caps-comeback-death"
+  },
+  "slug": "lime"
+ },
+ "JMKE": {
+  "n": "Jersey Mike's",
+  "g": "shop",
+  "line": "Sandwich chain run almost entirely by franchisees",
+  "what": [
+   "Jersey Mike's has about 3,300 sandwich shops in the US and Canada. Around 99% are run by local owners, who pay the company a share of their sales. The first British shop opened this year.",
+   "The private equity firm Blackstone bought control before the listing and still holds about two-thirds of the votes."
+  ],
+  "raised": 1000,
+  "first": 21,
+  "numbers": [
+   "Customers spend about $4.3 billion a year in the shops. The company's own sales are the fees, $724 million in 2025.",
+   "Debt was about $1.8 billion at the latest count. Some of it was borrowed to pay money out to Blackstone before the IPO."
+  ],
+  "watch": [
+   [
+    "Most of the money went to sellers",
+    "The company received about $317 million of the $1 billion. Blackstone and other holders took the rest."
+   ],
+   [
+    "It opened lower",
+    "The first trade was at $21 against a $23 offer. It has spent most of its life below the offer price."
+   ],
+   [
+    "A large share release is near",
+    "274 million shares, most of the company, become free to sell on 26 January 2027."
+   ]
+  ],
+  "source": {
+   "name": "QSR Magazine",
+   "url": "https://www.qsrmagazine.com/story/jersey-mikes-raises-1-billion-but-shares-fall-in-public-debut/"
+  },
+  "slug": "jersey-mikes"
+ },
+ "PS": {
+  "n": "Pershing Square",
+  "g": "bank",
+  "line": "Manages money for investor Bill Ackman's funds",
+  "what": [
+   "Pershing Square is the firm that runs Bill Ackman's investment funds. It is paid a fee for managing the money, and more when the funds do well.",
+   "The IPO was unusual. Investors bought shares of a new fund, Pershing Square USA, at $50. For every five they bought, they were given one share in this management firm."
+  ],
+  "raised": 5000,
+  "raisedNote": "fund and firm together",
+  "first": 24,
+  "day1": 24.2,
+  "unusual": "The $50 was the price of the fund, not of this share. This share was given as a bonus and first traded at $24, so do not read the gap from $50 as a loss.",
+  "numbers": [
+   "Management fees brought in $233 million in the twelve months to September 2026. The accounts also include results of the funds it controls, so sales and profit jump about with the markets."
+  ],
+  "watch": [
+   [
+    "Two shares, two stories",
+    "The fund trades as PSUS and fell 18% on its first day. This page is about the firm, which trades as PS."
+   ],
+   [
+    "One person matters a great deal",
+    "The firm's name, clients and results are tied to its founder."
+   ],
+   [
+    "Few holdings",
+    "The funds own a small number of large stakes, so one bad investment shows."
+   ]
+  ],
+  "source": {
+   "name": "IPOScoop",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-bill-ackmans-pershing-square-raises-5-billion-in-ipo-private-placement/"
+  },
+  "slug": "pershing-square"
+ },
+ "PAYP": {
+  "n": "PayPay",
+  "g": "bank",
+  "line": "Japan's largest phone payments app",
+  "what": [
+   "PayPay lets people in Japan pay in shops by scanning a code. It had about 72 million registered users at the end of 2025. It also offers a card, a bank and share trading.",
+   "SoftBank owns most of it, and one of its funds sold shares in the IPO."
+  ],
+  "raised": 880,
+  "first": 19,
+  "day1": 18.16,
+  "numbers": [
+   "Sales rose from 199 billion yen in the year to March 2023 to 378 billion in the year to March 2026. Over that time a 21 billion yen operating loss became an 80 billion yen profit.",
+   "Payments bring in about four-fifths of sales. The bank and card arm brings the rest."
+  ],
+  "watch": [
+   [
+    "Priced below its range",
+    "Bankers first asked for $17 to $20. It sold at $16."
+   ],
+   [
+    "The currency counts twice",
+    "It earns yen and the share is in dollars. From India, you add the rupee as well."
+   ],
+   [
+    "SoftBank decides",
+    "With one owner holding most of the shares, other holders cannot outvote it."
+   ]
+  ],
+  "source": {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-03-12/softbank-backed-paypay-rises-19-after-880-million-ipo"
+  },
+  "slug": "paypay"
+ },
+ "MMED": {
+  "n": "MiniMed",
+  "g": "health",
+  "line": "Makes insulin pumps and glucose sensors for diabetes",
+  "what": [
+   "MiniMed makes the pumps, sensors and software that help people with diabetes keep their blood sugar steady. It was the diabetes arm of Medtronic, which kept about 90% after the IPO.",
+   "US regulators recently cleared its first pump that works without a tube."
+  ],
+  "raised": 560,
+  "first": 19.05,
+  "day1": 18.49,
+  "numbers": [
+   "Sales were $3.1 billion in the year to April 2026, up from $2.7 billion. Half of recent sales are glucose sensors, which people replace every week or two.",
+   "It turned an operating loss into a profit of $122 million that year, but still made a net loss of $333 million."
+  ],
+  "watch": [
+   [
+    "Priced well below its range",
+    "The range was $25 to $28. It sold at $20 and fell on the first day."
+   ],
+   [
+    "Medtronic holds nearly everything",
+    "If the parent sells or hands out its shares, many more will reach the market."
+   ],
+   [
+    "It has come back above the offer",
+    "It touched $10.65 before recovering."
+   ]
+  ],
+  "source": {
+   "name": "IPOScoop",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-minimed-mmed-prices-ipo-at-20-20-percent-below-range/"
+  },
+  "slug": "minimed"
+ },
+ "QNT": {
+  "n": "Quantinuum",
+  "g": "ai",
+  "line": "Builds quantum computers",
+  "what": [
+   "A quantum computer uses the odd behaviour of tiny particles to attack problems that ordinary computers find very hard. Quantinuum builds the machines and the software. It is controlled by the industrial group Honeywell.",
+   "The field is young. Useful, everyday quantum computing is still a goal."
+  ],
+  "raised": 1680,
+  "first": 68,
+  "day1": 60.38,
+  "numbers": [
+   "Sales were $31 million in 2025 and $29 million in the twelve months to September 2026. The company is valued at about $17 billion.",
+   "The operating loss for those twelve months was $830 million, against $199 million in 2025."
+  ],
+  "watch": [
+   [
+    "Hundreds of times its sales",
+    "At this value, buyers are paying about 580 times a year of sales. That is a bet on what the machines may do one day."
+   ],
+   [
+    "Honeywell's stake may be sold",
+    "Its whole holding has been registered so that it can be sold."
+   ],
+   [
+    "It has more than halved and come back",
+    "The low was $27.11, against a $60 offer. The high was $86.79."
+   ]
+  ],
+  "source": {
+   "name": "Morningstar",
+   "url": "https://www.morningstar.com/stocks/quantum-computings-biggest-ipo-prices-strong-then-fizzles"
+  },
+  "slug": "quantinuum"
+ },
+ "CSQR": {
+  "n": "Csquare",
+  "g": "build",
+  "line": "Rents space in data centres close to cities",
+  "what": [
+   "Csquare owns smaller data centres where many companies keep their computers side by side and connect to one another. It was formed from two older groups, Evoque and Cyxtera, which went bankrupt in 2023.",
+   "The Canadian investor Brookfield controls it."
+  ],
+  "raised": 1050,
+  "first": 20.9,
+  "numbers": [
+   "Sales were $987 million in 2025 and $1.12 billion in the twelve months to September 2026.",
+   "It lost $244 million in those twelve months. Interest on its debt is the main weight on a business that is otherwise in profit."
+  ],
+  "watch": [
+   [
+    "Built with borrowed money",
+    "Debt was $5.6 billion at the end of 2025. The IPO money went almost wholly to paying part of it back."
+   ],
+   [
+    "Priced below its range",
+    "It sold at $21 after asking for $23 to $27."
+   ],
+   [
+    "Shares free to sell on 12 January 2027",
+    "About 107 million."
+   ]
+  ],
+  "source": {
+   "name": "Morningstar",
+   "url": "https://www.morningstar.com/stocks/csquare-ipo-gets-weak-market-reception"
+  },
+  "slug": "csquare"
+ },
+ "DPC": {
+  "n": "DPC Holdings",
+  "g": "space",
+  "line": "Casts the metal parts inside jet engines",
+  "what": [
+   "Known for most of its life as Doncasters, this British company makes blades, housings and other parts that sit in the hottest section of aircraft engines and gas turbines. It also makes the special alloys they need.",
+   "Power companies want more gas turbines for data centres, which is part of why orders have grown."
+  ],
+  "raised": 919,
+  "numbers": [
+   "Sales were $837 million in 2025 and $1.04 billion in the twelve months to September 2026. In November it raised its forecast for the year to at least $1.1 billion.",
+   "It still made a net loss of $175 million over those twelve months."
+  ],
+  "watch": [
+   [
+    "Debt has been cut",
+    "It was about $1.45 billion at the end of 2025. The company refinanced after the IPO."
+   ],
+   [
+    "Insiders can now sell",
+    "The lock-up on 113 million shares ended on 22 December 2026. That is more than three-quarters of the company."
+   ],
+   [
+    "Off its high",
+    "It reached $57.25 and now trades about 10% above the offer."
+   ]
+  ],
+  "slug": "dpc-holdings"
+ },
+ "XE": {
+  "n": "X-energy",
+  "g": "energy",
+  "line": "Designs small nuclear reactors and their fuel",
+  "what": [
+   "X-energy has designed a reactor that makes 80 megawatts, a small fraction of a normal nuclear plant. The idea is to build them in sets. It also makes the fuel, in balls the size of a billiard ball.",
+   "Amazon is an investor and a partner in several planned plants. None is running yet, and the first is aimed at the early 2030s."
+  ],
+  "raised": 1020,
+  "first": 30.11,
+  "day1": 29.2,
+  "numbers": [
+   "Sales were $94 million in 2025, mostly paid development work and government grants. The operating loss was $170 million, and $340 million in the twelve months to September 2026."
+  ],
+  "watch": [
+   [
+    "Years before the product",
+    "Reactors need licences, sites and customers who will wait."
+   ],
+   [
+    "More than 15 times oversubscribed, then half the price",
+    "The IPO was heavily in demand and rose to $37.10. It now trades at less than half of its $23 offer."
+   ]
+  ],
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-stock-pops-27-201054076.html"
+  },
+  "slug": "x-energy"
+ },
+ "FRVO": {
+  "n": "Fervo Energy",
+  "g": "energy",
+  "line": "Drills for heat underground to make electricity",
+  "what": [
+   "Fervo uses drilling methods from the oil business to reach hot rock, runs water through it, and makes power from the heat. Unlike solar or wind, it can run day and night.",
+   "Its first large project is Cape Station in Utah, with Google among the buyers of the power."
+  ],
+  "raised": 1890,
+  "first": 36,
+  "day1": 36.54,
+  "numbers": [
+   "Almost no sales yet. It lost $71 million in 2025 and $148 million in the twelve months to September 2026.",
+   "Building is costly: about $497 million more went out than came in during 2025."
+  ],
+  "watch": [
+   [
+    "A government loan, with conditions",
+    "The US energy department has given a conditional commitment of up to $4.8 billion to expand Cape Station. Conditional means not yet paid."
+   ],
+   [
+    "A critical report",
+    "A published report questioned its claims in late 2026, and the share closed 46% below the offer price. It has recovered part of that."
+   ],
+   [
+    "A wide range",
+    "High $42.65, low $7.64, offer $27."
+   ]
+  ],
+  "source": {
+   "name": "Quartz",
+   "url": "https://qz.com/fervo-energy-ipo-nasdaq-debut-geothermal-051426"
+  },
+  "slug": "fervo-energy"
+ },
+ "BOBS": {
+  "n": "Bob's Discount Furniture",
+  "g": "shop",
+  "line": "Sells low-priced sofas, beds and mattresses",
+  "what": [
+   "Bob's runs just over 200 furniture shops and also sells online. About 60% of sales come from the north-east of the US.",
+   "The private equity firm Bain Capital kept about three-quarters of the shares after the IPO."
+  ],
+  "raised": 331,
+  "day1": 17.02,
+  "numbers": [
+   "Sales were $2.4 billion in 2025, up 17% in a year. Profit was $122 million.",
+   "The latest twelve months were a little better again: $2.5 billion and $143 million. Few of this year's new listings are profitable every year shown."
+  ],
+  "watch": [
+   [
+    "The IPO paid for a payout",
+    "Most of the money went to repay a loan that had funded a $423 million payment to Bain and other owners."
+   ],
+   [
+    "Furniture follows house moves",
+    "People buy sofas when they move or feel comfortable with money."
+   ]
+  ],
+  "source": {
+   "name": "Transport Topics",
+   "url": "https://www.ttnews.com/articles/bobs-furniture-ipo"
+  },
+  "slug": "bobs-discount-furniture"
+ },
+ "EQPT": {
+  "n": "EquipmentShare",
+  "g": "build",
+  "line": "Rents out diggers, lifts and other building machines",
+  "what": [
+   "EquipmentShare rents machines to builders from hundreds of yards across the US. Its own software tracks where each machine is and who is using it."
+  ],
+  "raised": 747,
+  "first": 28.5,
+  "day1": 32.56,
+  "numbers": [
+   "Sales grew from $1.7 billion in 2022 to $4.4 billion in 2025, and $5.5 billion in the twelve months to September 2026.",
+   "Profit is thin: $36 million on that $5.5 billion. Buying machines uses up cash, $604 million more than it brought in during 2025."
+  ],
+  "watch": [
+   [
+    "Debt of about $5.4 billion",
+    "Renting out machines means buying them first."
+   ],
+   [
+    "Results day was rough",
+    "The share fell more than 20% in a day after its third-quarter results in November."
+   ],
+   [
+    "A 33% jump that did not last",
+    "It closed its first day at $32.56. It now trades below $19."
+   ]
+  ],
+  "source": {
+   "name": "IPOScoop",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-equipmentshare-com-eqpt-prices-ipo-at-24-50-mid-point/"
+  },
+  "slug": "equipmentshare"
+ },
+ "ARXS": {
+  "n": "Arxis",
+  "g": "space",
+  "line": "Makes connectors and small parts for aircraft and weapons",
+  "what": [
+   "Arxis makes connectors, sensors, bearings and other small parts for aircraft, satellites, missiles and medical machines. Once a part is approved for an aircraft it is rarely changed.",
+   "The private equity firm Arcline built it by buying smaller makers."
+  ],
+  "raised": 1130,
+  "day1": 38.75,
+  "numbers": [
+   "Sales more than tripled from $424 million in 2023 to $1.6 billion in 2025, largely through purchases. A loss became a $46 million profit, and $222 million in the latest twelve months."
+  ],
+  "watch": [
+   [
+    "The big owner has started selling",
+    "Arcline sold 14 million shares at $52 in December 2026, plus an extra allotment. That money went to the seller, not the company."
+   ],
+   [
+    "Built by borrowing",
+    "Debt was $2.7 billion at the end of 2025, and about $1.8 billion at the latest count."
+   ],
+   [
+    "Double the offer price",
+    "It is one of a handful of 2026 listings to have doubled."
+   ]
+  ],
+  "source": {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-04-16/defense-parts-firm-arxis-shares-jump-36-after-1-13-billion-ipo"
+  },
+  "slug": "arxis"
+ },
+ "BTGO": {
+  "n": "BitGo",
+  "g": "bank",
+  "line": "Stores and moves cryptocurrency for institutions",
+  "what": [
+   "BitGo keeps crypto safe for exchanges, funds and companies, much as a bank vault keeps gold. It also trades and lends."
+  ],
+  "raised": 213,
+  "first": 22.43,
+  "day1": 18.68,
+  "numbers": [
+   "The $17 billion of sales looks enormous, but nearly all of it is the value of coins passing through. What is left after paying for those coins was $189 million in the twelve months to September 2026.",
+   "It lost $59 million in that time."
+  ],
+  "watch": [
+   [
+    "Look past the sales figure",
+    "Crypto firms may count the whole value of a trade as sales. Compare what they keep."
+   ],
+   [
+    "Down about four-fifths",
+    "Offered at $18, it opened at $22.43 and fell below the offer on its second day. It now trades under $4."
+   ]
+  ],
+  "source": {
+   "name": "Morningstar",
+   "url": "https://www.morningstar.com/stocks/bitgo-pares-back-first-day-trading-gains-closes-26b-market-cap"
+  },
+  "slug": "bitgo"
+ },
+ "LIFE": {
+  "n": "Ethos",
+  "g": "bank",
+  "line": "Sells life insurance online",
+  "what": [
+   "Ethos lets people in the US buy life insurance online, often with a few health questions and no medical test. Insurance companies carry the risk. Ethos earns a commission."
+  ],
+  "raised": 200,
+  "day1": 16.84,
+  "numbers": [
+   "Sales rose from $160 million in 2023 to $388 million in 2025, and reached $728 million in the twelve months to September 2026.",
+   "It made $71 million in 2025, but shows a $123 million loss for the latest twelve months. Companies often book a large cost for staff shares when they list, so read the quarterly report before drawing a conclusion."
+  ],
+  "watch": [
+   [
+    "A slow start",
+    "It fell 11% on its first day and halved to $9.45. It now trades at more than twice the $19 offer."
+   ],
+   [
+    "It depends on a few insurers",
+    "Policies come from partner companies. Losing one would hurt."
+   ]
+  ],
+  "source": {
+   "name": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/116554/ethos-technologies-prices-ipo-at-19-within-the-range"
+  },
+  "slug": "ethos"
+ },
+ "SUJA": {
+  "n": "Suja Life",
+  "g": "shop",
+  "line": "Makes cold-pressed juice and wellness shots",
+  "what": [
+   "Suja sells organic juices, small \"wellness shots\" under the Vive Organic name, and Slice soda. They are sold in supermarkets across the US."
+  ],
+  "raised": 187,
+  "day1": 18.05,
+  "numbers": [
+   "Sales grew from $224 million in 2023 to $327 million in 2025. It has lost more than $20 million in each of those years."
+  ],
+  "watch": [
+   [
+    "It cut its forecast",
+    "In November it lowered its sales forecast for 2026 to at most $354 million, from as much as $369 million."
+   ],
+   [
+    "A possible buyout",
+    "A fund run by its main backer, Paine Schwartz, has said it is looking at an offer for the company. There may or may not be one."
+   ],
+   [
+    "Down more than 60%",
+    "Offered at $21, it closed its first day at $18.05 and has been as low as $4.43."
+   ]
+  ],
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/suja-life-shares-fall-market-181520502.html"
+  },
+  "slug": "suja-life"
+ },
+ "MWH": {
+  "n": "SOLV Energy",
+  "g": "build",
+  "line": "Builds solar farms and battery sites",
+  "what": [
+   "SOLV designs, builds and looks after large solar farms and battery sites for power companies across the US."
+  ],
+  "raised": 513,
+  "first": 30,
+  "day1": 30.67,
+  "numbers": [
+   "Sales were $2.5 billion in 2025 and $3.7 billion in the twelve months to September 2026. A loss of $121 million in 2022 became a profit of $149 million in 2025.",
+   "Solar building work brings in almost nine-tenths of sales."
+  ],
+  "watch": [
+   [
+    "Builders work on thin margins",
+    "About $6 of profit was left from each $100 of sales in 2025."
+   ],
+   [
+    "Policy matters",
+    "US tax rules decide how many solar farms get built."
+   ],
+   [
+    "More shares sold in the autumn",
+    "Ten million were sold at $27 after the listing."
+   ]
+  ],
+  "source": {
+   "name": "IPOScoop",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-solv-energy-mwh-prices-ipo-at-25-high-end/"
+  },
+  "slug": "solv-energy"
+ },
+ "MANE": {
+  "n": "Veradermics",
+  "g": "bio",
+  "line": "Is testing a pill for hair loss",
+  "what": [
+   "Veradermics has made a slow-release tablet version of minoxidil, a drug long sold as a lotion for hair loss. It reported success in two late-stage trials in men this year. A trial in women is due to report in the first half of 2027.",
+   "It is not approved yet, and nothing is on sale."
+  ],
+  "numbers": [
+   "No sales. It lost $83 million in 2025 and $103 million in the twelve months to September 2026. It says its money should last into 2030."
+  ],
+  "watch": [
+   [
+    "This year's biggest gainer",
+    "It was offered at $17 and closed at $151.33 on 24 December. The largest jumps came on the days trial results were published."
+   ],
+   [
+    "Good trials are not the last step",
+    "The regulator must still agree, and then people must choose to pay."
+   ],
+   [
+    "One product",
+    "Nearly all of its value rests on one pill."
+   ]
+  ],
+  "source": {
+   "name": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/veradermics-oral-minoxidil-baldness-hair-loss-study-results/818529/"
+  },
+  "slug": "veradermics"
+ },
+ "REF": {
+  "n": "Reformation",
+  "g": "shop",
+  "line": "Sells dresses and other women's clothes",
+  "what": [
+   "Reformation is known for dresses and for telling customers how much water and carbon each piece used. It sells online and in its own shops, mostly in the US."
+  ],
+  "numbers": [
+   "Sales rose from $360 million in 2023 to $507 million in 2025, and it was profitable each year.",
+   "Profit is getting thinner. It made $33 million in 2024, $13 million in 2025, and about $5 million in the latest twelve months."
+  ],
+  "watch": [
+   [
+    "Selling more, keeping less",
+    "Look at the profit chart as well as the sales chart."
+   ],
+   [
+    "Owners sold in the autumn",
+    "7.2 million shares were sold at $18, above today's price."
+   ],
+   [
+    "Shares free to sell on 26 January 2027",
+    "About 45 million, which is most of the company."
+   ]
+  ],
+  "slug": "reformation"
+ },
+ "LCLN": {
+  "n": "Lincoln International",
+  "g": "bank",
+  "line": "Advises on the sale of mid-sized companies",
+  "what": [
+   "When a family or an investment firm wants to sell a mid-sized company, Lincoln finds buyers and runs the sale. It also values private companies for lenders and funds."
+  ],
+  "numbers": [
+   "Sales were $772 million in 2025 and $981 million in the twelve months to September 2026.",
+   "It was a partnership before listing, so earlier profits were counted before paying partners. Do not compare them directly with the new figures."
+  ],
+  "watch": [
+   [
+    "Deals dry up in bad markets",
+    "Sales fell from $636 million in 2022 to $508 million in 2023."
+   ],
+   [
+    "The staff are the business",
+    "Bankers can leave and take clients with them."
+   ]
+  ],
+  "slug": "lincoln-international"
+ },
+ "INIO": {
+  "n": "Innio",
+  "g": "energy",
+  "line": "Makes gas engines that power data centres",
+  "what": [
+   "Innio makes large gas engines under the Jenbacher and Waukesha names. Data centre owners who cannot wait for a grid connection use them to make their own electricity.",
+   "One data centre customer alone has now ordered 1.72 gigawatts of engines."
+  ],
+  "raised": 2430,
+  "numbers": [
+   "Sales rose from $2.0 billion in 2023 to $2.6 billion in 2025, and $3.5 billion in the twelve months to September 2026. It is profitable.",
+   "In October it raised its sales forecast for the year to between $3.9 billion and $4.0 billion."
+  ],
+  "watch": [
+   [
+    "The company got none of the IPO money",
+    "All 90 million shares were sold by its owners, Advent and the Abu Dhabi Investment Authority."
+   ],
+   [
+    "They can now sell more",
+    "The lock-up on about 647 million shares ended on 1 December 2026."
+   ],
+   [
+    "A good business and a falling share",
+    "It went from $42.95 to $11.17, and now trades about 40% below the $27 offer, while sales and profit grew."
+   ]
+  ],
+  "source": {
+   "name": "Euronext news",
+   "url": "https://live.euronext.com/en/financial-news/advent-adia-backed-gas-engine-maker-innio-raises-243-billion-us-ipo"
+  },
+  "slug": "innio"
+ },
+ "ITG": {
+  "n": "ITG",
+  "g": "build",
+  "line": "Lays fibre cables for broadband companies",
+  "what": [
+   "ITG plans, digs in and repairs the cables that bring fast internet to homes and offices in the US."
+  ],
+  "numbers": [
+   "Sales were $1.2 billion in 2025 and $1.5 billion in the twelve months to September 2026.",
+   "Debt more than doubled to $790 million in 2025 and was $632 million at the latest count. Profit was $6 million that year, and there was a small loss in the latest twelve months."
+  ],
+  "watch": [
+   [
+    "Shares free to sell on 28 December 2026",
+    "About 102 million, or more than four-fifths of the company."
+   ],
+   [
+    "Half the offer price",
+    "It was sold at $16 and trades just under $8."
+   ],
+   [
+    "Little cash in hand",
+    "It held well under $1 million at the end of September, so it relies on its credit lines."
+   ]
+  ],
+  "slug": "itg"
+ },
+ "YSS": {
+  "n": "York Space Systems",
+  "g": "space",
+  "line": "Builds satellites for the US military",
+  "what": [
+   "York builds standard satellites quickly and more cheaply than the older defence companies. Its main customer has been the US military's Space Development Agency."
+  ],
+  "numbers": [
+   "Sales in the twelve months to September 2026 were $398 million.",
+   "The net loss was more than $1 billion. Most of it is a $750 million write-down in the third quarter: the company decided that businesses it had bought were worth less, because it could not say when new military orders would come."
+  ],
+  "watch": [
+   [
+    "Too much from one customer",
+    "When orders from one government agency are in doubt, there is little to fall back on."
+   ],
+   [
+    "Claims in court",
+    "A short seller, who gains if the share falls, published a critical report in May. Investors have since filed a lawsuit. Nothing has been proved."
+   ],
+   [
+    "Down almost 90%",
+    "Offered at $34, it now trades near $4."
+   ]
+  ],
+  "source": {
+   "name": "SatNews",
+   "url": "https://satnews.com/2026/11/13/york-space-systems-posts-807-4m-q3-loss-after-749-7m-pentagon-contract-charge/"
+  },
+  "slug": "york-space-systems"
+ },
+ "FPS": {
+  "n": "Forgent Power Solutions",
+  "g": "build",
+  "line": "Makes transformers and switchgear for data centres",
+  "what": [
+   "Forgent makes the metal cabinets that take power from the grid and share it out safely inside a data centre, factory or power station."
+  ],
+  "raised": 1500,
+  "day1": 29,
+  "numbers": [
+   "It has raised its profit forecast for the year to June 2027. The chart shows how quickly sales have grown."
+  ],
+  "watch": [
+   [
+    "From $66 to below its offer",
+    "It more than doubled after listing at $27, then lost nearly two-thirds from its high."
+   ],
+   [
+    "Tied to data centres",
+    "When people worry about AI spending, companies like this one move together."
+   ]
+  ],
+  "source": {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-02-05/power-equipment-maker-forgent-backers-raise-1-5-billion-in-ipo"
+  },
+  "slug": "forgent-power-solutions"
+ },
+ "LFTO": {
+  "n": "Liftoff",
+  "g": "ai",
+  "line": "Finds new users for phone apps through adverts",
+  "what": [
+   "Liftoff places adverts inside apps and uses AI to guess who will install and pay for another app. Games companies are among its customers. It earns from the advertiser and shares with the app that shows the advert."
+  ],
+  "numbers": [
+   "Sales were $857 million in the twelve months to September 2026, with a profit of $123 million."
+  ],
+  "watch": [
+   [
+    "Owners sold at $23.50",
+    "Seven million shares were sold after the listing. The price has risen well above that since."
+   ],
+   [
+    "It lives on other firms' platforms",
+    "Apple and Google set the rules on what adverts may track."
+   ]
+  ],
+  "slug": "liftoff"
+ },
+ "MAIR": {
+  "n": "Madison Air",
+  "g": "build",
+  "line": "Makes fans, heaters and air filters",
+  "what": [
+   "Madison Air owns a group of brands such as Big Ass Fans, AprilAire, Reznor and Nortek. They heat, cool, move and clean air in homes, factories and data centres."
+  ],
+  "raised": 2230,
+  "first": 32,
+  "day1": 31.75,
+  "numbers": [
+   "Sales were about $4.0 billion in the twelve months to September 2026, with a profit of $202 million."
+  ],
+  "watch": [
+   [
+    "IPO money went to lenders",
+    "About $2.15 billion of debt was to be paid off with it."
+   ],
+   [
+    "It has raised money again",
+    "It sold $2.25 billion of shares privately at $24.97, below the IPO price, and bought a fan maker."
+   ]
+  ],
+  "source": {
+   "name": "IPOScoop",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-madison-air-mair-prices-ipo-at-27-top-of-range/"
+  },
+  "slug": "madison-air"
+ },
+ "KLRA": {
+  "n": "Kailera",
+  "g": "bio",
+  "line": "Is testing weight-loss injections and pills",
+  "what": [
+   "Kailera is testing obesity drugs that work in a similar way to Zepbound. They were first developed by the Chinese company Hengrui, which owned about 14% before the IPO."
+  ],
+  "raised": 625,
+  "numbers": [
+   "No sales. It lost $348 million in the twelve months to September 2026, most of it on trials."
+  ],
+  "watch": [
+   [
+    "Good results, lower price",
+    "Its lead drug met its main goal in a late-stage trial, yet the share trades below the $16 offer."
+   ],
+   [
+    "Very large rivals",
+    "Eli Lilly and Novo Nordisk already sell drugs for this."
+   ],
+   [
+    "First-day buyers are well behind",
+    "It rose 63% on the first day."
+   ]
+  ],
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/kailera-nets-625m-one-biotech-203800407.html"
+  },
+  "slug": "kailera"
+ },
+ "BXDC": {
+  "n": "Blackstone Digital Infrastructure",
+  "g": "prop",
+  "line": "Buys finished data centres and collects the rent",
+  "what": [
+   "This property trust, run by Blackstone, buys data centres that are already built and rented to large technology companies on long leases, then passes on the rent as dividends.",
+   "It started almost empty. It has since bought a group of data centres from Amazon for $5 billion."
+  ],
+  "watch": [
+   [
+    "You were buying a plan",
+    "At the IPO there were few buildings to value. The Amazon purchase is the first big test."
+   ],
+   [
+    "Interest rates matter",
+    "A trust that borrows to buy buildings earns less when loans cost more. The share also competes with safe bonds."
+   ]
+  ],
+  "slug": "blackstone-digital-infrastructure"
+ },
+ "PICS": {
+  "n": "PicPay",
+  "g": "bank",
+  "line": "Brazilian payments and banking app",
+  "what": [
+   "PicPay is a phone app that Brazilians use to send money, pay bills, borrow and keep savings."
+  ],
+  "raised": 434,
+  "numbers": [
+   "Sales and profit are both rising, as the charts show, and it has been profitable in each of the last few years."
+  ],
+  "watch": [
+   [
+    "A growing profit and a falling share",
+    "It was sold at $19 and trades near $5. It lends as well as moving money, and bad loans show up late."
+   ],
+   [
+    "The currency",
+    "It earns Brazilian reais. A weaker real means fewer dollars."
+   ]
+  ],
+  "slug": "picpay"
+ },
+ "JAN": {
+  "n": "Janus Living",
+  "g": "prop",
+  "line": "Owns flats for older people",
+  "what": [
+   "Janus owns communities where older people rent a flat and can pay for meals and care. It had 34 of them, with about 10,400 homes, at the end of 2025. Florida and Texas account for more than two-thirds."
+  ],
+  "numbers": [
+   "Sales were $841 million in the twelve months to September 2026."
+  ],
+  "watch": [
+   [
+    "It shares the risk of running them",
+    "It does not just collect rent. If homes stand empty or wages rise, its income falls."
+   ],
+   [
+    "It keeps selling shares",
+    "Trusts like this pay out most of their income, so they raise money to grow. It sold 26 million more shares at $28.50."
+   ]
+  ],
+  "slug": "janus-living"
+ },
+ "OFRM": {
+  "n": "Once Upon a Farm",
+  "g": "shop",
+  "line": "Makes organic food for babies and children",
+  "what": [
+   "Once Upon a Farm sells fruit and vegetable pouches, frozen meals and soft bars for small children."
+  ],
+  "numbers": [
+   "Sales were $311 million in the twelve months to September 2026, with a loss of $2 million."
+  ],
+  "watch": [
+   [
+    "A recall",
+    "In November it recalled its Tractor Wheels snack because small children might choke on it, and then cut its forecast. The share fell 37%."
+   ],
+   [
+    "Trust is the product",
+    "A brand for babies loses more than one snack when something goes wrong."
+   ]
+  ],
+  "slug": "once-upon-a-farm"
+ },
+ "AVEX": {
+  "n": "Aevex",
+  "g": "space",
+  "line": "Makes military drones",
+  "what": [
+   "Aevex makes attack drones and unmanned boats, and fits out aircraft for spying missions. The war in Ukraine has brought it a lot of work."
+  ],
+  "numbers": [
+   "Sales were $765 million in the twelve months to September 2026. In November it raised its forecast for the year to at least $820 million."
+  ],
+  "watch": [
+   [
+    "Sales up, profit down",
+    "It forecast more sales and reported a loss in the same quarter."
+   ],
+   [
+    "One war, one buyer",
+    "Orders depend on what the US government decides to send and buy."
+   ]
+  ],
+  "slug": "aevex"
+ },
+ "HAWK": {
+  "n": "HawkEye 360",
+  "g": "space",
+  "line": "Finds radio signals from space",
+  "what": [
+   "HawkEye flies small satellites that listen for radio and radar signals. Governments use them to spot ships that have turned off their trackers, or to see where radars are."
+  ],
+  "numbers": [
+   "Sales were $195 million in the twelve months to September 2026, with a loss of $14 million. It has raised its forecast for the year to at least $225 million."
+  ],
+  "watch": [
+   [
+    "Governments pay the bills",
+    "Contracts are large and arrive unevenly."
+   ]
+  ],
+  "slug": "hawkeye-360"
+ },
+ "LYNX": {
+  "n": "Lyntris",
+  "g": "space",
+  "line": "Makes radios and sensors that link up the battlefield",
+  "what": [
+   "Lyntris makes antennas, radio systems and sensors that let aircraft, vehicles, ships and satellites share data."
+  ],
+  "numbers": [
+   "It expects at least $623 million of sales in 2026. It made a loss of $13 million in the twelve months to September."
+  ],
+  "watch": [
+   [
+    "Below the offer from day one",
+    "It closed its first day at $15.01 against a $17.50 offer, and fell to $8.75 before recovering most of it."
+   ]
+  ],
+  "slug": "lyntris"
+ },
+ "ACCV": {
+  "n": "Accelevation",
+  "g": "build",
+  "line": "Makes the steel frames and power units inside data centres",
+  "what": [
+   "When a new data centre is fitted out, someone has to build the frames, cable trays and power panels around the computers. Accelevation makes and installs them."
+  ],
+  "numbers": [
+   "Sales more than doubled to $448 million in 2025, and reached $807 million in the twelve months to September 2026. It is profitable."
+  ],
+  "watch": [
+   [
+    "One kind of customer",
+    "Its orders come from the same data centre boom as everyone else's."
+   ],
+   [
+    "Debt",
+    "About $700 million at the end of September, against $38 million of yearly profit."
+   ]
+  ],
+  "slug": "accelevation"
+ },
+ "COAG": {
+  "n": "Hemab",
+  "g": "bio",
+  "line": "Is testing drugs for rare bleeding disorders",
+  "what": [
+   "Some people are born with blood that does not clot properly. Hemab, which works in Denmark and the US, is testing injections to prevent bleeds in conditions that have few treatments."
+  ],
+  "watch": [
+   [
+    "More than double the offer",
+    "It was sold at $18 and closed at $49.04 on 24 December. Early trial results have driven it."
+   ],
+   [
+    "Small groups of patients",
+    "Rare diseases mean few patients to test on and few to sell to, usually at a high price."
+   ]
+  ],
+  "slug": "hemab"
+ },
+ "LYCA": {
+  "n": "Lycia",
+  "g": "bio",
+  "line": "Is testing drugs that clear harmful proteins from the blood",
+  "what": [
+   "Many drugs block a harmful protein. Lycia's aim is to have the body pull it out and destroy it. Its first target is the protein behind allergies, including food allergies."
+  ],
+  "watch": [
+   [
+    "A big first day",
+    "It was offered at $18 and closed at $30."
+   ],
+   [
+    "Very early",
+    "Most drugs at this stage never reach patients."
+   ]
+  ],
+  "slug": "lycia"
+ },
+ "SPCX": {
+  "n": "SpaceX",
+  "g": "space",
+  "line": "Launches rockets and runs the Starlink internet service",
+  "what": [],
+  "slug": "spacex",
+  "raised": 75000,
+  "first": 150
+ },
+ "ANT": {
+  "n": "Anthropic",
+  "g": "ai",
+  "line": "Makes the Claude AI models",
+  "what": [],
+  "slug": "anthropic",
+  "raised": 81300,
+  "first": 111.5
+ },
+ "LIS": {
+  "n": "LIS Technologies",
+  "g": "energy",
+  "line": "Wants to enrich uranium with lasers",
+  "what": [],
+  "slug": "lis-technologies",
+  "raised": 18.6,
+  "first": 6.5
+ },
+ "WWB": {
+  "n": "Windward Bio",
+  "g": "bio",
+  "line": "Is testing long-lasting injections for asthma and eczema",
+  "what": [
+   "Windward's antibodies are designed to stay in the body for months, so that patients need fewer injections. The main one has finished its first safety study in people."
+  ],
+  "slug": "windward-bio"
+ },
+ "ASPE": {
+  "n": "Aspen Neuroscience",
+  "g": "bio",
+  "line": "Is testing replacement brain cells for Parkinson's disease",
+  "what": [
+   "Parkinson's kills the brain cells that make dopamine. Aspen takes a patient's own cells, turns them into new dopamine cells, and puts them into the brain. Using the patient's own cells should lower the risk of rejection."
+  ],
+  "slug": "aspen-neuroscience"
+ },
+ "BBTX": {
+  "n": "Bambusa",
+  "g": "bio",
+  "line": "Is testing long-lasting injections for eczema and hives",
+  "what": [
+   "Bambusa makes antibodies that block two causes of inflammation at once, for skin and lung conditions."
+  ],
+  "slug": "bambusa"
+ },
+ "CTY": {
+  "n": "City Therapeutics",
+  "g": "bio",
+  "line": "Is designing drugs that switch off single genes",
+  "what": [
+   "The method is called RNA interference: a short strand of genetic material stops a cell from making one protein. City's early targets include diseases of the eye."
+  ],
+  "slug": "city-therapeutics"
+ },
+ "IAM": {
+  "n": "Iambic",
+  "g": "bio",
+  "line": "Uses AI to design cancer drugs",
+  "what": [
+   "Iambic's software predicts how a drug will behave before it is made. Its leading drug aims at HER2, a protein found in some breast and lung cancers. It also sells the use of its software to other drug makers."
+  ],
+  "slug": "iambic"
+ },
+ "RTSN": {
+  "n": "Retension",
+  "g": "bio",
+  "line": "Is testing a pill for high blood pressure",
+  "what": [
+   "Its one drug belongs to the same family as Viagra, which was itself first studied as a heart drug. It has 12 staff."
+  ],
+  "slug": "retension"
+ },
+ "TRXB": {
+  "n": "TRex Bio",
+  "g": "bio",
+  "line": "Is designing drugs that calm the immune system",
+  "what": [
+   "TRex works on the cells whose job is to hold the immune system back. When they fail, the body attacks itself."
+  ],
+  "slug": "trex-bio"
+ },
+ "ADRX": {
+  "n": "ADARx",
+  "g": "bio",
+  "line": "Is testing long-lasting gene-silencing drugs",
+  "what": [
+   "Its drugs stop the liver from making particular proteins. Trials cover sudden swelling attacks, a set of immune diseases, and preventing second strokes."
+  ],
+  "slug": "adarx"
+ },
+ "ETRA": {
+  "n": "Electra",
+  "g": "bio",
+  "line": "Is testing a drug for a rare, deadly immune storm",
+  "what": [
+   "In the disease it targets first, known as HLH, the immune system runs out of control and damages organs. The drug removes the cells that cause it."
+  ],
+  "slug": "electra"
+ },
+ "VOGX": {
+  "n": "Vogenx",
+  "g": "bio",
+  "line": "Is testing a drug for low blood sugar after stomach surgery",
+  "what": [
+   "Some people who have had weight-loss surgery get dangerous drops in blood sugar after meals. Vogenx is testing a treatment. It has nine staff."
+  ],
+  "slug": "vogenx"
+ },
+ "BLSM": {
+  "n": "BlossomHill",
+  "g": "bio",
+  "line": "Is testing pills for lung and blood cancers",
+  "what": [
+   "Lung tumours often change so that existing drugs stop working. BlossomHill's main drug is built to keep working on many versions of the same faulty protein."
+  ],
+  "slug": "blossomhill"
+ },
+ "LTGO": {
+  "n": "Latigo",
+  "g": "bio",
+  "line": "Is testing painkillers that are not opioids",
+  "what": [
+   "Its drugs block a pain signal in the nerves before it reaches the brain, which should not carry the addiction risk of opioids. Vertex already sells a drug of this kind."
+  ],
+  "slug": "latigo"
+ },
+ "BRVE": {
+  "n": "Braveheart Bio",
+  "g": "bio",
+  "line": "Is testing a pill for thickened hearts",
+  "what": [
+   "In this inherited condition the heart muscle grows thick and squeezes too hard. The pill relaxes it. The drug came from Hengrui in China, and rivals already sell similar ones."
+  ],
+  "slug": "braveheart-bio"
+ },
+ "ATTO": {
+  "n": "Attovia",
+  "g": "bio",
+  "line": "Is testing drugs for severe, lasting itch",
+  "what": [
+   "Attovia makes small antibodies that grip a target in two places. Its first aims at the signal that makes skin itch."
+  ],
+  "slug": "attovia"
+ },
+ "APMD": {
+  "n": "Apnimed",
+  "g": "bio",
+  "line": "Has a pill for sleep apnoea",
+  "what": [
+   "In sleep apnoea the throat closes at night and breathing stops for moments. The usual treatment is a mask and pump, which many people give up. Apnimed's pill acts on the throat muscles instead."
+  ],
+  "numbers": [
+   "It shows a profit of $145 million for the twelve months to September 2026, which is unusual for a drug developer. The operating profit was only $12 million, so most of it came from something other than running the business."
+  ],
+  "slug": "apnimed"
+ },
+ "SCTX": {
+  "n": "Scribe",
+  "g": "bio",
+  "line": "Uses gene editing to lower cholesterol for good",
+  "what": [
+   "Scribe uses CRISPR, a tool that changes genes inside the body. The hope is one treatment in place of years of tablets."
+  ],
+  "slug": "scribe"
+ },
+ "KARD": {
+  "n": "Kardigan",
+  "g": "bio",
+  "line": "Is testing several heart drugs at once",
+  "what": [
+   "Kardigan is large for a new drug company, with 241 staff. It aims at the causes of heart disease rather than its symptoms."
+  ],
+  "slug": "kardigan"
+ },
+ "PBLS": {
+  "n": "Parabilis",
+  "g": "bio",
+  "line": "Is testing drugs that reach \"undruggable\" cancer targets",
+  "what": [
+   "Many cancer proteins have no pocket for a normal drug to sit in. Parabilis makes short, coiled proteins that can get inside cells and block them."
+  ],
+  "slug": "parabilis"
+ },
+ "ODTX": {
+  "n": "Odyssey",
+  "g": "bio",
+  "line": "Is testing a pill for inflamed bowels",
+  "what": [
+   "Its lead drug is in a mid-stage trial for ulcerative colitis, a painful bowel disease. Others aim at autoimmune illness."
+  ],
+  "slug": "odyssey"
+ },
+ "SPTX": {
+  "n": "Seaport",
+  "g": "bio",
+  "line": "Is testing new drugs for depression and anxiety",
+  "what": [
+   "Some useful molecules are destroyed by the liver when swallowed. Seaport attaches them to a carrier that takes another route, so that they can be given as a pill."
+  ],
+  "slug": "seaport"
+ },
+ "AVLN": {
+  "n": "Avalyn",
+  "g": "bio",
+  "line": "Is testing inhaled drugs for scarred lungs",
+  "what": [
+   "Two pills already slow lung scarring, but side effects make many patients stop. Avalyn puts the same medicines into a mist, so more reaches the lungs and less the rest of the body."
+  ],
+  "slug": "avalyn"
+ },
+ "GENB": {
+  "n": "Generate",
+  "g": "bio",
+  "line": "Uses AI to design protein drugs",
+  "what": [
+   "Its first drug is an injection for severe asthma that may be needed only twice a year. It is a crowded field, and other listings here have the same target."
+  ],
+  "slug": "generate"
+ },
+ "AGMB": {
+  "n": "AgomAb",
+  "g": "bio",
+  "line": "Is testing a pill for scarred bowels",
+  "what": [
+   "Crohn's disease can narrow the gut with scar tissue, and surgery is often the only answer. This Belgian company's pill acts in the gut to slow the scarring."
+  ],
+  "slug": "agomab"
+ },
+ "SGP": {
+  "n": "SpyGlass Pharma",
+  "g": "bio",
+  "line": "Is testing a lens that treats glaucoma after cataract surgery",
+  "what": [
+   "Millions of people have a clouded lens replaced each year. SpyGlass attaches a slow-release drug to the new lens, to control eye pressure without daily drops."
+  ],
+  "slug": "spyglass-pharma"
+ },
+ "EIKN": {
+  "n": "Eikon",
+  "g": "bio",
+  "line": "Is testing cancer drugs",
+  "what": [
+   "Eikon has several cancer drugs in trials and a microscope system that watches single proteins move in living cells."
+  ],
+  "watch": [
+   [
+    "Spending is large",
+    "It lost $337 million in twelve months. The share has fallen by more than two-thirds."
+   ]
+  ],
+  "slug": "eikon"
+ },
+ "AKTS": {
+  "n": "Aktis Oncology",
+  "g": "bio",
+  "line": "Is testing drugs that carry radiation to tumours",
+  "what": [
+   "A small protein finds the tumour and brings a radioactive atom with it. The aim is to hit the cancer and spare what is around it."
+  ],
+  "slug": "aktis-oncology"
+ },
+ "VVVV": {
+  "n": "vVARDIS",
+  "g": "health",
+  "line": "Sells a treatment for early tooth decay without drilling",
+  "what": [
+   "This Swiss company sells Curodont, a liquid that a dentist puts on an early cavity to help the enamel rebuild. It works only before there is a hole."
+  ],
+  "slug": "vvardis"
+ },
+ "MOBI": {
+  "n": "Mobia Medical",
+  "g": "health",
+  "line": "Sells an implant that helps stroke patients use their arms",
+  "what": [
+   "A small device under the skin stimulates a nerve in the neck during physiotherapy, which helps the brain relearn a movement. It is approved in the US and already on sale."
+  ],
+  "slug": "mobia-medical"
+ },
+ "ALMR": {
+  "n": "Alamar",
+  "g": "health",
+  "line": "Makes machines that find tiny traces of disease in blood",
+  "what": [
+   "Alamar sells laboratory machines and test kits that measure proteins too scarce for older methods. Researchers use them to look for early signs of Alzheimer's and other illness."
+  ],
+  "numbers": [
+   "Sales tripled to $74 million in 2025 and reached $114 million in the latest twelve months. It still loses about $50 million a year."
+  ],
+  "slug": "alamar"
+ },
+ "GMRS": {
+  "n": "Global Medical Response",
+  "g": "health",
+  "line": "Runs ambulances and medical helicopters",
+  "what": [
+   "One of the largest ambulance companies in the US, with about 34,000 staff. It answers emergency calls, moves patients between hospitals and flies helicopters."
+  ],
+  "numbers": [
+   "Sales are about $6 billion a year. Interest on $4.6 billion of debt takes most of the operating profit."
+  ],
+  "watch": [
+   [
+    "Who pays the bill",
+    "Much depends on what insurers and government health schemes will pay for each trip."
+   ]
+  ],
+  "slug": "global-medical-response"
+ },
+ "EXYN": {
+  "n": "Exyn",
+  "g": "ai",
+  "line": "Makes drones that map mines without GPS",
+  "what": [
+   "Exyn's drones and scanners find their own way in tunnels where there is no satellite signal, and build a 3D map."
+  ],
+  "watch": [
+   [
+    "Down 90%",
+    "It had $2.2 million of cash at the end of September and spends more than that every quarter."
+   ]
+  ],
+  "slug": "exyn"
+ },
+ "VIDA": {
+  "n": "Vida Global",
+  "g": "ai",
+  "line": "Sells AI agents that answer business phones",
+  "what": [
+   "Small firms use its software to take calls, reply to messages and book appointments. It is tiny: sales were $1.2 million in the latest twelve months."
+  ],
+  "slug": "vida-global"
+ },
+ "DSC": {
+  "n": "DSC Holdings",
+  "g": "ai",
+  "line": "Makes software for used-car dealers in China",
+  "what": [
+   "Its DaFengChe system runs a dealer's stock, customers and sales."
+  ],
+  "watch": [
+   [
+    "Down 90% in six months",
+    "It was sold at $17 and closed at $1.77 on 24 December. Two days earlier, the lock-up ended on nearly all of its shares."
+   ]
+  ],
+  "slug": "dsc-holdings"
+ },
+ "MWC": {
+  "n": "Micware",
+  "g": "ai",
+  "line": "Makes navigation and dashboard software for cars",
+  "what": [
+   "A Japanese company that writes the software behind the screens in cars. It is profitable, on sales of about 22 billion yen a year."
+  ],
+  "slug": "micware"
+ },
+ "SWMR": {
+  "n": "Swarmer",
+  "g": "space",
+  "line": "Makes software that lets one person fly many drones",
+  "what": [
+   "Swarmer's software makes a group of drones work together. It grew out of the war in Ukraine."
+  ],
+  "watch": [
+   [
+    "A price that ran away",
+    "It was sold at $5 in March, reached $83.30, and is now under $7. Sales in the latest twelve months were less than $300,000."
+   ]
+  ],
+  "slug": "swarmer"
+ },
+ "ROC": {
+  "n": "Rank One Computing",
+  "g": "ai",
+  "line": "Makes face and fingerprint recognition software",
+  "what": [
+   "US police and the military are among the users of this kind of software. Sales are about $19 million a year."
+  ],
+  "slug": "rank-one-computing"
+ },
+ "TP": {
+  "n": "Ticketplus",
+  "g": "ai",
+  "line": "Sells concert and match tickets in Latin America",
+  "what": [
+   "It runs ticket sales, entry gates and payments for events in 12 countries, including Brazil. It is small and profitable."
+  ],
+  "slug": "ticketplus"
+ },
+ "AADX": {
+  "n": "Applied Aerospace & Defense",
+  "g": "space",
+  "line": "Makes fuel tanks, nose cones and other rocket parts",
+  "what": [
+   "It makes light, tough structures for rockets, satellites, missiles and military aircraft."
+  ],
+  "numbers": [
+   "Sales were $635 million in the twelve months to September 2026, with a loss of $146 million."
+  ],
+  "watch": [
+   [
+    "Less than half the offer",
+    "It was sold at $20. The lock-up on 138 million shares ended on 30 November."
+   ]
+  ],
+  "slug": "applied-aerospace-defense"
+ },
+ "ELMT": {
+  "n": "Elmet",
+  "g": "space",
+  "line": "Makes parts from tungsten and other heat-proof metals",
+  "what": [
+   "Tungsten and molybdenum stay solid at temperatures that melt steel. Elmet shapes them for weapons, aircraft, X-ray machines and chip factories. China controls much of the world's supply of the raw metal."
+  ],
+  "slug": "elmet"
+ },
+ "STDN": {
+  "n": "Standard Nuclear",
+  "g": "energy",
+  "line": "Makes fuel for small nuclear reactors",
+  "what": [
+   "Many new reactor designs need a fuel called TRISO: grains of uranium, each sealed in a hard shell. Standard Nuclear makes it in Tennessee."
+  ],
+  "watch": [
+   [
+    "Its customers are not running yet",
+    "Most of the reactors that would use the fuel are still on paper."
+   ],
+   [
+    "Shares free to sell on 12 January 2027",
+    "About 151 million, nearly all of the company."
+   ]
+  ],
+  "slug": "standard-nuclear"
+ },
+ "FISN": {
+  "n": "Deep Fission",
+  "g": "energy",
+  "line": "Wants to put nuclear reactors a mile underground",
+  "what": [
+   "The idea is to lower a small reactor down a drilled hole, so that rock and water do the work of a containment building. It has not built one."
+  ],
+  "watch": [
+   [
+    "Down more than 80%",
+    "It was offered at $16 and is under $3. The lock-ups ended in December."
+   ]
+  ],
+  "slug": "deep-fission"
+ },
+ "EROC": {
+  "n": "ERock",
+  "g": "energy",
+  "line": "Rents out small gas power plants to businesses",
+  "what": [
+   "ERock puts gas generators at data centres, shops and factories, for backup or while they wait for a grid connection."
+  ],
+  "numbers": [
+   "Sales rose from $128 million in 2024 to $183 million in 2025, and $278 million in the latest twelve months. It still makes a loss."
+  ],
+  "slug": "erock"
+ },
+ "EROK": {
+  "n": "EagleRock Land",
+  "g": "energy",
+  "line": "Owns land in Texas and charges oil companies to use it",
+  "what": [
+   "EagleRock does not drill. It owns or controls about 236,000 acres in the Permian Basin, and is paid when oil companies cross it, use its water or bury their waste."
+  ],
+  "slug": "eaglerock-land"
+ },
+ "WHK": {
+  "n": "WhiteHawk Minerals",
+  "g": "energy",
+  "line": "Collects a share of other companies' natural gas sales",
+  "what": [
+   "WhiteHawk owns the rights to gas under the ground in the Marcellus and Haynesville fields. Others pay to drill, and it takes a cut. Its income rises and falls with the gas price."
+  ],
+  "slug": "whitehawk-minerals"
+ },
+ "HMH": {
+  "n": "HMH",
+  "g": "energy",
+  "line": "Makes drilling equipment for oil rigs",
+  "what": [
+   "HMH sells and repairs the heavy machines on offshore and onshore rigs, from the US and Norway. Sales have slipped from $843 million in 2024 to $716 million in the latest twelve months."
+  ],
+  "slug": "hmh"
+ },
+ "APC": {
+  "n": "Arko Petroleum",
+  "g": "energy",
+  "line": "Delivers petrol to filling stations",
+  "what": [
+   "It buys fuel in bulk and sells it to petrol stations, including those of its parent, Arko. Sales are over $6 billion a year but profit is about $42 million, because very little is kept on each litre."
+  ],
+  "slug": "arko-petroleum"
+ },
+ "FOIL": {
+  "n": "Londian Wason",
+  "g": "build",
+  "line": "Makes copper foil for batteries and circuit boards",
+  "what": [
+   "Every lithium battery and circuit board contains a very thin sheet of copper. This Chinese company makes it."
+  ],
+  "numbers": [
+   "It made a loss in 2024 and a small profit in 2025. The latest twelve months were much better, with a profit of about 400 million yuan."
+  ],
+  "watch": [
+   [
+    "Heavy borrowing",
+    "Debt was about 14 billion yuan at the latest count."
+   ]
+  ],
+  "slug": "londian-wason"
+ },
+ "SNSC": {
+  "n": "SunScout",
+  "g": "build",
+  "line": "Makes solar-powered robot lawnmowers",
+  "what": [
+   "A company with 26 staff and about $4 million of sales a year."
+  ],
+  "watch": [
+   [
+    "Down 95% in four months",
+    "It was sold at $5 and is now worth 23 cents. Very small overseas listings like this one have often fallen hard."
+   ]
+  ],
+  "slug": "sunscout"
+ },
+ "PPHC": {
+  "n": "Public Policy Holding",
+  "g": "build",
+  "line": "Owns lobbying firms in Washington",
+  "what": [
+   "Companies hire its firms to speak to politicians, handle a crisis or follow new laws. It was already listed in London."
+  ],
+  "slug": "public-policy-holding"
+ },
+ "MDRN": {
+  "n": "Modern Mining",
+  "g": "mine",
+  "line": "Gets gold and copper out of old electronics",
+  "what": [
+   "It crushes old circuit boards and phones and recovers the metal with water instead of burning them. It has three staff and no sales."
+  ],
+  "slug": "modern-mining"
+ },
+ "AMRO": {
+  "n": "Amaero",
+  "g": "mine",
+  "line": "Makes metal powders for 3D printing",
+  "what": [
+   "Its powders are printed into parts for rockets, missiles and engines. It was already listed in Australia and moved to the US."
+  ],
+  "slug": "amaero"
+ },
+ "IMC": {
+  "n": "IMC Rare Earths",
+  "g": "mine",
+  "line": "Is looking for rare earths in Brazil",
+  "what": [
+   "Rare earths go into the magnets in electric cars and wind turbines, and China supplies most of them. IMC has exploration rights over about 111,700 acres. It has no mine yet."
+  ],
+  "slug": "imc-rare-earths"
+ },
+ "SIND": {
+  "n": "Sinda",
+  "g": "mine",
+  "line": "Is looking for silver and gold in Mexico",
+  "what": [
+   "It owns one property near San Miguel de Allende and is still drilling to find out what is there. The lock-up on 139 million shares, most of the company, ended on 23 December 2026."
+  ],
+  "slug": "sinda"
+ },
+ "SSMR": {
+  "n": "Sunshine Silver",
+  "g": "mine",
+  "line": "Wants to reopen a famous silver mine in Idaho",
+  "what": [
+   "The Sunshine mine was once one of the richest silver mines in the US. The company plans to bring it back, with a refinery."
+  ],
+  "slug": "sunshine-silver"
+ },
+ "REA": {
+  "n": "Rare Earths Americas",
+  "g": "mine",
+  "line": "Is looking for rare earths in Georgia and Brazil",
+  "what": [
+   "It has three exploration projects and no sales."
+  ],
+  "watch": [
+   [
+    "From $30 to $4",
+    "It was sold at $19 and touched $30.02."
+   ]
+  ],
+  "slug": "rare-earths-americas"
+ },
+ "SBMT": {
+  "n": "Silver Bow Mining",
+  "g": "mine",
+  "line": "Is looking for silver in Butte, Montana",
+  "what": [
+   "Butte was one of the great mining towns of America. This company is drilling in the old district. It had about $10 million of cash at the last count, and used far more than that in a year."
+  ],
+  "slug": "silver-bow-mining"
+ },
+ "GMTL": {
+  "n": "Guardian Metal",
+  "g": "mine",
+  "line": "Is looking for tungsten in Nevada",
+  "what": [
+   "Tungsten is needed for weapons and cutting tools, and the US mines almost none. Guardian's main project is Pilot Mountain in Nevada. The company is based in London, has seven staff and no sales."
+  ],
+  "watch": [
+   [
+    "Down about three-quarters",
+    "It was sold at $16.35 and reached $22.21."
+   ]
+  ],
+  "slug": "guardian-metal"
+ },
+ "JAGU": {
+  "n": "Jaguar Uranium",
+  "g": "mine",
+  "line": "Is looking for uranium in Colombia and Argentina",
+  "what": [
+   "Its main project, called Berlin, is in Colombia, where the rock also holds other metals such as vanadium and rare earths. It has further land in Argentina. It has three staff and no sales."
+  ],
+  "watch": [
+   [
+    "A few months from $4 to 63 cents",
+    "The US exchanges can remove a share that stays under $1."
+   ]
+  ],
+  "slug": "jaguar-uranium"
+ },
+ "OIG": {
+  "n": "Orion180",
+  "g": "bank",
+  "line": "Insures homes in storm-prone states",
+  "what": [
+   "Based in Florida, it sells home and flood insurance through its own software. It is profitable. One bad hurricane season can change that."
+  ],
+  "slug": "orion180"
+ },
+ "ASBH": {
+  "n": "American Savings Bank",
+  "g": "bank",
+  "line": "One of Hawaii's largest banks",
+  "what": [
+   "An old-fashioned bank: it takes deposits and lends on homes and businesses in Hawaii. It used to belong to the state's electricity company."
+  ],
+  "slug": "american-savings-bank"
+ },
+ "FCBM": {
+  "n": "First Carolina",
+  "g": "bank",
+  "line": "Local bank in the south-east of the US",
+  "what": [
+   "It takes deposits and lends to businesses and homeowners. It also provides banking behind other firms' apps."
+  ],
+  "slug": "first-carolina"
+ },
+ "FRBT": {
+  "n": "Forbright",
+  "g": "bank",
+  "line": "Bank that lends to mid-sized firms",
+  "what": [
+   "Based near Washington, it gathers savings online and lends to companies, clinics and property owners."
+  ],
+  "slug": "forbright"
+ },
+ "AGBK": {
+  "n": "Agi",
+  "g": "bank",
+  "line": "Lends to pensioners and workers in Brazil",
+  "what": [
+   "Agi pays out Brazilian state pensions and lends against them, so repayments come straight from the pension."
+  ],
+  "numbers": [
+   "Profit more than doubled from 422 million reais in 2023 to 1.04 billion in 2025, and slipped to 878 million in the latest twelve months."
+  ],
+  "watch": [
+   [
+    "Rules set by the government",
+    "Brazil decides how much of a pension may go on loan repayments, and at what rate of interest."
+   ]
+  ],
+  "slug": "agi"
+ },
+ "YSWY": {
+  "n": "Yesway",
+  "g": "shop",
+  "line": "Runs petrol station shops famous for burritos",
+  "what": [
+   "Yesway owns shops in small towns, many under the Allsup's name in Texas and New Mexico. It is profitable."
+  ],
+  "slug": "yesway"
+ },
+ "BUDA": {
+  "n": "Buda Juice",
+  "g": "shop",
+  "line": "Makes fresh juice for supermarkets",
+  "what": [
+   "A small, profitable company in Dallas, with sales of about $16 million a year."
+  ],
+  "slug": "buda-juice"
+ },
+ "NHP": {
+  "n": "National Healthcare Properties",
+  "g": "prop",
+  "line": "Owns senior housing and doctors' offices",
+  "what": [
+   "A property trust that is moving towards homes for older people. It has lost money each year shown, partly because buildings are written down in value over time."
+  ],
+  "slug": "national-healthcare-properties"
+ }
+}

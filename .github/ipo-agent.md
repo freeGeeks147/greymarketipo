@@ -1,7 +1,7 @@
 # IPO data update
 
 Instructions for a scheduled Claude session, meant to run each weekday evening (India time).
-It updates the files in `data/` and nothing else. The owner is **not registered with SEBI**, so the
+It updates the files in `data/` and nothing else (the US script below writes there too). The owner is **not registered with SEBI**, so the
 site carries facts only. Accuracy matters more than speed: leave out what you cannot confirm.
 
 ## Each run
@@ -24,9 +24,28 @@ site carries facts only. Accuracy matters more than speed: leave out what you ca
 8. Run `node --test` and `node build.js`. Fix the data if they fail. Never weaken a check.
 9. Commit as `IPO update YYYY-MM-DD` and publish to `main`. Summarise what changed, with sources.
 
+## US section, each run
+
+The US is the main focus of the site. Do this as well as the steps above.
+
+1. Run `node scripts/us-update.js`. It refreshes `data/us.json`: prices, accounts, lock-up dates and filings.
+   Never edit that file by hand. If the script fails, keep the old file and say so.
+2. It prints the tickers that have no text yet. Write an entry for each in `data/us-text.json`, copying the shape
+   of an existing one: `n` (short name), `slug`, `g` (industry key from `src/us.js`), `line` (what it does, one
+   line, no full stop), `what` (one to three short sentences). A company with no entry is not shown.
+3. For well-known or large listings also write `raised` ($ million), `first` (first trade), `day1` (first close),
+   `numbers`, `watch` and `source`. Only from news reports that agree. Leave out what you cannot confirm.
+4. Prices quoted inside `watch` and `numbers` go stale. When a share has moved a lot, or a lock-up or result has
+   passed, reread its entry and correct it.
+5. Update `data/us-pipeline.json`: new filings worth knowing, price ranges, delays, withdrawals. Remove a company once it lists.
+6. Rewrite `us` in `data/briefing.json`: it is the lead story on the front page. `{count}`, `{below}`, `{above}`,
+   `{halved}`, `{doubled}` and `{median}` are filled in from the data. Say something a table cannot.
+7. SpaceX, Anthropic, LIS Technologies and companies still waiting to list also have entries in `data/ipos.json` and `data/companies.json`. Keep both in step.
+8. In January 2027 the year in `scripts/us-update.js` stays 2026 until there are about 20 new listings. Ask the owner before changing it.
+
 ## Rules
 
-- At least two different websites for each IPO. Prefer the prospectus, SEBI, NSE, BSE, SEC EDGAR and established news.
+- At least two different websites for each Indian IPO, and for any US entry in `ipos.json`. Prefer the prospectus, SEBI, NSE, BSE, SEC EDGAR and established news.
 - If sources disagree, use what most say and add a plain line to `check`. If there is no majority, use `null`.
 - Never publish grey market premium, kostak or "subject to sauda" figures, from any source.
 - Never write a rating, a recommendation, an expected listing price or a reason to apply or stay away.

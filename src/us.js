@@ -1,0 +1,38 @@
+'use strict';
+/* Joins the US numbers (data/us.json) with the written text (data/us-text.json). */
+const L = require('./lib.js');
+const GROUPS = {
+  ai: ['ai-and-software', 'AI and software', 'Chips, AI models, apps and the software that companies run on.'],
+  bio: ['drugs-and-biotech', 'Drugs and biotech', 'The largest group by far. Most have nothing on sale yet and live on the money they raised.'],
+  health: ['health-devices', 'Health devices and care', 'Companies that already sell equipment or care, so sales tell you more here than in biotech.'],
+  space: ['space-and-defence', 'Space and defence', 'Rockets, satellites, drones and parts. Governments are the main customers.'],
+  energy: ['energy-and-nuclear', 'Energy and nuclear', 'From gas engines that run today to reactors that do not exist yet.'],
+  build: ['industry-and-data-centres', 'Industry and data centres', 'Companies that make, install or rent out the equipment behind factories and data centres.'],
+  mine: ['mining', 'Mining and metals', 'Mostly explorers with a piece of land, a plan and no sales.'],
+  bank: ['banks-and-money', 'Banks, payments and insurance', 'Lenders, payment apps, insurers and investment firms.'],
+  shop: ['shops-and-brands', 'Shops and brands', 'Names you could walk into, ride or drink.'],
+  prop: ['property', 'Property', 'Trusts that own buildings and pay out most of the rent.']
+};
+const CUR = { JPY: 'yen', KRW: 'won', CNY: 'yuan', BRL: 'reais', AUD: 'Australian dollars', EUR: 'euros' };
+const unit = (max) => (max >= 1e7 ? [1e6, 'trillion'] : max >= 1e4 ? [1e3, 'billion'] : [1, 'million']);
+const usd = (m) => (m == null ? null : m >= 1e6 ? `$${(m / 1e6).toFixed(2)} trillion` : m >= 1000 ? `$${(m / 1000).toFixed(m >= 1e5 ? 0 : 1)} billion` : `$${L.num(m, m < 10 ? 1 : 0)} million`);
+const mid = (v) => { const s = [...v].sort((a, b) => a - b), n = s.length; return n ? (s[(n - 1) >> 1] + s[n >> 1]) / 2 : null; };
+
+module.exports = function load(us, text, ipos) {
+  const mine = Object.fromEntries(ipos.filter((i) => i.market === 'US').map((i) => [i.ticker, i]));
+  const list = us.list.filter((r) => text[r.t]).map((r) => {
+    const x = text[r.t];
+    return { ...r, ...x, legal: r.n, day1: x.day1 || r.day1, ipo: mine[r.t] || null, ret: x.unusual ? null : (r.last / r.offer - 1) * 100 };
+  });
+  const by = Object.fromEntries(list.map((r) => [r.t, r])), seen = {};
+  const unlocks = [...us.unlocks, ...ipos.filter((i) => i.market === 'US').flatMap((i) => (i.unlocks || []).map((u) => ({ t: i.ticker, date: u.date, text: u.text })))]
+    .filter((u) => by[u.t] && !seen[u.t + u.date + (u.shares || '')] && (u.shares || !seen[u.t + u.date]) && (seen[u.t + u.date] = seen[u.t + u.date + (u.shares || '')] = true))
+    .map((u) => { const r = by[u.t], all = r.mc && r.last ? r.mc * 1e6 / r.last : 0, p = u.shares && all ? u.shares / all * 100 : null; return { ...u, r, part: p && p <= 100 ? p : null }; })
+    .sort((a, b) => a.date.localeCompare(b.date) || a.t.localeCompare(b.t));
+  const stat = (l) => { const v = l.map((r) => r.ret).filter((x) => x != null); return { count: v.length, below: v.filter((x) => x < 0).length, above: v.filter((x) => x > 0).length, halved: v.filter((x) => x <= -50).length, doubled: v.filter((x) => x >= 100).length, median: mid(v) }; };
+  const steps = [['Down half or more', -1e9, -50], ['Down 20% to 50%', -50, -20], ['Down up to 20%', -20, 0], ['Up to 20% higher', 0, 20], ['Up 20% to 100%', 20, 100], ['Doubled or more', 100, 1e9]];
+  const stats = { ...stat(list), asOf: us.asOf, source: us.source, buckets: steps.map(([n, a, b]) => [n, list.filter((r) => r.ret != null && (r.ret > a || (a >= 100 && r.ret === a)) && (a < 0 ? r.ret <= b && r.ret < 0 || (b === -50 && r.ret <= -50) : r.ret < b)).length]) };
+  const groups = Object.entries(GROUPS).map(([k, [slug, name, blurb]]) => { const l = list.filter((r) => r.g === k); return { k, slug, name, blurb, list: l, ...stat(l) }; });
+  return { list, by, unlocks, stats, groups, group: Object.fromEntries(groups.map((g) => [g.k, g])), asOf: us.asOf, source: us.source, year: us.year, raw: us };
+};
+Object.assign(module.exports, { GROUPS, CUR, unit, usd, mid });

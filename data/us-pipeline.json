@@ -1,0 +1,166 @@
+{
+ "checked": "2026-12-24",
+ "filed": [
+  {
+   "n": "American Barrick Gold",
+   "t": "ABGC",
+   "filed": "2026-11-10",
+   "g": "mine",
+   "what": "Barrick's gold mines in Nevada and the Dominican Republic, most of them shared with another miner, Newmont. They produced 2 million ounces in 2025. The money would go to the parent, which expects to keep most of the shares.",
+   "state": "No price yet. Renaissance Capital thinks it could raise up to $6 billion"
+  },
+  {
+   "n": "SB Energy",
+   "t": "SBE",
+   "filed": "2026-09-01",
+   "g": "build",
+   "what": "Builds giant data centres and the power plants to run them. SoftBank backs it. Press reports put the sale at $5 billion to $7 billion.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Nscale",
+   "t": "NSCL",
+   "slug": "nscale",
+   "filed": "2026-09-18",
+   "g": "ai",
+   "what": "British company that builds and rents out data centres for AI.",
+   "state": "No price yet. Updated its papers in November"
+  },
+  {
+   "n": "DayOne Data Centers",
+   "t": "DODC",
+   "filed": "2026-10-05",
+   "g": "build",
+   "what": "Runs data centres in ten markets outside the US and China, mostly rented by seven very large technology companies.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Aggreko",
+   "t": "AGKO",
+   "filed": "2026-08-24",
+   "g": "energy",
+   "what": "Rents out generators and cooling for events, factories and data centres around the world. Based in Scotland. The sale may raise about $1.5 billion.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Oura",
+   "t": "OURA",
+   "filed": "2026-09-03",
+   "g": "health",
+   "what": "Makes the smart ring that tracks sleep and heart rate.",
+   "state": "Set a range of $40 to $44, then postponed on 29 September. No new date"
+  },
+  {
+   "n": "Wella",
+   "t": "WELA",
+   "filed": "2026-08-31",
+   "g": "shop",
+   "what": "Hair colour, shampoo and nail polish, sold in more than 100 countries. Sales were $2.9 billion last year. Owned by the investment firm KKR.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Tailored Brands",
+   "t": "MW",
+   "filed": "2026-07-10",
+   "g": "shop",
+   "what": "Owns Men's Wearhouse, the American chain for buying and renting suits. It went through bankruptcy in 2020.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Core Specialty",
+   "t": "CORE",
+   "filed": "2026-11-16",
+   "g": "bank",
+   "what": "Insures unusual business risks that ordinary insurers turn down. Started in 2020.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Bamboo Insurance",
+   "t": "BMB",
+   "filed": "2026-08-28",
+   "g": "bank",
+   "what": "Sells and manages home insurance while other companies carry the risk.",
+   "state": "Has shown a range of $18 to $20"
+  },
+  {
+   "n": "Centinel Spine",
+   "t": "CNTL",
+   "filed": "2026-10-07",
+   "g": "health",
+   "what": "Makes replacement discs for bad backs and necks, so that the bones need not be fused.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Earlens",
+   "t": "EARS",
+   "filed": "2026-11-24",
+   "g": "health",
+   "what": "Makes a hearing aid that vibrates the eardrum directly, and runs hearing clinics.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Artios Pharma",
+   "t": "DDR",
+   "slug": "artios-pharma",
+   "filed": "2026-12-18",
+   "g": "bio",
+   "what": "Tests cancer drugs that stop tumours repairing themselves.",
+   "state": "Wants up to $100 million"
+  },
+  {
+   "n": "Diagonal Therapeutics",
+   "t": "DIAG",
+   "slug": "diagonal-therapeutics",
+   "filed": "2026-12-18",
+   "g": "bio",
+   "what": "Tests antibody drugs for blood vessel disease.",
+   "state": "Wants up to $100 million"
+  },
+  {
+   "n": "BluGlass",
+   "t": "BLSR",
+   "filed": "2026-12-21",
+   "g": "space",
+   "what": "Makes tiny visible-light lasers for defence and quantum computing. Already listed in Australia.",
+   "state": "No price yet"
+  },
+  {
+   "n": "Simwon America",
+   "t": "SWA",
+   "filed": "2026-10-09",
+   "g": "build",
+   "what": "Makes metal body parts for electric cars. It works with Tesla.",
+   "state": "Has shown a range of $18 to $22"
+  }
+ ],
+ "talked": [
+  {
+   "n": "OpenAI",
+   "what": "The maker of ChatGPT said in June 2026 that it had sent draft papers to the SEC in private. Press reports say public papers could come from late February 2027. Its last confirmed value was $852 billion."
+  },
+  {
+   "n": "Databricks",
+   "what": "Sells software for storing and studying company data. It was valued at $134 billion in February 2026, and a listing is not expected before 2027."
+  },
+  {
+   "n": "Stripe",
+   "what": "Handles card payments for websites. It has said more than once that it is in no hurry."
+  }
+ ],
+ "withdrawn": [
+  {
+   "n": "OPay",
+   "what": "The African payments app filed on 9 October and withdrew on 30 October."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Stock Analysis, IPO filings",
+   "url": "https://stockanalysis.com/ipos/filings/"
+  },
+  {
+   "name": "Renaissance Capital news",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  }
+ ]
+}

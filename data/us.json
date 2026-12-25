@@ -1,0 +1,4170 @@
+{
+ "year": 2026,
+ "asOf": "2026-12-24",
+ "source": {
+  "name": "Stock Analysis",
+  "url": "https://stockanalysis.com/ipos/2026/"
+ },
+ "count": {
+  "all": 274,
+  "filed": 484
+ },
+ "list": [
+  {
+   "t": "LIS",
+   "n": "LIS Technologies Inc.",
+   "date": "2026-12-16",
+   "offer": 6,
+   "last": 9.825,
+   "day1": null,
+   "hi": null,
+   "lo": null,
+   "mc": 735,
+   "staff": 29,
+   "ex": "Nasdaq",
+   "industry": "Uranium",
+   "cik": "1973276",
+   "fin": null
+  },
+  {
+   "t": "ANT",
+   "n": "Anthropic, PBC",
+   "date": "2026-11-19",
+   "offer": 83,
+   "last": 157.05,
+   "asOf": "2026-12-24",
+   "day1": 97.17,
+   "hi": 161.87,
+   "lo": 73.85,
+   "mc": 2148428,
+   "staff": 5300,
+   "ex": "Nasdaq",
+   "industry": "Software - Infrastructure",
+   "cik": "2130357",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 41, 386, 4585 ],
+    "op": [ -551, -2980, -8060 ],
+    "net": [ -1531, -8309, -41965 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 35282,
+     "op": -4096,
+     "net": -120897
+    },
+    "cash": 131845,
+    "debt": 133312,
+    "fcf": 5011
+   }
+  },
+  {
+   "t": "MDRN",
+   "n": "Modern Mining Technology Corp.",
+   "date": "2026-11-13",
+   "offer": 4.25,
+   "last": 2.69,
+   "asOf": "2026-12-24",
+   "day1": 4.1,
+   "hi": 6.25,
+   "lo": 1.55,
+   "mc": 40.3,
+   "staff": 3,
+   "ex": "NYSE American",
+   "industry": "Other Industrial Metals & Mining",
+   "cik": "1898722",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -2.3, -1.8, -2.1 ],
+    "net": [ -2.7, -2.3, -38.4 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -5.6,
+     "net": -30.8
+    },
+    "cash": 0.3,
+    "debt": 5.5,
+    "fcf": -3.3
+   }
+  },
+  {
+   "t": "VVVV",
+   "n": "vVARDIS Holding AG",
+   "date": "2026-11-13",
+   "offer": 18,
+   "last": 16.66,
+   "asOf": "2026-12-24",
+   "day1": 16.5,
+   "hi": 18.785,
+   "lo": 13.4,
+   "mc": 883,
+   "staff": 153,
+   "ex": "NYSE",
+   "industry": "Household & Personal Products",
+   "cik": "1907709",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 12.2, 30.2 ],
+    "op": [ -30.4, -41.4 ],
+    "net": [ -34.7, -56.5 ],
+    "latest": {
+     "to": "2026-06-30",
+     "sales": 49.7,
+     "op": -34.2,
+     "net": -52.2
+    },
+    "cash": 29,
+    "debt": 86.4,
+    "fcf": -10.6
+   }
+  },
+  {
+   "t": "WWB",
+   "n": "Windward Bio Group AG",
+   "date": "2026-11-13",
+   "offer": 17,
+   "last": 27.96,
+   "asOf": "2026-12-24",
+   "day1": 28.5,
+   "hi": 34.38,
+   "lo": 18.35,
+   "mc": 1623,
+   "staff": 33,
+   "ex": null,
+   "industry": "Biotechnology",
+   "cik": "2145089",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -2.4, -51.8 ],
+    "net": [ -2.4, -48.3 ],
+    "latest": {
+     "to": "2026-06-30",
+     "sales": null,
+     "op": -73.2,
+     "net": -68.2
+    },
+    "cash": 186,
+    "debt": 0.5,
+    "fcf": -50
+   }
+  },
+  {
+   "t": "ASPE",
+   "n": "Aspen Neuroscience, Inc.",
+   "date": "2026-10-30",
+   "offer": 15,
+   "last": 14.11,
+   "asOf": "2026-12-24",
+   "day1": 14.89,
+   "hi": 17.16,
+   "lo": 11.2,
+   "mc": 417,
+   "staff": 123,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2124080",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -53.5, -59.3 ],
+    "net": [ -48.6, -62.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -78.4,
+     "net": -76.2
+    },
+    "cash": 48.1,
+    "debt": 17.9,
+    "fcf": -76.9
+   }
+  },
+  {
+   "t": "BBTX",
+   "n": "Bambusa Therapeutics, Inc.",
+   "date": "2026-10-30",
+   "offer": 16,
+   "last": 15.03,
+   "asOf": "2026-12-24",
+   "day1": 14.99,
+   "hi": 20.72,
+   "lo": 13.6,
+   "mc": 781,
+   "staff": 30,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2044950",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -16.7, -40.7 ],
+    "net": [ -16.5, -41.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -52.7,
+     "net": -53.7
+    },
+    "cash": 57.2,
+    "debt": null,
+    "fcf": -43.9
+   }
+  },
+  {
+   "t": "LYCA",
+   "n": "Lycia Therapeutics, Inc.",
+   "date": "2026-10-23",
+   "offer": 18,
+   "last": 46.81,
+   "asOf": "2026-12-24",
+   "day1": 30,
+   "hi": 51.26,
+   "lo": 22.19,
+   "mc": 2701,
+   "staff": 31,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1806540",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 14.9, 6.7 ],
+    "op": [ -32.5, -39.9 ],
+    "net": [ -26.5, -36.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1.9,
+     "op": -41.1,
+     "net": -37
+    },
+    "cash": 138,
+    "debt": 2.8,
+    "fcf": -34.2
+   }
+  },
+  {
+   "t": "CTY",
+   "n": "City Therapeutics, Inc.",
+   "date": "2026-10-16",
+   "offer": 18,
+   "last": 22.08,
+   "asOf": "2026-12-24",
+   "day1": 22.4,
+   "hi": 31.89,
+   "lo": 15.81,
+   "mc": 1141,
+   "staff": 75,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2143850",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 2.8, 13.6 ],
+    "op": [ -29.1, -59.9 ],
+    "net": [ -27.8, -58.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 15.4,
+     "op": -94.4,
+     "net": -97.6
+    },
+    "cash": 142,
+    "debt": 57,
+    "fcf": -85.7
+   }
+  },
+  {
+   "t": "AMRO",
+   "n": "Amaero Inc.",
+   "date": "2026-10-15",
+   "offer": 4.25,
+   "last": 6.24,
+   "asOf": "2026-12-24",
+   "day1": 4.41,
+   "hi": 8.639,
+   "lo": 3.57,
+   "mc": 184,
+   "staff": 53,
+   "ex": "Nasdaq",
+   "industry": "Other Industrial Metals & Mining",
+   "cik": "2141616",
+   "fin": {
+    "cur": "AUD",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ 0.5, 3.8, 18.1 ],
+    "op": [ -17.3, -24.4, -34.5 ],
+    "net": [ -18.8, -24.4, -36.5 ],
+    "latest": null,
+    "cash": null,
+    "debt": null,
+    "fcf": null
+   }
+  },
+  {
+   "t": "IAM",
+   "n": "Iambic Therapeutics, Inc.",
+   "date": "2026-10-15",
+   "offer": 16,
+   "last": 21.75,
+   "asOf": "2026-12-24",
+   "day1": 18.91,
+   "hi": 26.46,
+   "lo": 9.6,
+   "mc": 1031,
+   "staff": 174,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1997038",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 1.2, 9.4 ],
+    "op": [ -53.9, -82.3 ],
+    "net": [ -47.9, -77.3 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 24.9,
+     "op": -108,
+     "net": -111
+    },
+    "cash": 252,
+    "debt": 81.9,
+    "fcf": -70.2
+   }
+  },
+  {
+   "t": "RTSN",
+   "n": "Retension Pharmaceuticals, Inc.",
+   "date": "2026-10-09",
+   "offer": 12,
+   "last": 10.15,
+   "asOf": "2026-12-24",
+   "day1": 10.53,
+   "hi": 18.64,
+   "lo": 9.23,
+   "mc": 90.3,
+   "staff": 12,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2002988",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -0.3, -2.3, -6.9 ],
+    "net": [ -0.2, -1.9, -6.3 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -16.9,
+     "net": -16.4
+    },
+    "cash": 9.2,
+    "debt": null,
+    "fcf": -14.7
+   }
+  },
+  {
+   "t": "TRXB",
+   "n": "TRex Bio, Inc.",
+   "date": "2026-10-09",
+   "offer": 14,
+   "last": 20.75,
+   "asOf": "2026-12-24",
+   "day1": 14,
+   "hi": 24.405,
+   "lo": 8.65,
+   "mc": 595,
+   "staff": 62,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2139097",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 39.1, null ],
+    "op": [ -2.4, -37.8 ],
+    "net": [ -8.9, -34.8 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -54.8,
+     "net": -51.8
+    },
+    "cash": 78.2,
+    "debt": 2.8,
+    "fcf": -49.1
+   }
+  },
+  {
+   "t": "ACCV",
+   "n": "Accelevation Holdings Corp.",
+   "date": "2026-09-30",
+   "offer": 18,
+   "last": 14.52,
+   "asOf": "2026-12-24",
+   "day1": 17.95,
+   "hi": 18.1,
+   "lo": 8.795,
+   "mc": 3267,
+   "staff": 1716,
+   "ex": "Nasdaq",
+   "industry": "Infrastructure Operations",
+   "cik": "2141406",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 181, 448 ],
+    "op": [ 20.3, 53.5 ],
+    "net": [ 9.4, 21.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 807,
+     "op": 98.2,
+     "net": 38.5
+    },
+    "cash": 109,
+    "debt": 705,
+    "fcf": 36.8
+   }
+  },
+  {
+   "t": "ADRX",
+   "n": "ADARx Pharmaceuticals, Inc.",
+   "date": "2026-09-25",
+   "offer": 17,
+   "last": 14.59,
+   "asOf": "2026-12-24",
+   "day1": 19.35,
+   "hi": 23.21,
+   "lo": 12.5,
+   "mc": 1622,
+   "staff": 106,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1802369",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ null, 3.4 ],
+    "op": [ -58.2, -88.4 ],
+    "net": [ -46.4, -73.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 6.8,
+     "op": -115,
+     "net": -98.1
+    },
+    "cash": 901,
+    "debt": 6.5,
+    "fcf": -90.9
+   }
+  },
+  {
+   "t": "ETRA",
+   "n": "Electra Therapeutics, Inc.",
+   "date": "2026-09-18",
+   "offer": 15,
+   "last": 9.57,
+   "asOf": "2026-12-24",
+   "day1": 13.25,
+   "hi": 15.5,
+   "lo": 6.865,
+   "mc": 602,
+   "staff": 46,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2088082",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -26.3, -61.9 ],
+    "net": [ -24.8, -62 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -94.8,
+     "net": -101
+    },
+    "cash": 403,
+    "debt": 1.7,
+    "fcf": -75.3
+   }
+  },
+  {
+   "t": "OIG",
+   "n": "Orion180 Insurance Group Inc.",
+   "date": "2026-09-18",
+   "offer": 12,
+   "last": 10.4,
+   "asOf": "2026-12-24",
+   "day1": 11.66,
+   "hi": 12.06,
+   "lo": 7.78,
+   "mc": 1030,
+   "staff": 300,
+   "ex": "Nasdaq",
+   "industry": "Insurance - Property & Casualty",
+   "cik": "2124472",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 89.3, 123 ],
+    "op": [ 4.1, 34.7 ],
+    "net": [ -0.7, 15.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 173,
+     "op": 69.7,
+     "net": 35.2
+    },
+    "cash": 166,
+    "debt": 66.3,
+    "fcf": 115
+   }
+  },
+  {
+   "t": "ASBH",
+   "n": "American Savings Bank, National Association",
+   "date": "2026-09-16",
+   "offer": 16,
+   "last": 18.2,
+   "asOf": "2026-12-24",
+   "day1": 17,
+   "hi": 22.505,
+   "lo": 16.54,
+   "mc": 1183,
+   "staff": 1074,
+   "ex": "NYSE",
+   "industry": "Banks - Regional",
+   "cik": null,
+   "fin": null
+  },
+  {
+   "t": "LYNX",
+   "n": "Lyntris Inc.",
+   "date": "2026-08-19",
+   "offer": 17.5,
+   "last": 16.66,
+   "asOf": "2026-12-24",
+   "day1": 15.01,
+   "hi": 18.11,
+   "lo": 8.75,
+   "mc": 1932,
+   "staff": 1000,
+   "ex": "NYSE",
+   "industry": "Aerospace & Defense",
+   "cik": "2132582",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 334, 389 ],
+    "op": [ 21.8, 34.5 ],
+    "net": [ -31, -8.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 543,
+     "op": 47.1,
+     "net": -13.3
+    },
+    "cash": 88.4,
+    "debt": 238,
+    "fcf": 105
+   }
+  },
+  {
+   "t": "FOIL",
+   "n": "Londian Wason New Energy Tech Inc.",
+   "date": "2026-08-12",
+   "offer": 22,
+   "last": 16.25,
+   "asOf": "2026-12-24",
+   "day1": 24.5,
+   "hi": 28.49,
+   "lo": 12,
+   "mc": 1280,
+   "staff": 2692,
+   "ex": "NYSE",
+   "industry": "Electrical Equipment & Parts",
+   "cik": "2006960",
+   "fin": {
+    "cur": "CNY",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 7157, 8762, 10942 ],
+    "op": [ 371, 27.1, 350 ],
+    "net": [ 117, -294, 19.3 ],
+    "latest": {
+     "to": "2026-06-30",
+     "sales": 15352,
+     "op": 820,
+     "net": 401
+    },
+    "cash": 1616,
+    "debt": 14289,
+    "fcf": null
+   }
+  },
+  {
+   "t": "SNSC",
+   "n": "SunScout Holding Limited",
+   "date": "2026-08-12",
+   "offer": 5,
+   "last": 0.2301,
+   "asOf": "2026-12-24",
+   "day1": 3.07,
+   "hi": 4.4,
+   "lo": 0.2001,
+   "mc": 8.8,
+   "staff": 26,
+   "ex": "NYSE American",
+   "industry": "Solar",
+   "cik": "2101240",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ 2.5, 4.8, 4 ],
+    "op": [ 0.4, 1, -0.7 ],
+    "net": [ 0.4, 0.8, -1 ],
+    "latest": null,
+    "cash": null,
+    "debt": null,
+    "fcf": null
+   }
+  },
+  {
+   "t": "VOGX",
+   "n": "Vogenx, Inc.",
+   "date": "2026-08-12",
+   "offer": 13,
+   "last": 18.57,
+   "asOf": "2026-12-24",
+   "day1": 13,
+   "hi": 38.41,
+   "lo": 10.56,
+   "mc": 276,
+   "staff": 9,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1903784",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -2.3, -1.4 ],
+    "net": [ -2.2, -1.4 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -3.1,
+     "net": -6.3
+    },
+    "cash": 82.1,
+    "debt": null,
+    "fcf": -3.3
+   }
+  },
+  {
+   "t": "BLSM",
+   "n": "BlossomHill Therapeutics, Inc.",
+   "date": "2026-08-07",
+   "offer": 16,
+   "last": 13.27,
+   "asOf": "2026-12-24",
+   "day1": 16,
+   "hi": 27.99,
+   "lo": 9.81,
+   "mc": 422,
+   "staff": 71,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1839970",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -36.4, -64 ],
+    "net": [ -30.7, -60.6 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -94,
+     "net": -89.6
+    },
+    "cash": 225,
+    "debt": 23.1,
+    "fcf": -81.6
+   }
+  },
+  {
+   "t": "LTGO",
+   "n": "Latigo Biotherapeutics, Inc.",
+   "date": "2026-08-07",
+   "offer": 18,
+   "last": 12.17,
+   "asOf": "2026-12-24",
+   "day1": 18.25,
+   "hi": 25.93,
+   "lo": 10.24,
+   "mc": 807,
+   "staff": 71,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2056611",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -63.5, -110 ],
+    "net": [ -61.2, -109 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -111,
+     "net": -107
+    },
+    "cash": 401,
+    "debt": 1.2,
+    "fcf": -103
+   }
+  },
+  {
+   "t": "TP",
+   "n": "Ticketplus Ltd.",
+   "date": "2026-08-07",
+   "offer": 8,
+   "last": 9.094,
+   "asOf": "2026-12-24",
+   "day1": 7,
+   "hi": 12.14,
+   "lo": 6.102,
+   "mc": 116,
+   "staff": 34,
+   "ex": "NYSE American",
+   "industry": "Software - Infrastructure",
+   "cik": "2104296",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 14.6, 18, 29.5 ],
+    "op": [ 1.5, 2.1, 3.9 ],
+    "net": [ 1.6, 0.9, 2.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 45.6,
+     "op": 10.8,
+     "net": 6.1
+    },
+    "cash": 17,
+    "debt": 15.5,
+    "fcf": 13
+   }
+  },
+  {
+   "t": "BRVE",
+   "n": "Braveheart Bio, Inc.",
+   "date": "2026-08-06",
+   "offer": 18,
+   "last": 33.48,
+   "asOf": "2026-12-24",
+   "day1": 29.8,
+   "hi": 40.48,
+   "lo": 16.7,
+   "mc": 2748,
+   "staff": 50,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2131524",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2025" ],
+    "sales": null,
+    "op": [ -4.5 ],
+    "net": [ -66.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -65,
+     "net": -65.8
+    },
+    "cash": 503,
+    "debt": null,
+    "fcf": -47.8
+   }
+  },
+  {
+   "t": "ATTO",
+   "n": "Attovia Therapeutics, Inc.",
+   "date": "2026-08-05",
+   "offer": 17,
+   "last": 17.7,
+   "asOf": "2026-12-24",
+   "day1": 21.9,
+   "hi": 28,
+   "lo": 12.94,
+   "mc": 809,
+   "staff": 50,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2058707",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ null, 1.4 ],
+    "op": [ -41.6, -67.2 ],
+    "net": [ -39.8, -60.6 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1.4,
+     "op": -85.6,
+     "net": -78.6
+    },
+    "cash": 396,
+    "debt": 3.8,
+    "fcf": -78.4
+   }
+  },
+  {
+   "t": "APMD",
+   "n": "Apnimed, Inc.",
+   "date": "2026-07-31",
+   "offer": 16,
+   "last": 18.48,
+   "asOf": "2026-12-24",
+   "day1": 25,
+   "hi": 35.29,
+   "lo": 13.88,
+   "mc": 769,
+   "staff": 112,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1745648",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ null, 8, 38.5 ],
+    "op": [ -48.5, -114, -53.8 ],
+    "net": [ -80.2, -111, -128 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 109,
+     "op": 12.3,
+     "net": 145
+    },
+    "cash": 352,
+    "debt": 50,
+    "fcf": -73.8
+   }
+  },
+  {
+   "t": "JMKE",
+   "n": "Jersey Mike's Subs Inc.",
+   "date": "2026-07-30",
+   "offer": 23,
+   "last": 18.18,
+   "asOf": "2026-12-24",
+   "day1": 21.63,
+   "hi": 24.99,
+   "lo": 15.96,
+   "mc": 5775,
+   "staff": 899,
+   "ex": "NYSE",
+   "industry": "Restaurants",
+   "cik": "2127043",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 561, 653, 724 ],
+    "op": [ 57, 51, 217 ],
+    "net": [ 21, 5, 51 ],
+    "latest": {
+     "to": "2026-09-27",
+     "sales": 780,
+     "op": 163,
+     "net": 40
+    },
+    "cash": 295,
+    "debt": 1798,
+    "fcf": 172
+   }
+  },
+  {
+   "t": "REF",
+   "n": "Reformation Inc.",
+   "date": "2026-07-30",
+   "offer": 15,
+   "last": 14.85,
+   "asOf": "2026-12-24",
+   "day1": 15.08,
+   "hi": 21.63,
+   "lo": 11.85,
+   "mc": 877,
+   "staff": 1381,
+   "ex": "NYSE",
+   "industry": "Apparel Retail",
+   "cik": "1787117",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 360, 438, 507 ],
+    "op": [ 37.6, 52.7, 28.8 ],
+    "net": [ 23.9, 32.9, 12.6 ],
+    "latest": {
+     "to": "2026-09-26",
+     "sales": 591,
+     "op": -6.5,
+     "net": 5.4
+    },
+    "cash": 97.7,
+    "debt": 337,
+    "fcf": 31.6
+   }
+  },
+  {
+   "t": "IMC",
+   "n": "IMC Rare Earths Ltd",
+   "date": "2026-07-29",
+   "offer": 5,
+   "last": 10.185,
+   "asOf": "2026-12-24",
+   "day1": 5.13,
+   "hi": 12.1,
+   "lo": 4.51,
+   "mc": 1077,
+   "staff": null,
+   "ex": "NYSE American",
+   "industry": "Other Industrial Metals & Mining",
+   "cik": "2098395",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": null,
+    "op": [ -0.8, -1.9, -3.2 ],
+    "net": [ -0.8, -2.1, -3.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -9.1,
+     "net": -26.4
+    },
+    "cash": 18.7,
+    "debt": 2.9,
+    "fcf": -5.6
+   }
+  },
+  {
+   "t": "SCTX",
+   "n": "Scribe Therapeutics Inc.",
+   "date": "2026-07-24",
+   "offer": 15,
+   "last": 12.86,
+   "asOf": "2026-12-24",
+   "day1": 21.65,
+   "hi": 39.6,
+   "lo": 10.83,
+   "mc": 244,
+   "staff": 77,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1853921",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 27.4, 51.2 ],
+    "op": [ -42.8, -26.1 ],
+    "net": [ -47.8, -21.8 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 14.8,
+     "op": -43.7,
+     "net": -43.6
+    },
+    "cash": 174,
+    "debt": 5.1,
+    "fcf": -37.9
+   }
+  },
+  {
+   "t": "CSQR",
+   "n": "Csquare, Inc.",
+   "date": "2026-07-16",
+   "offer": 21,
+   "last": 17.61,
+   "asOf": "2026-12-24",
+   "day1": 20.67,
+   "hi": 23.5,
+   "lo": 12.3,
+   "mc": 2934,
+   "staff": 608,
+   "ex": "NYSE",
+   "industry": "Information Technology Services",
+   "cik": "2105398",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 198, 908, 987 ],
+    "op": [ -32.4, 29.2, 118 ],
+    "net": [ -79.7, 459, -120 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1122,
+     "op": 67.7,
+     "net": -244
+    },
+    "cash": 34.7,
+    "debt": 4607,
+    "fcf": -657
+   }
+  },
+  {
+   "t": "STDN",
+   "n": "Standard Nuclear, Inc.",
+   "date": "2026-07-16",
+   "offer": 15,
+   "last": 7.68,
+   "asOf": "2026-12-24",
+   "day1": 12.3,
+   "hi": 17.34,
+   "lo": 6.35,
+   "mc": 1212,
+   "staff": 80,
+   "ex": "NYSE",
+   "industry": "Specialty Chemicals",
+   "cik": "2086716",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ null, 3.1 ],
+    "op": [ -61.9, -9 ],
+    "net": [ -113, -15.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 12.6,
+     "op": -30.3,
+     "net": -26.6
+    },
+    "cash": 223,
+    "debt": null,
+    "fcf": -54.1
+   }
+  },
+  {
+   "t": "SKHY",
+   "n": "SK hynix Inc.",
+   "date": "2026-07-10",
+   "offer": 149,
+   "last": 124.43,
+   "asOf": "2026-12-24",
+   "day1": 168.01,
+   "hi": 199.865,
+   "lo": 101.91,
+   "mc": 633843,
+   "staff": 47639,
+   "ex": "Nasdaq",
+   "industry": "Semiconductors",
+   "cik": "2120882",
+   "fin": {
+    "cur": "KRW",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 32765719, 66192960, 97146675 ],
+    "op": [ -7730313, 23467319, 47206319 ],
+    "net": [ -9112428, 19788681, 42919287 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 269337169,
+     "op": 200656283,
+     "net": 188904587
+    },
+    "cash": 114464951,
+    "debt": 18127761,
+    "fcf": 123626834
+   }
+  },
+  {
+   "t": "BSP",
+   "n": "Bending Spoons S.p.A.",
+   "date": "2026-07-01",
+   "offer": 29,
+   "last": 41.3,
+   "asOf": "2026-12-24",
+   "day1": 40.5,
+   "hi": 59.5,
+   "lo": 30.11,
+   "mc": 28466,
+   "staff": 2187,
+   "ex": "Nasdaq",
+   "industry": "Software - Application",
+   "cik": "2004711",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 387, 671, 1306 ],
+    "op": [ 100, 209, 441 ],
+    "net": [ 161, 89.5, -0.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 2475,
+     "op": 764,
+     "net": 257
+    },
+    "cash": 1144,
+    "debt": 5005,
+    "fcf": 586
+   }
+  },
+  {
+   "t": "ITG",
+   "n": "ITG, Inc.",
+   "date": "2026-07-01",
+   "offer": 16,
+   "last": 7.94,
+   "asOf": "2026-12-24",
+   "day1": 17.71,
+   "hi": 19.26,
+   "lo": 4.115,
+   "mc": 986,
+   "staff": 2900,
+   "ex": "Nasdaq",
+   "industry": "Engineering & Construction",
+   "cik": "2110117",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 998, 1155 ],
+    "op": [ 91.6, 84 ],
+    "net": [ 28.3, 6.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1528,
+     "op": 81.3,
+     "net": -4.8
+    },
+    "cash": 0.2,
+    "debt": 632,
+    "fcf": -137
+   }
+  },
+  {
+   "t": "LIME",
+   "n": "Neutron Holdings, Inc.",
+   "date": "2026-07-01",
+   "offer": 25,
+   "last": 16.1,
+   "asOf": "2026-12-24",
+   "day1": 26,
+   "hi": 44.382,
+   "lo": 14.64,
+   "mc": 1052,
+   "staff": 1148,
+   "ex": "Nasdaq",
+   "industry": "Rental & Leasing Services",
+   "cik": "1699963",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 522, 687, 887 ],
+    "op": [ -24.6, 47, 70.4 ],
+    "net": [ -122, -33.9, -59.3 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1045,
+     "op": 35,
+     "net": 223
+    },
+    "cash": 420,
+    "debt": 41.7,
+    "fcf": 22.5
+   }
+  },
+  {
+   "t": "SIND",
+   "n": "Sinda Ltd.",
+   "date": "2026-06-26",
+   "offer": 12,
+   "last": 11.12,
+   "asOf": "2026-12-24",
+   "day1": 12,
+   "hi": 18.95,
+   "lo": 7.235,
+   "mc": 1766,
+   "staff": 84,
+   "ex": "NYSE",
+   "industry": "Other Precious Metals & Mining",
+   "cik": "2096861",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -10, -17.5 ],
+    "net": [ -10.7, -18.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -55.7,
+     "net": -54.3
+    },
+    "cash": 306,
+    "debt": 1.1,
+    "fcf": -39.3
+   }
+  },
+  {
+   "t": "DPC",
+   "n": "DPC Holdings PLC",
+   "date": "2026-06-25",
+   "offer": 33,
+   "last": 36.35,
+   "asOf": "2026-12-24",
+   "day1": 46.88,
+   "hi": 57.25,
+   "lo": 25,
+   "mc": 5430,
+   "staff": 3070,
+   "ex": "NYSE",
+   "industry": "Aerospace & Defense",
+   "cik": "2107018",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 746, 837 ],
+    "op": [ 31, 13 ],
+    "net": [ -193, -173 ],
+    "latest": {
+     "to": "2026-09-27",
+     "sales": 1040,
+     "op": -72,
+     "net": -175
+    },
+    "cash": 277,
+    "debt": 101,
+    "fcf": -160
+   }
+  },
+  {
+   "t": "DSC",
+   "n": "DSC Holdings Ltd.",
+   "date": "2026-06-25",
+   "offer": 17,
+   "last": 1.77,
+   "asOf": "2026-12-24",
+   "day1": 9.06,
+   "hi": 16.35,
+   "lo": 1.27,
+   "mc": 88.6,
+   "staff": null,
+   "ex": "Nasdaq",
+   "industry": "Software - Application",
+   "cik": "1966041",
+   "fin": {
+    "cur": "CNY",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 909, 948, 677 ],
+    "op": [ -191, -189, -102 ],
+    "net": [ -6603, -1662, -1851 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 677,
+     "op": -301,
+     "net": -1686
+    },
+    "cash": 194,
+    "debt": 421,
+    "fcf": null
+   }
+  },
+  {
+   "t": "FCBM",
+   "n": "First Carolina Financial Services, Inc.",
+   "date": "2026-06-18",
+   "offer": 12.5,
+   "last": 12.22,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 14,
+   "lo": 11.861,
+   "mc": 380,
+   "staff": 263,
+   "ex": "NYSE",
+   "industry": "Banks - Regional",
+   "cik": "1531193",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 67, 98.8, 133 ],
+    "op": null,
+    "net": [ 19.6, 20.9, 12.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 136,
+     "op": null,
+     "net": 23.8
+    },
+    "cash": 237,
+    "debt": 38.2,
+    "fcf": 36.1
+   }
+  },
+  {
+   "t": "FISN",
+   "n": "Deep Fission, Inc.",
+   "date": "2026-06-18",
+   "offer": 16,
+   "last": 2.94,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 19,
+   "lo": 1.444,
+   "mc": 173,
+   "staff": 51,
+   "ex": "Nasdaq",
+   "industry": "Specialty Industrial Machinery",
+   "cik": "1918102",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -0.2, -4.1, -21.4 ],
+    "net": [ -1.5, -5.7, -61 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -83.9,
+     "net": -81.9
+    },
+    "cash": 71.7,
+    "debt": 0.1,
+    "fcf": -68
+   }
+  },
+  {
+   "t": "KARD",
+   "n": "Kardigan, Inc.",
+   "date": "2026-06-18",
+   "offer": 16,
+   "last": 13.63,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 27,
+   "lo": 11.49,
+   "mc": 1276,
+   "staff": 241,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2123613",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -68.2, -202 ],
+    "net": [ -62.6, -192 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -294,
+     "net": -287
+    },
+    "cash": 472,
+    "debt": 12.7,
+    "fcf": -223
+   }
+  },
+  {
+   "t": "SPCX",
+   "n": "Space Exploration Technologies Corp.",
+   "date": "2026-06-12",
+   "offer": 135,
+   "last": 155.15,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 225.64,
+   "lo": 104.83,
+   "mc": 2107102,
+   "staff": 22000,
+   "ex": "Nasdaq",
+   "industry": "Aerospace & Defense",
+   "cik": "1181412",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 10387, 14015, 18674 ],
+    "op": [ 507, 742, -2064 ],
+    "net": [ -4628, 18, -4937 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 32043,
+     "op": 575,
+     "net": -3431
+    },
+    "cash": 89855,
+    "debt": 39218,
+    "fcf": -39291
+   }
+  },
+  {
+   "t": "FRBT",
+   "n": "Forbright, Inc.",
+   "date": "2026-06-11",
+   "offer": 18,
+   "last": 18.78,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 22,
+   "lo": 16.5,
+   "mc": 953,
+   "staff": 557,
+   "ex": "Nasdaq",
+   "industry": "Banks - Diversified",
+   "cik": "1925062",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 254, 310 ],
+    "op": null,
+    "net": [ 43.4, 87.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 332,
+     "op": null,
+     "net": 66
+    },
+    "cash": 847,
+    "debt": 152,
+    "fcf": 17.7
+   }
+  },
+  {
+   "t": "EROC",
+   "n": "ERock, Inc.",
+   "date": "2026-06-10",
+   "offer": 21.5,
+   "last": 8.77,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 20.7,
+   "lo": 5.24,
+   "mc": 2397,
+   "staff": 440,
+   "ex": "NYSE",
+   "industry": "Specialty Industrial Machinery",
+   "cik": "2110029",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 128, 183 ],
+    "op": [ -40.9, -30.6 ],
+    "net": [ -59.8, -66.8 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 278,
+     "op": -32.2,
+     "net": -24.4
+    },
+    "cash": 549,
+    "debt": 37.8,
+    "fcf": 294
+   }
+  },
+  {
+   "t": "PBLS",
+   "n": "Parabilis Medicines, Inc.",
+   "date": "2026-06-10",
+   "offer": 20,
+   "last": 38.2,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 42.485,
+   "lo": 22.66,
+   "mc": 4785,
+   "staff": 145,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1657677",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -122, -148 ],
+    "net": [ -161, -187 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -192,
+     "net": -232
+    },
+    "cash": 1073,
+    "debt": 41.8,
+    "fcf": -123
+   }
+  },
+  {
+   "t": "WHK",
+   "n": "WhiteHawk Minerals Corp.",
+   "date": "2026-06-09",
+   "offer": 26,
+   "last": 26.55,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 29.065,
+   "lo": 23.02,
+   "mc": 808,
+   "staff": 13,
+   "ex": "NYSE",
+   "industry": "Oil & Gas Midstream",
+   "cik": "1921603",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 8, 13.9, 50.9 ],
+    "op": [ 6.4, -8.8, 24.2 ],
+    "net": [ 3, -16.8, -10.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 80.1,
+     "op": 26.9,
+     "net": -38.6
+    },
+    "cash": 23.7,
+    "debt": 61.9,
+    "fcf": -125
+   }
+  },
+  {
+   "t": "INIO",
+   "n": "Innio N.V.",
+   "date": "2026-06-04",
+   "offer": 27,
+   "last": 15.97,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 42.95,
+   "lo": 11.17,
+   "mc": 11978,
+   "staff": 5642,
+   "ex": "Nasdaq",
+   "industry": "Specialty Industrial Machinery",
+   "cik": "2109150",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2015, 2159, 2637 ],
+    "op": [ 239, 298, 352 ],
+    "net": [ 78.7, 92, 144 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 3515,
+     "op": 385,
+     "net": 95.3
+    },
+    "cash": 1196,
+    "debt": 2953,
+    "fcf": 709
+   }
+  },
+  {
+   "t": "LFTO",
+   "n": "Liftoff Mobile, Inc.",
+   "date": "2026-06-04",
+   "offer": 23,
+   "last": 33.71,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 35.1,
+   "lo": 13.955,
+   "mc": 5712,
+   "staff": 652,
+   "ex": "Nasdaq",
+   "industry": "Advertising Agencies",
+   "cik": "1850351",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 474, 519, 686 ],
+    "op": [ 27.8, 106, 167 ],
+    "net": [ -84.7, -48.2, -23.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 857,
+     "op": 342,
+     "net": 123
+    },
+    "cash": 386,
+    "debt": 1407,
+    "fcf": 249
+   }
+  },
+  {
+   "t": "QNT",
+   "n": "Quantinuum Inc.",
+   "date": "2026-06-04",
+   "offer": 60,
+   "last": 64.02,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 86.79,
+   "lo": 27.107,
+   "mc": 17018,
+   "staff": 704,
+   "ex": "Nasdaq",
+   "industry": "Software - Application",
+   "cik": "2110105",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 23, 30.9 ],
+    "op": [ -153, -199 ],
+    "net": [ -144, -193 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 29.3,
+     "op": -830,
+     "net": -135
+    },
+    "cash": 1936,
+    "debt": 32,
+    "fcf": -362
+   }
+  },
+  {
+   "t": "SSMR",
+   "n": "Sunshine Silver Mining & Refining Company",
+   "date": "2026-06-04",
+   "offer": 13.5,
+   "last": 12.32,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 19.61,
+   "lo": 9.37,
+   "mc": 1773,
+   "staff": 95,
+   "ex": "NYSE",
+   "industry": "Other Industrial Metals & Mining",
+   "cik": "2091017",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 0.1, 0.5 ],
+    "op": [ -9, -32.1 ],
+    "net": [ -12.9, -34.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 0.2,
+     "op": -68.1,
+     "net": -64.7
+    },
+    "cash": 261,
+    "debt": null,
+    "fcf": -69.7
+   }
+  },
+  {
+   "t": "AADX",
+   "n": "Applied Aerospace & Defense, Inc.",
+   "date": "2026-06-03",
+   "offer": 20,
+   "last": 8.57,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 24.24,
+   "lo": 6.05,
+   "mc": 1477,
+   "staff": 1542,
+   "ex": "NYSE",
+   "industry": "Aerospace & Defense",
+   "cik": "2118195",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 400, 499 ],
+    "op": [ 34.3, 59.4 ],
+    "net": [ -34.8, -17 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 635,
+     "op": -54,
+     "net": -146
+    },
+    "cash": 11.5,
+    "debt": 435,
+    "fcf": -127
+   }
+  },
+  {
+   "t": "LCLN",
+   "n": "Lincoln International, Inc.",
+   "date": "2026-05-20",
+   "offer": 20,
+   "last": 27.5,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 29.51,
+   "lo": 20.05,
+   "mc": 2855,
+   "staff": 1453,
+   "ex": "NYSE",
+   "industry": "Capital Markets",
+   "cik": "1925283",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 508, 572, 772 ],
+    "op": [ 171, 159, 226 ],
+    "net": [ 163, 161, 214 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 981,
+     "op": 154,
+     "net": 115
+    },
+    "cash": 363,
+    "debt": 258,
+    "fcf": 274
+   }
+  },
+  {
+   "t": "EXYN",
+   "n": "Exyn Technologies, Inc.",
+   "date": "2026-05-15",
+   "offer": 7.75,
+   "last": 0.78,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 7.2,
+   "lo": 0.6305,
+   "mc": 6.2,
+   "staff": 42,
+   "ex": "Nasdaq",
+   "industry": "Software - Infrastructure",
+   "cik": "1960355",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 4.6, 5.6, 5.8 ],
+    "op": [ -12.9, -11.8, -9.7 ],
+    "net": [ -12.9, -12.8, -12.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 5.6,
+     "op": -13.9,
+     "net": -18.1
+    },
+    "cash": 2.2,
+    "debt": 1.6,
+    "fcf": -15.1
+   }
+  },
+  {
+   "t": "VIDA",
+   "n": "VIDA Global Inc.",
+   "date": "2026-05-15",
+   "offer": 4,
+   "last": 0.4819,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 6.21,
+   "lo": 0.4166,
+   "mc": 7.4,
+   "staff": null,
+   "ex": "NYSE American",
+   "industry": "Software - Application",
+   "cik": "1973062",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 0, 0, 0.6 ],
+    "op": [ -0.8, -1.3, -2.9 ],
+    "net": [ -0.6, -0.7, -2.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1.2,
+     "op": -5.5,
+     "net": -5.8
+    },
+    "cash": 12.7,
+    "debt": null,
+    "fcf": -4.3
+   }
+  },
+  {
+   "t": "BXDC",
+   "n": "Blackstone Digital Infrastructure Trust Inc.",
+   "date": "2026-05-14",
+   "offer": 20,
+   "last": 15.56,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 22.9,
+   "lo": 14.585,
+   "mc": 1567,
+   "staff": null,
+   "ex": "NYSE",
+   "industry": "REIT - Specialty",
+   "cik": "2100161",
+   "fin": null
+  },
+  {
+   "t": "CBRS",
+   "n": "Cerebras Systems Inc.",
+   "date": "2026-05-14",
+   "offer": 185,
+   "last": 131.31,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 386.34,
+   "lo": 77.841,
+   "mc": 31909,
+   "staff": 784,
+   "ex": "Nasdaq",
+   "industry": "Semiconductors",
+   "cik": "2021728",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 78.7, 290, 510 ],
+    "op": [ -134, -101, -146 ],
+    "net": [ -127, -485, 87.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 756,
+     "op": -750,
+     "net": -640
+    },
+    "cash": 7361,
+    "debt": 1450,
+    "fcf": -1392
+   }
+  },
+  {
+   "t": "EROK",
+   "n": "EagleRock Land, LLC",
+   "date": "2026-05-14",
+   "offer": 18.5,
+   "last": 23.2,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 27.42,
+   "lo": 16.99,
+   "mc": 3051,
+   "staff": 28,
+   "ex": "NYSE",
+   "industry": "Oil & Gas Equipment & Services",
+   "cik": "2104882",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 17.7, 72.2 ],
+    "op": [ 3.4, 17.2 ],
+    "net": [ -1.1, -73.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 132,
+     "op": -25.7,
+     "net": -1.7
+    },
+    "cash": 12.3,
+    "debt": 71.5,
+    "fcf": -13.3
+   }
+  },
+  {
+   "t": "MWC",
+   "n": "Micware Co., Ltd.",
+   "date": "2026-05-14",
+   "offer": 8,
+   "last": 1.71,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 13.95,
+   "lo": 0.78,
+   "mc": 102,
+   "staff": 483,
+   "ex": "Nasdaq",
+   "industry": "Auto Parts",
+   "cik": "2083526",
+   "fin": {
+    "cur": "JPY",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ 17517, 21119, 21896 ],
+    "op": [ 1892, 2160, 2364 ],
+    "net": [ 1371, 1331, 1603 ],
+    "latest": {
+     "to": "2026-08-31",
+     "sales": 22247,
+     "op": 2387,
+     "net": 1520
+    },
+    "cash": 10586,
+    "debt": 6711,
+    "fcf": 835
+   }
+  },
+  {
+   "t": "FRVO",
+   "n": "Fervo Energy Company",
+   "date": "2026-05-13",
+   "offer": 27,
+   "last": 17.28,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 42.65,
+   "lo": 7.635,
+   "mc": 5098,
+   "staff": 306,
+   "ex": "Nasdaq",
+   "industry": "Utilities - Renewable",
+   "cik": "1853868",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 0.2, 0.1 ],
+    "op": null,
+    "net": [ -41.1, -70.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 0.4,
+     "op": null,
+     "net": -148
+    },
+    "cash": 1916,
+    "debt": 431,
+    "fcf": -891
+   }
+  },
+  {
+   "t": "GMRS",
+   "n": "GMR Solutions Inc.",
+   "date": "2026-05-13",
+   "offer": 15,
+   "last": 12.84,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 15.98,
+   "lo": 8.995,
+   "mc": 1161,
+   "staff": 34000,
+   "ex": "NYSE",
+   "industry": "Medical Care Facilities",
+   "cik": "1898718",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 5395, 5976, 5740 ],
+    "op": [ 462, 766, 845 ],
+    "net": [ -203, -70.4, 35.8 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 5967,
+     "op": 736,
+     "net": 50
+    },
+    "cash": 298,
+    "debt": 4604,
+    "fcf": 387
+   }
+  },
+  {
+   "t": "MOBI",
+   "n": "Mobia Medical, Inc.",
+   "date": "2026-05-08",
+   "offer": 15,
+   "last": 18.66,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 20.665,
+   "lo": 8.03,
+   "mc": 622,
+   "staff": 167,
+   "ex": "Nasdaq",
+   "industry": "Medical Devices",
+   "cik": "1489993",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 15.6, 32 ],
+    "op": [ -24.2, -46.4 ],
+    "net": [ -24.6, -46.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 51.9,
+     "op": -67.7,
+     "net": -70.1
+    },
+    "cash": 161,
+    "debt": 8.4,
+    "fcf": -61.4
+   }
+  },
+  {
+   "t": "ODTX",
+   "n": "Odyssey Therapeutics, Inc.",
+   "date": "2026-05-08",
+   "offer": 18,
+   "last": 18.15,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 29.05,
+   "lo": 15.1,
+   "mc": 870,
+   "staff": 100,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1882782",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 1, 4.5, 3 ],
+    "op": [ -133, -135, -156 ],
+    "net": [ -131, -130, -149 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -172,
+     "net": -178
+    },
+    "cash": 387,
+    "debt": 23.5,
+    "fcf": -143
+   }
+  },
+  {
+   "t": "HAWK",
+   "n": "HawkEye 360, Inc.",
+   "date": "2026-05-07",
+   "offer": 26,
+   "last": 21.97,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 35.73,
+   "lo": 11.248,
+   "mc": 2182,
+   "staff": 395,
+   "ex": "NYSE",
+   "industry": "Aerospace & Defense",
+   "cik": "1750704",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 67.6, 118 ],
+    "op": [ -34.7, -7.7 ],
+    "net": [ -31.2, 0 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 195,
+     "op": -29.7,
+     "net": -14
+    },
+    "cash": 495,
+    "debt": 20.4,
+    "fcf": -12.2
+   }
+  },
+  {
+   "t": "SUJA",
+   "n": "Suja Life, Inc.",
+   "date": "2026-05-07",
+   "offer": 21,
+   "last": 7.93,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 18.48,
+   "lo": 4.43,
+   "mc": 306,
+   "staff": 590,
+   "ex": "Nasdaq",
+   "industry": "Beverages - Non-Alcoholic",
+   "cik": "1934114",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 224, 259, 327 ],
+    "op": [ -8.2, 0.6, 8.5 ],
+    "net": [ -24.5, -20.8, -23.3 ],
+    "latest": {
+     "to": "2026-09-28",
+     "sales": 357,
+     "op": 24.1,
+     "net": -10.8
+    },
+    "cash": 15.5,
+    "debt": 191,
+    "fcf": -15.1
+   }
+  },
+  {
+   "t": "REA",
+   "n": "Rare Earths Americas, Inc.",
+   "date": "2026-05-06",
+   "offer": 19,
+   "last": 4.09,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 30.02,
+   "lo": 2.89,
+   "mc": 85.7,
+   "staff": null,
+   "ex": "NYSE American",
+   "industry": "Other Industrial Metals & Mining",
+   "cik": "2095743",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -4, -9.2 ],
+    "net": [ -4, -9.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -37.3,
+     "net": -44.9
+    },
+    "cash": 68.3,
+    "debt": 0.4,
+    "fcf": -22.1
+   }
+  },
+  {
+   "t": "COAG",
+   "n": "Hemab Therapeutics Holdings, Inc.",
+   "date": "2026-05-01",
+   "offer": 18,
+   "last": 49.04,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 55.42,
+   "lo": 23,
+   "mc": 2292,
+   "staff": 59,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2114044",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -50.4, -70.1 ],
+    "net": [ -48.7, -63.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -99.9,
+     "net": -93.5
+    },
+    "cash": 430,
+    "debt": 1,
+    "fcf": -89.4
+   }
+  },
+  {
+   "t": "SPTX",
+   "n": "Seaport Therapeutics, Inc.",
+   "date": "2026-05-01",
+   "offer": 18,
+   "last": 20.98,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 28.383,
+   "lo": 14.85,
+   "mc": 1123,
+   "staff": 59,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2042347",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -52.4, -85.4 ],
+    "net": [ -46.9, -74.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -149,
+     "net": -139
+    },
+    "cash": 290,
+    "debt": 4.7,
+    "fcf": -95.7
+   }
+  },
+  {
+   "t": "AVLN",
+   "n": "Avalyn Pharma Inc.",
+   "date": "2026-04-30",
+   "offer": 18,
+   "last": 37.53,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 40.17,
+   "lo": 22.24,
+   "mc": 1671,
+   "staff": 56,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1540171",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -55.7, -91.3 ],
+    "net": [ -49.7, -85.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -118,
+     "net": -109
+    },
+    "cash": 387,
+    "debt": 16.9,
+    "fcf": -107
+   }
+  },
+  {
+   "t": "SBMT",
+   "n": "Silver Bow Mining Corp.",
+   "date": "2026-04-30",
+   "offer": 11.5,
+   "last": 5.99,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 11.23,
+   "lo": 4.5,
+   "mc": 177,
+   "staff": 12,
+   "ex": "NYSE American",
+   "industry": "Other Industrial Metals & Mining",
+   "cik": "2067674",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -1.2, -5, -10.3 ],
+    "net": [ -1.3, -4.8, -24.6 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -22.7,
+     "net": -36.3
+    },
+    "cash": 9.9,
+    "debt": 0.2,
+    "fcf": -54.7
+   }
+  },
+  {
+   "t": "PS",
+   "n": "Pershing Square Inc.",
+   "date": "2026-04-29",
+   "offer": 50,
+   "last": 37.81,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 60.4,
+   "lo": 22.01,
+   "mc": 15124,
+   "staff": 44,
+   "ex": "NYSE",
+   "industry": "Asset Management",
+   "cik": "2026053",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 513, 455, 763 ],
+    "op": [ 243, -19.7, 161 ],
+    "net": [ 209, -14.2, 250 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 759,
+     "op": 1.3,
+     "net": -159
+    },
+    "cash": 0.8,
+    "debt": 315,
+    "fcf": 200
+   }
+  },
+  {
+   "t": "XE",
+   "n": "X-Energy, Inc.",
+   "date": "2026-04-24",
+   "offer": 23,
+   "last": 10.75,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 37.1,
+   "lo": 6.905,
+   "mc": 4367,
+   "staff": 889,
+   "ex": "Nasdaq",
+   "industry": "Specialty Industrial Machinery",
+   "cik": "2088896",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 122, 84, 94.3 ],
+    "op": [ -137, -68.2, -170 ],
+    "net": [ -231, -126, -390 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 175,
+     "op": -340,
+     "net": -190
+    },
+    "cash": 1558,
+    "debt": 26.8,
+    "fcf": -489
+   }
+  },
+  {
+   "t": "ELMT",
+   "n": "The Elmet Group Co.",
+   "date": "2026-04-23",
+   "offer": 14,
+   "last": 22.77,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 25.46,
+   "lo": 12.485,
+   "mc": 698,
+   "staff": 534,
+   "ex": "Nasdaq",
+   "industry": "Aerospace & Defense",
+   "cik": "2101698",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 190, 202 ],
+    "op": [ 15.1, 15.7 ],
+    "net": [ 11.8, 4.4 ],
+    "latest": {
+     "to": "2026-10-02",
+     "sales": 257,
+     "op": 13.6,
+     "net": 3.2
+    },
+    "cash": 112,
+    "debt": 48.8,
+    "fcf": -58
+   }
+  },
+  {
+   "t": "NHP",
+   "n": "National Healthcare Properties, Inc.",
+   "date": "2026-04-22",
+   "offer": 12,
+   "last": 17.6,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 17.64,
+   "lo": 11.25,
+   "mc": 1284,
+   "staff": 31,
+   "ex": "Nasdaq",
+   "industry": "REIT - Healthcare Facilities",
+   "cik": "1561032",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 346, 354, 342 ],
+    "op": null,
+    "net": [ -86.1, -203, -71.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 361,
+     "op": null,
+     "net": -23.9
+    },
+    "cash": 135,
+    "debt": 859,
+    "fcf": 56.3
+   }
+  },
+  {
+   "t": "YSWY",
+   "n": "Yesway, Inc.",
+   "date": "2026-04-22",
+   "offer": 20,
+   "last": 22.43,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 29.08,
+   "lo": 18.92,
+   "mc": 1417,
+   "staff": 3985,
+   "ex": "Nasdaq",
+   "industry": "Grocery Stores",
+   "cik": "1859836",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2534, 2526, 2673 ],
+    "op": [ 86.9, 88.1, 121 ],
+    "net": [ 38.6, 23.4, 54 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 3238,
+     "op": 161,
+     "net": 77
+    },
+    "cash": 105,
+    "debt": 940,
+    "fcf": 104
+   }
+  },
+  {
+   "t": "ALMR",
+   "n": "Alamar Biosciences, Inc.",
+   "date": "2026-04-17",
+   "offer": 17,
+   "last": 33.97,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 39.61,
+   "lo": 18.845,
+   "mc": 2360,
+   "staff": 308,
+   "ex": "Nasdaq",
+   "industry": "Medical Devices",
+   "cik": "2104204",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 25.1, 74.2 ],
+    "op": [ -49.6, -31.3 ],
+    "net": [ -46.3, -29.8 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 114,
+     "op": -48,
+     "net": -55
+    },
+    "cash": 227,
+    "debt": 42.4,
+    "fcf": -68.5
+   }
+  },
+  {
+   "t": "AVEX",
+   "n": "AEVEX Corp.",
+   "date": "2026-04-17",
+   "offer": 20,
+   "last": 19.3,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 42.34,
+   "lo": 8.95,
+   "mc": 2447,
+   "staff": 650,
+   "ex": "NYSE",
+   "industry": "Aerospace & Defense",
+   "cik": "2096300",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 392, 433 ],
+    "op": [ 45.6, 10.6 ],
+    "net": [ 78.5, -17.3 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 765,
+     "op": 92.6,
+     "net": -11.3
+    },
+    "cash": 78.6,
+    "debt": 196,
+    "fcf": -50.2
+   }
+  },
+  {
+   "t": "KLRA",
+   "n": "Kailera Therapeutics, Inc.",
+   "date": "2026-04-17",
+   "offer": 16,
+   "last": 14.05,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 28.227,
+   "lo": 9.76,
+   "mc": 1824,
+   "staff": 145,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2096997",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -24.5, -158 ],
+    "net": [ -330, -149 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -379,
+     "net": -348
+    },
+    "cash": 1038,
+    "debt": 10,
+    "fcf": -327
+   }
+  },
+  {
+   "t": "ARXS",
+   "n": "Arxis, Inc.",
+   "date": "2026-04-16",
+   "offer": 28,
+   "last": 56.65,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 61.5,
+   "lo": 33.15,
+   "mc": 24400,
+   "staff": 5753,
+   "ex": "Nasdaq",
+   "industry": "Aerospace & Defense",
+   "cik": "2093536",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 424, 743, 1591 ],
+    "op": [ 54.3, 129, 298 ],
+    "net": [ -59.9, -55.5, 46 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1919,
+     "op": 351,
+     "net": 222
+    },
+    "cash": 494,
+    "debt": 1804,
+    "fcf": 394
+   }
+  },
+  {
+   "t": "MAIR",
+   "n": "Madison Air Solutions Corporation",
+   "date": "2026-04-16",
+   "offer": 27,
+   "last": 27.41,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 44.5,
+   "lo": 20.85,
+   "mc": 16228,
+   "staff": 8650,
+   "ex": "NYSE",
+   "industry": "Building Products & Equipment",
+   "cik": "2098430",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2556, 2625, 3340 ],
+    "op": [ 416, 487, 561 ],
+    "net": [ 58.2, 175, 97 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 3973,
+     "op": 675,
+     "net": 202
+    },
+    "cash": 2645,
+    "debt": 3193,
+    "fcf": 427
+   }
+  },
+  {
+   "t": "HMH",
+   "n": "HMH Holding Inc.",
+   "date": "2026-04-01",
+   "offer": 20,
+   "last": 13.61,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 24.5,
+   "lo": 10.31,
+   "mc": 599,
+   "staff": 2019,
+   "ex": "Nasdaq",
+   "industry": "Oil & Gas Equipment & Services",
+   "cik": "2021880",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 785, 843, 822 ],
+    "op": [ 78, 122, 113 ],
+    "net": [ 17.4, 51.2, 45.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 716,
+     "op": 86.5,
+     "net": 27.6
+    },
+    "cash": 90.1,
+    "debt": 246,
+    "fcf": 71.5
+   }
+  },
+  {
+   "t": "GMTL",
+   "n": "Guardian Metal Resources PLC",
+   "date": "2026-03-20",
+   "offer": 16.35,
+   "last": 3.86,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 22.205,
+   "lo": 2.96,
+   "mc": 156,
+   "staff": 7,
+   "ex": "NYSE American",
+   "industry": "Other Precious Metals & Mining",
+   "cik": "2039972",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ null, null, null ],
+    "op": [ -1.4, -2.7, -10.5 ],
+    "net": [ -1.4, -2.7, -10 ],
+    "latest": null,
+    "cash": null,
+    "debt": null,
+    "fcf": null
+   }
+  },
+  {
+   "t": "JAN",
+   "n": "Janus Living, Inc.",
+   "date": "2026-03-20",
+   "offer": 20,
+   "last": 36.66,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 36.71,
+   "lo": 22.76,
+   "mc": 12482,
+   "staff": null,
+   "ex": "NYSE",
+   "industry": "REIT - Residential",
+   "cik": "2100805",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 568, 604 ],
+    "op": null,
+    "net": [ -50.5, 6.3 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 841,
+     "op": null,
+     "net": 7.5
+    },
+    "cash": 338,
+    "debt": null,
+    "fcf": 268
+   }
+  },
+  {
+   "t": "SWMR",
+   "n": "Swarmer, Inc",
+   "date": "2026-03-17",
+   "offer": 5,
+   "last": 6.91,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 83.3,
+   "lo": 5.51,
+   "mc": 132,
+   "staff": 49,
+   "ex": "Nasdaq",
+   "industry": "Software - Infrastructure",
+   "cik": "2092574",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 0.3, 0.3 ],
+    "op": [ -1.2, -5.1 ],
+    "net": [ -2.1, -8.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 0.3,
+     "op": -24.1,
+     "net": -23.9
+    },
+    "cash": 37.3,
+    "debt": 0.3,
+    "fcf": -20.7
+   }
+  },
+  {
+   "t": "PAYP",
+   "n": "PayPay Corporation",
+   "date": "2026-03-12",
+   "offer": 16,
+   "last": 14.77,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 24.89,
+   "lo": 11.61,
+   "mc": 10004,
+   "staff": 1994,
+   "ex": "Nasdaq",
+   "industry": "Software - Infrastructure",
+   "cik": "2080845",
+   "fin": {
+    "cur": "JPY",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ 252855, 297774, 378407 ],
+    "op": [ 11, 35510, 80082 ],
+    "net": [ -3350, 36170, 115034 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 427050,
+     "op": 106667,
+     "net": 67676
+    },
+    "cash": 79640,
+    "debt": 870142,
+    "fcf": 258426
+   }
+  },
+  {
+   "t": "MMED",
+   "n": "MiniMed Group, Inc.",
+   "date": "2026-03-06",
+   "offer": 20,
+   "last": 20.68,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 24.43,
+   "lo": 10.65,
+   "mc": 5821,
+   "staff": 8000,
+   "ex": "Nasdaq",
+   "industry": "Medical Instruments & Supplies",
+   "cik": "2062583",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ 2469, 2715, 3102 ],
+    "op": [ -53, 33, 122 ],
+    "net": [ -112, -213, -333 ],
+    "latest": {
+     "to": "2026-10-30",
+     "sales": 3292,
+     "op": 208,
+     "net": -282
+    },
+    "cash": 256,
+    "debt": 59,
+    "fcf": -248
+   }
+  },
+  {
+   "t": "GENB",
+   "n": "Generate Biomedicines, Inc.",
+   "date": "2026-02-27",
+   "offer": 16,
+   "last": 12.2,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 22.67,
+   "lo": 9.4,
+   "mc": 1575,
+   "staff": 312,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2100782",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": [ 20.5, 31.9 ],
+    "op": [ -197, -235 ],
+    "net": [ -214, -250 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 21.1,
+     "op": -291,
+     "net": -291
+    },
+    "cash": 404,
+    "debt": 75.3,
+    "fcf": -253
+   }
+  },
+  {
+   "t": "ROC",
+   "n": "Rank One Computing Corporation",
+   "date": "2026-02-20",
+   "offer": 6,
+   "last": 3.8,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 7.8,
+   "lo": 3.12,
+   "mc": 74.5,
+   "staff": 82,
+   "ex": "Nasdaq",
+   "industry": "Software - Application",
+   "cik": "2077709",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 15.4, 13.7, 17 ],
+    "op": [ 2.5, -1.3, -2 ],
+    "net": [ 2.4, -0.7, -2.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 19.1,
+     "op": -5,
+     "net": -5
+    },
+    "cash": 7.5,
+    "debt": 1,
+    "fcf": -10.9
+   }
+  },
+  {
+   "t": "APC",
+   "n": "ARKO Petroleum Corp.",
+   "date": "2026-02-12",
+   "offer": 18,
+   "last": 16.95,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 21.72,
+   "lo": 11.98,
+   "mc": 806,
+   "staff": 360,
+   "ex": "Nasdaq",
+   "industry": "Oil & Gas Refining & Marketing",
+   "cik": "2080921",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 6968, 6368, 5581 ],
+    "op": [ 92.2, 92.8, 86.5 ],
+    "net": [ 41.4, 40.2, 32.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 6378,
+     "op": 91.2,
+     "net": 41.7
+    },
+    "cash": 10.1,
+    "debt": 797,
+    "fcf": 21.1
+   }
+  },
+  {
+   "t": "AGBK",
+   "n": "Agi Inc.",
+   "date": "2026-02-11",
+   "offer": 12,
+   "last": 5.3,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 12.21,
+   "lo": 4.43,
+   "mc": 849,
+   "staff": 5062,
+   "ex": "NYSE",
+   "industry": "Banks - Regional",
+   "cik": "2081206",
+   "fin": {
+    "cur": "BRL",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2292, 3346, 3886 ],
+    "op": [ 705, 1077, 1537 ],
+    "net": [ 422, 791, 1038 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 3495,
+     "op": 1135,
+     "net": 878
+    },
+    "cash": 4853,
+    "debt": 22218,
+    "fcf": -3247
+   }
+  },
+  {
+   "t": "MWH",
+   "n": "SOLV Energy, Inc.",
+   "date": "2026-02-11",
+   "offer": 25,
+   "last": 29.45,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 48.4,
+   "lo": 20.295,
+   "mc": 5970,
+   "staff": 2300,
+   "ex": "Nasdaq",
+   "industry": "Utilities - Renewable",
+   "cik": "2065636",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2101, 1848, 2490 ],
+    "op": [ -52.9, 66.8, 196 ],
+    "net": [ -110, 9.9, 149 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 3663,
+     "op": 258,
+     "net": 119
+    },
+    "cash": 422,
+    "debt": 87.2,
+    "fcf": 351
+   }
+  },
+  {
+   "t": "JAGU",
+   "n": "Jaguar Uranium Corp.",
+   "date": "2026-02-10",
+   "offer": 4,
+   "last": 0.6333,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 5.5,
+   "lo": 0.3701,
+   "mc": 12.8,
+   "staff": 3,
+   "ex": "NYSE American",
+   "industry": "Uranium",
+   "cik": "2039273",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -0.1, -7.3, -2.3 ],
+    "net": [ -0.1, -5.8, -2.3 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -22.5,
+     "net": -23
+    },
+    "cash": 18.2,
+    "debt": null,
+    "fcf": -5
+   }
+  },
+  {
+   "t": "AGMB",
+   "n": "AgomAb Therapeutics NV",
+   "date": "2026-02-06",
+   "offer": 16,
+   "last": 5.37,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 17.82,
+   "lo": 4.865,
+   "mc": 264,
+   "staff": 62,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2020932",
+   "fin": {
+    "cur": "EUR",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -31.2, -48, -59.3 ],
+    "net": [ -19.3, -58, -77.5 ],
+    "latest": {
+     "to": "2026-06-30",
+     "sales": null,
+     "op": -65.9,
+     "net": -81.6
+    },
+    "cash": 252,
+    "debt": 1.1,
+    "fcf": -56.7
+   }
+  },
+  {
+   "t": "OFRM",
+   "n": "Once Upon A Farm, PBC",
+   "date": "2026-02-06",
+   "offer": 18,
+   "last": 13.29,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 27,
+   "lo": 8.83,
+   "mc": 562,
+   "staff": 153,
+   "ex": "NYSE",
+   "industry": "Packaged Foods",
+   "cik": "1696556",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 94.3, 157, 241 ],
+    "op": [ -15.3, -6.3, -5.7 ],
+    "net": [ -17.6, -23.8, -17.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 311,
+     "op": -20.9,
+     "net": -2.1
+    },
+    "cash": 106,
+    "debt": 0.2,
+    "fcf": -16.4
+   }
+  },
+  {
+   "t": "SGP",
+   "n": "SpyGlass Pharma, Inc.",
+   "date": "2026-02-06",
+   "offer": 16,
+   "last": 26.27,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 39.92,
+   "lo": 17.06,
+   "mc": 879,
+   "staff": 88,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1778922",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025" ],
+    "sales": null,
+    "op": [ -27.1, -41.4 ],
+    "net": [ -29.2, -39.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -77.2,
+     "net": -70.5
+    },
+    "cash": 216,
+    "debt": 1.6,
+    "fcf": -59.2
+   }
+  },
+  {
+   "t": "BOBS",
+   "n": "Bob's Discount Furniture, Inc.",
+   "date": "2026-02-05",
+   "offer": 17,
+   "last": 18.81,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 23.49,
+   "lo": 9.735,
+   "mc": 2460,
+   "staff": 5950,
+   "ex": "NYSE",
+   "industry": "Specialty Retail",
+   "cik": "2085187",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2008, 2028, 2368 ],
+    "op": [ 123, 120, 163 ],
+    "net": [ 78.1, 87.9, 122 ],
+    "latest": {
+     "to": "2026-09-27",
+     "sales": 2527,
+     "op": 167,
+     "net": 143
+    },
+    "cash": 110,
+    "debt": 919,
+    "fcf": 135
+   }
+  },
+  {
+   "t": "EIKN",
+   "n": "Eikon Therapeutics, Inc.",
+   "date": "2026-02-05",
+   "offer": 18,
+   "last": 5.56,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 17.4,
+   "lo": 4.21,
+   "mc": 301,
+   "staff": 384,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "1861123",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -266, -260, -314 ],
+    "net": [ -242, -244, -334 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -354,
+     "net": -337
+    },
+    "cash": 462,
+    "debt": 250,
+    "fcf": -267
+   }
+  },
+  {
+   "t": "FPS",
+   "n": "Forgent Power Solutions, Inc.",
+   "date": "2026-02-05",
+   "offer": 27,
+   "last": 23.7,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 66,
+   "lo": 16.882,
+   "mc": 7215,
+   "staff": 3000,
+   "ex": "NYSE",
+   "industry": "Electrical Equipment & Parts",
+   "cik": "2080126",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2024", "2025", "2026" ],
+    "sales": [ 246, 753, 1420 ],
+    "op": [ 7.6, 72.2, 182 ],
+    "net": [ -9.4, 15.2, 72.9 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 1615,
+     "op": 229,
+     "net": 111
+    },
+    "cash": 200,
+    "debt": 704,
+    "fcf": 122
+   }
+  },
+  {
+   "t": "MANE",
+   "n": "Veradermics, Incorporated",
+   "date": "2026-02-04",
+   "offer": 17,
+   "last": 151.33,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 156.63,
+   "lo": 32,
+   "mc": 6385,
+   "staff": 51,
+   "ex": "NYSE",
+   "industry": "Biotechnology",
+   "cik": "1827635",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": null,
+    "op": [ -17.3, -26.8, -72.3 ],
+    "net": [ -16.5, -27.3, -83.4 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": null,
+     "op": -111,
+     "net": -103
+    },
+    "cash": 798,
+    "debt": 0.4,
+    "fcf": -82.6
+   }
+  },
+  {
+   "t": "LIFE",
+   "n": "Ethos Technologies Inc.",
+   "date": "2026-01-29",
+   "offer": 19,
+   "last": 46.43,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 49.98,
+   "lo": 9.45,
+   "mc": 3019,
+   "staff": 614,
+   "ex": "Nasdaq",
+   "industry": "Insurance Brokers",
+   "cik": "1788451",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 160, 255, 388 ],
+    "op": [ -2.9, 48.7, 72.9 ],
+    "net": [ 1.7, 48.8, 71.2 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 728,
+     "op": -117,
+     "net": -123
+    },
+    "cash": 290,
+    "debt": 1.5,
+    "fcf": 111
+   }
+  },
+  {
+   "t": "PICS",
+   "n": "PicS N.V.",
+   "date": "2026-01-29",
+   "offer": 19,
+   "last": 5.16,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 19.95,
+   "lo": 4.48,
+   "mc": 669,
+   "staff": 4644,
+   "ex": "Nasdaq",
+   "industry": "Software - Infrastructure",
+   "cik": "1841644",
+   "fin": {
+    "cur": "BRL",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 3459, 5570, 10278 ],
+    "op": [ 1209, 1746, 3861 ],
+    "net": [ 34.5, 218, 1091 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 15549,
+     "op": 6408,
+     "net": 1452
+    },
+    "cash": 6943,
+    "debt": 5565,
+    "fcf": -3154
+   }
+  },
+  {
+   "t": "YSS",
+   "n": "York Space Systems, Inc.",
+   "date": "2026-01-29",
+   "offer": 34,
+   "last": 4.14,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 44.54,
+   "lo": 2.75,
+   "mc": 561,
+   "staff": 710,
+   "ex": "NYSE",
+   "industry": "Aerospace & Defense",
+   "cik": "2086587",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 238, 254, 386 ],
+    "op": [ -42.9, -91.8, -58.6 ],
+    "net": [ -29.7, -98.9, -85.1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 398,
+     "op": -207,
+     "net": -1052
+    },
+    "cash": 309,
+    "debt": 180,
+    "fcf": -294
+   }
+  },
+  {
+   "t": "PPHC",
+   "n": "Public Policy Holding Company, Inc.",
+   "date": "2026-01-28",
+   "offer": 12.25,
+   "last": 11.05,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 15.15,
+   "lo": 7.005,
+   "mc": 337,
+   "staff": 450,
+   "ex": "Nasdaq",
+   "industry": "Consulting Services",
+   "cik": "1903508",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 135, 150, 187 ],
+    "op": [ -4.2, -13.8, -18.8 ],
+    "net": [ -14.2, -31.4, -41.4 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 207,
+     "op": -17,
+     "net": -32.1
+    },
+    "cash": 18.4,
+    "debt": 71.2,
+    "fcf": -2.2
+   }
+  },
+  {
+   "t": "EQPT",
+   "n": "EquipmentShare.com Inc.",
+   "date": "2026-01-23",
+   "offer": 24.5,
+   "last": 18.36,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 35.5,
+   "lo": 12.408,
+   "mc": 4659,
+   "staff": 9734,
+   "ex": "Nasdaq",
+   "industry": "Rental & Leasing Services",
+   "cik": "1693736",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 2557, 3764, 4379 ],
+    "op": [ 250, 218, 297 ],
+    "net": [ -15, -37, 1 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 5476,
+     "op": 390,
+     "net": 36
+    },
+    "cash": 359,
+    "debt": 5437,
+    "fcf": -1185
+   }
+  },
+  {
+   "t": "BTGO",
+   "n": "Bitgo Holdings, Inc.",
+   "date": "2026-01-22",
+   "offer": 18,
+   "last": 3.75,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 24.5,
+   "lo": 2.97,
+   "mc": 452,
+   "staff": 603,
+   "ex": "NYSE",
+   "industry": "Capital Markets",
+   "cik": "1740604",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 926, 3081, 16152 ],
+    "op": [ -35.2, -5.4, 14.9 ],
+    "net": [ -2.1, 54.1, -14.8 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 17111,
+     "op": -31.2,
+     "net": -58.5
+    },
+    "cash": 143,
+    "debt": 399,
+    "fcf": -40.9
+   }
+  },
+  {
+   "t": "AKTS",
+   "n": "Aktis Oncology, Inc.",
+   "date": "2026-01-09",
+   "offer": 18,
+   "last": 17.74,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 34.19,
+   "lo": 13.96,
+   "mc": 990,
+   "staff": 79,
+   "ex": "Nasdaq",
+   "industry": "Biotechnology",
+   "cik": "2035832",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ null, 1.5, 6.5 ],
+    "op": [ -34.8, -52, -74.7 ],
+    "net": [ -28.6, -44, -63.7 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 12.4,
+     "op": -104,
+     "net": -87.5
+    },
+    "cash": 493,
+    "debt": 10.8,
+    "fcf": -94.2
+   }
+  },
+  {
+   "t": "BUDA",
+   "n": "Buda Juice, Inc.",
+   "date": "2026-01-08",
+   "offer": 7.5,
+   "last": 5.93,
+   "asOf": "2026-12-24",
+   "day1": null,
+   "hi": 12,
+   "lo": 4.8,
+   "mc": 74.7,
+   "staff": 39,
+   "ex": "NYSE American",
+   "industry": "Beverages - Non-Alcoholic",
+   "cik": "2079720",
+   "fin": {
+    "cur": "USD",
+    "years": [ "2023", "2024", "2025" ],
+    "sales": [ 9.4, 11.3, 12.6 ],
+    "op": [ 2.4, 3.4, 3.4 ],
+    "net": [ 2.3, 3.6, 3.5 ],
+    "latest": {
+     "to": "2026-09-30",
+     "sales": 16.1,
+     "op": 2.7,
+     "net": 2.4
+    },
+    "cash": 19.3,
+    "debt": 0.7,
+    "fcf": 1.3
+   }
+  }
+ ],
+ "unlocks": [
+  {
+   "t": "FISN",
+   "date": "2026-12-21",
+   "shares": 21330552,
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926075763/tm2612179-14_424b4.htm"
+  },
+  {
+   "t": "FISN",
+   "date": "2026-12-21",
+   "shares": 94164,
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926075763/tm2612179-14_424b4.htm"
+  },
+  {
+   "t": "DPC",
+   "date": "2026-12-22",
+   "shares": 112936894,
+   "url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926077968/tm269965-19_424b4.htm"
+  },
+  {
+   "t": "DSC",
+   "date": "2026-12-22",
+   "shares": 47072492,
+   "url": "https://www.sec.gov/Archives/edgar/data/1966041/000121390026072276/ea0200059-38.htm"
+  },
+  {
+   "t": "SIND",
+   "date": "2026-12-23",
+   "shares": 139125557,
+   "url": "https://www.sec.gov/Archives/edgar/data/2096861/000114036126026625/ny20063495x12_424b4.htm"
+  },
+  {
+   "t": "ITG",
+   "date": "2026-12-28",
+   "shares": 101718194,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110117/000119312526292853/d103576d424b4.htm"
+  },
+  {
+   "t": "ANT",
+   "date": "2027-01-05",
+   "shares": 303000000,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+  },
+  {
+   "t": "BUDA",
+   "date": "2027-01-11",
+   "shares": 10000000,
+   "url": "https://www.sec.gov/Archives/edgar/data/2079720/000149315226001094/ex1-1.htm"
+  },
+  {
+   "t": "CSQR",
+   "date": "2027-01-12",
+   "shares": 106887373,
+   "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084293/tm264837-15_424b4.htm"
+  },
+  {
+   "t": "STDN",
+   "date": "2027-01-12",
+   "shares": 150673542,
+   "url": "https://www.sec.gov/Archives/edgar/data/2086716/000121390026078747/ea0276071-13.htm"
+  },
+  {
+   "t": "ANT",
+   "date": "2027-01-19",
+   "shares": 354000000,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+  },
+  {
+   "t": "SCTX",
+   "date": "2027-01-20",
+   "shares": 500000,
+   "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526316503/d21355d424b4.htm"
+  },
+  {
+   "t": "JMKE",
+   "date": "2027-01-26",
+   "shares": 274160639,
+   "url": "https://www.sec.gov/Archives/edgar/data/2127043/000119312526326453/project_70_424b4.htm"
+  },
+  {
+   "t": "REF",
+   "date": "2027-01-26",
+   "shares": 45013708,
+   "url": "https://www.sec.gov/Archives/edgar/data/1787117/000110465926088733/tm2513004-17_424b4.htm"
+  },
+  {
+   "t": "APMD",
+   "date": "2027-01-27",
+   "shares": 27823183,
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
+  },
+  {
+   "t": "IMC",
+   "date": "2027-02-01",
+   "shares": 101100000,
+   "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226035501/ex1-1.htm"
+  },
+  {
+   "t": "ATTO",
+   "date": "2027-02-01",
+   "shares": 26749461,
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526334997/d40469d424b4.htm"
+  },
+  {
+   "t": "ANT",
+   "date": "2027-02-02",
+   "shares": 354000000,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+  },
+  {
+   "t": "BRVE",
+   "date": "2027-02-02",
+   "shares": 51902838,
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026054354/braveheartbioinc-sx1a2.htm"
+  },
+  {
+   "t": "BLSM",
+   "date": "2027-02-03",
+   "shares": 21268660,
+   "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526340215/d98958d424b4.htm"
+  },
+  {
+   "t": "LTGO",
+   "date": "2027-02-03",
+   "shares": 44038030,
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm"
+  },
+  {
+   "t": "TP",
+   "date": "2027-02-04",
+   "shares": 10699617,
+   "url": "https://www.sec.gov/Archives/edgar/data/2104296/000121390026086641/ea0301091-424b4_ticket.htm"
+  },
+  {
+   "t": "ANT",
+   "date": "2026-12-15",
+   "shares": 303000000,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+  },
+  {
+   "t": "FCBM",
+   "date": "2026-12-15",
+   "shares": 6604464,
+   "url": "https://www.sec.gov/Archives/edgar/data/1531193/000114036126025790/ny20062301x10_424b4.htm"
+  },
+  {
+   "t": "FISN",
+   "date": "2026-12-15",
+   "shares": 17149879,
+   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926075763/tm2612179-14_424b4.htm"
+  },
+  {
+   "t": "KARD",
+   "date": "2026-12-15",
+   "shares": 64301057,
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/d107928d424b4.htm"
+  },
+  {
+   "t": "FRBT",
+   "date": "2026-12-08",
+   "shares": 33396775,
+   "url": "https://www.sec.gov/Archives/edgar/data/1925062/000162828026042580/forbright-424b.htm"
+  },
+  {
+   "t": "LIME",
+   "date": "2026-12-08",
+   "shares": 43100000,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699963/000162828026046635/neutronholdingsinc-424b4.htm"
+  },
+  {
+   "t": "SPCX",
+   "date": "2026-12-08",
+   "shares": 797600000,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+  },
+  {
+   "t": "WHK",
+   "date": "2026-12-08",
+   "shares": 8035789,
+   "url": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526237902/d86452dex11.htm"
+  },
+  {
+   "t": "EROC",
+   "date": "2026-12-07",
+   "shares": 20267046,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm"
+  },
+  {
+   "t": "PBLS",
+   "date": "2026-12-07",
+   "shares": 84981665,
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526265983/pbls_424b4.htm"
+  },
+  {
+   "t": "INIO",
+   "date": "2026-12-01",
+   "shares": 646668888,
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm"
+  },
+  {
+   "t": "LFTO",
+   "date": "2026-12-01",
+   "shares": 147480527,
+   "url": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526257410/iron_424b4_round_2.htm"
+  },
+  {
+   "t": "QNT",
+   "date": "2026-12-01",
+   "shares": 232970737,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026041003/quantinuum-424b4.htm"
+  },
+  {
+   "t": "SSMR",
+   "date": "2026-12-01",
+   "shares": 120726603,
+   "url": "https://www.sec.gov/Archives/edgar/data/2091017/000114036126024037/ny20061035x7_424b4.htm"
+  },
+  {
+   "t": "AADX",
+   "date": "2026-11-30",
+   "shares": 138243518,
+   "url": "https://www.sec.gov/Archives/edgar/data/2118195/000119312526256356/d25758d424b4.htm"
+  },
+  {
+   "t": "BSP",
+   "date": "2026-11-23",
+   "shares": 318510767,
+   "url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm"
+  }
+ ],
+ "pipeline": [
+  {
+   "t": "FORP",
+   "n": "Forest One Network Enterprise Sdn. Bhd.",
+   "filed": "2026-12-23",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "RIGP",
+   "n": "ReadySpaces Industrial Growth Partners, Inc.",
+   "filed": "2026-12-23",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "PHNL",
+   "n": "Pilothouse Real Estate Trust",
+   "filed": "2026-12-22",
+   "range": null,
+   "shares": 6338195
+  },
+  {
+   "t": "BLSR",
+   "n": "BluGlass Limited",
+   "filed": "2026-12-21",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "DDR",
+   "n": "Artios Pharma Holdings plc",
+   "filed": "2026-12-18",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "DIAG",
+   "n": "Diagonal Therapeutics, Inc.",
+   "filed": "2026-12-18",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "CNDR",
+   "n": "ConsumerDirect, Inc.",
+   "filed": "2026-12-17",
+   "range": null,
+   "shares": 79923149
+  },
+  {
+   "t": "ALZZ",
+   "n": "Algobizz Limited",
+   "filed": "2026-11-25",
+   "range": "$4.00 - $6.00",
+   "shares": 4000000
+  },
+  {
+   "t": "CSTS",
+   "n": "CSTS Enterprises Inc.",
+   "filed": "2026-11-25",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "KHXS",
+   "n": "Kalohexis, Inc.",
+   "filed": "2026-11-25",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "EARS",
+   "n": "Earlens Corporation",
+   "filed": "2026-11-24",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "ZENO",
+   "n": "Zeno42 Inc.",
+   "filed": "2026-11-19",
+   "range": null,
+   "shares": 26558750
+  },
+  {
+   "t": "CORE",
+   "n": "Core Specialty Insurance Holdings, Inc.",
+   "filed": "2026-11-16",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "CDPS",
+   "n": "CloudDepots Holdings Inc.",
+   "filed": "2026-11-13",
+   "range": "$5.00 - $6.00",
+   "shares": 3000000
+  },
+  {
+   "t": "ABGC",
+   "n": "American Barrick Gold Corporation",
+   "filed": "2026-11-10",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "BENE",
+   "n": "Behneh Limited",
+   "filed": "2026-11-06",
+   "range": "$3.00 - $5.00",
+   "shares": 5000000
+  },
+  {
+   "t": "UCAI",
+   "n": "UC Automotive Holdings Inc.",
+   "filed": "2026-11-06",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "KATX",
+   "n": "KAT Construction Services, Inc.",
+   "filed": "2026-10-29",
+   "range": "$5.00 - $7.00",
+   "shares": 3000000
+  },
+  {
+   "t": "FMSN",
+   "n": "Focus Media Network Limited",
+   "filed": "2026-10-28",
+   "range": "$4.00 - $6.00",
+   "shares": 5000000
+  },
+  {
+   "t": "RZRA",
+   "n": "Rezera Inc.",
+   "filed": "2026-10-21",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "ISTL",
+   "n": "iStep Learning plc",
+   "filed": "2026-10-19",
+   "range": "$4.00 - $5.00",
+   "shares": 4000000
+  },
+  {
+   "t": "OPAY",
+   "n": "OPay Limited",
+   "filed": "2026-10-09",
+   "range": "$19.00",
+   "shares": 16000000
+  },
+  {
+   "t": "PTRT",
+   "n": "Patriot Mobile Inc.",
+   "filed": "2026-10-09",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "SWA",
+   "n": "Simwon America Corp.",
+   "filed": "2026-10-09",
+   "range": "$18.00 - $22.00",
+   "shares": 2500000
+  },
+  {
+   "t": "CNTL",
+   "n": "Centinel Spine Holdco, Inc.",
+   "filed": "2026-10-07",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "FFLY",
+   "n": "FireFly Robotics, Inc.",
+   "filed": "2026-10-07",
+   "range": null,
+   "shares": 27460983
+  },
+  {
+   "t": "DODC",
+   "n": "DayOne Data Centers Limited",
+   "filed": "2026-10-05",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "LPCI",
+   "n": "LPC Limited",
+   "filed": "2026-10-02",
+   "range": "$4.00 - $6.00",
+   "shares": 3750000
+  },
+  {
+   "t": "YHTE",
+   "n": "Primagrove Limited",
+   "filed": "2026-09-29",
+   "range": "$4.00 - $6.00",
+   "shares": 6250000
+  },
+  {
+   "t": "SRAV",
+   "n": "Source Agriventures Inc.",
+   "filed": "2026-09-28",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "MXRX",
+   "n": "Med-X, Inc.",
+   "filed": "2026-09-25",
+   "range": null,
+   "shares": 16248842
+  },
+  {
+   "t": "RGNA",
+   "n": "RegenLab USA, Inc.",
+   "filed": "2026-09-25",
+   "range": "$6.00 - $8.00",
+   "shares": 2500000
+  },
+  {
+   "t": "TFP",
+   "n": "TFP Group Limited",
+   "filed": "2026-09-25",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "FYH",
+   "n": "Sprout Red International Limited",
+   "filed": "2026-09-21",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "NSCL",
+   "n": "Nscale Limited",
+   "filed": "2026-09-18",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "STNF",
+   "n": "Santa Ana Global Enterprises, S.A.",
+   "filed": "2026-09-18",
+   "range": "$13.00 - $15.00",
+   "shares": 1154000
+  },
+  {
+   "t": "VME",
+   "n": "VME Companies, Inc.",
+   "filed": "2026-09-18",
+   "range": "$4.00 - $5.00",
+   "shares": 4000000
+  },
+  {
+   "t": "HFE",
+   "n": "Hao Feng Group Ltd.",
+   "filed": "2026-09-11",
+   "range": "$5.00 - $8.00",
+   "shares": 3200000
+  },
+  {
+   "t": "MEEY",
+   "n": "Meey Global Corp",
+   "filed": "2026-09-11",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "RDEV",
+   "n": "Rothe Development, Inc.",
+   "filed": "2026-09-04",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "OURA",
+   "n": "Oura Inc.",
+   "filed": "2026-09-03",
+   "range": "$40.00 - $44.00",
+   "shares": 50000000
+  },
+  {
+   "t": "LPNE",
+   "n": "LiPower New Energy Holding Limited",
+   "filed": "2026-09-02",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "BOGD",
+   "n": "Bogd FT Limited",
+   "filed": "2026-09-01",
+   "range": "$4.00 - $6.00",
+   "shares": 6250000
+  },
+  {
+   "t": "GLG",
+   "n": "GLGHK Limited",
+   "filed": "2026-09-01",
+   "range": "$5.00 - $7.00",
+   "shares": 5000000
+  },
+  {
+   "t": "SBE",
+   "n": "SB Energy, Inc.",
+   "filed": "2026-09-01",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "KHG",
+   "n": "Kainan Holding Group Ltd",
+   "filed": "2026-08-31",
+   "range": "$4.00 - $6.00",
+   "shares": 4000000
+  },
+  {
+   "t": "LABI",
+   "n": "La Beaute Inc.",
+   "filed": "2026-08-31",
+   "range": "$5.00",
+   "shares": 10000000
+  },
+  {
+   "t": "WELA",
+   "n": "The Wella Company",
+   "filed": "2026-08-31",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "BMB",
+   "n": "Bamboo Insurance Services, Inc.",
+   "filed": "2026-08-28",
+   "range": "$18.00 - $20.00",
+   "shares": 35000000
+  },
+  {
+   "t": "SKUB",
+   "n": "Skubbs Holdings Limited",
+   "filed": "2026-08-28",
+   "range": "$4.50 - $5.50",
+   "shares": 5000000
+  },
+  {
+   "t": "SPNV",
+   "n": "Spinnova Oyj",
+   "filed": "2026-08-27",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "AGKO",
+   "n": "Aggreko Inc.",
+   "filed": "2026-08-24",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "KVLT",
+   "n": "CoVolt Power, Inc.",
+   "filed": "2026-08-21",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "HLNK",
+   "n": "Hualink Tech Inc.",
+   "filed": "2026-08-18",
+   "range": null,
+   "shares": 1600000
+  },
+  {
+   "t": "BMF",
+   "n": "Bang Mai Fang Holdings",
+   "filed": "2026-08-17",
+   "range": "$5.00 - $6.00",
+   "shares": 5000000
+  },
+  {
+   "t": "FIT",
+   "n": "Fitness Fanatics Limited",
+   "filed": "2026-08-14",
+   "range": "$4.00 - $6.00",
+   "shares": 7000000
+  },
+  {
+   "t": "BRBM",
+   "n": "BirchBioMed Inc.",
+   "filed": "2026-08-12",
+   "range": null,
+   "shares": 30865874
+  },
+  {
+   "t": "BYOP",
+   "n": "KiNRG, Inc.",
+   "filed": "2026-08-07",
+   "range": "$5.00 - $7.00",
+   "shares": 3000000
+  },
+  {
+   "t": "SINI",
+   "n": "Sierra International Network Inc.",
+   "filed": "2026-07-29",
+   "range": null,
+   "shares": 11474
+  },
+  {
+   "t": "TRCX",
+   "n": "Tracx Logis Pte. Ltd.",
+   "filed": "2026-07-28",
+   "range": "$18.00 - $22.00",
+   "shares": 1000000
+  },
+  {
+   "t": "NUOX",
+   "n": "NuvOx Therapeutics, Inc.",
+   "filed": "2026-07-17",
+   "range": "$6.00 - $8.00",
+   "shares": 2860000
+  },
+  {
+   "t": "YLUZ",
+   "n": "YPF Electric Energy S.A.",
+   "filed": "2026-07-13",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "ININ",
+   "n": "Sin Lian Seng Construction",
+   "filed": "2026-07-10",
+   "range": "$4.00 - $5.00",
+   "shares": 6250000
+  },
+  {
+   "t": "MW",
+   "n": "Tailored Brands, Inc.",
+   "filed": "2026-07-10",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "TIWD",
+   "n": "Timwood Holdings Limited",
+   "filed": "2026-07-10",
+   "range": "$4.00 - $6.00",
+   "shares": 6250000
+  },
+  {
+   "t": "CHWM",
+   "n": "Chilwa Minerals Limited",
+   "filed": "2026-07-09",
+   "range": null,
+   "shares": 800000
+  },
+  {
+   "t": "SYTN",
+   "n": "Syntiant Corp.",
+   "filed": "2026-07-06",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "CMBY",
+   "n": "Cumberland Farms Limited",
+   "filed": "2026-07-02",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "GENN",
+   "n": "Genneia S.A.",
+   "filed": "2026-07-02",
+   "range": null,
+   "shares": null
+  },
+  {
+   "t": "KFDE",
+   "n": "Dear Industrial Gas Inc",
+   "filed": "2026-07-02",
+   "range": "$5.00",
+   "shares": 5000000
+  },
+  {
+   "t": "ASAG",
+   "n": "Asia AI Group Inc",
+   "filed": "2026-07-01",
+   "range": "$5.00",
+   "shares": 10000000
+  }
+ ]
+}

@@ -22,7 +22,7 @@ function validateText(companies, brief, data) {
     if (c.hold && c.hold[1] > c.hold[0]) e('promoter holding goes up');
   }
   scan('briefing', brief);
-  const slugs = new Set(data.ipos.map((i) => i.slug));
+  const slugs = new Set([...data.ipos.map((i) => i.slug), ...Object.values(require('../data/us-text.json')).map((x) => x.slug)]);
   for (const m of JSON.stringify(brief).matchAll(/\]\(([^)\/]+)\)/g)) if (!slugs.has(m[1])) errors.push(`briefing links to unknown IPO ${m[1]}`);
   if (!DATE.test(brief.date)) errors.push('briefing date is not YYYY-MM-DD');
   return errors;
@@ -52,4 +52,20 @@ function validate(data) {
   for (const l of data.listed) if (!DATE.test(l.date) || !(l.issue > 0) || !(l.list > 0) || !l.source) errors.push(`listed ${l.name}: incomplete`);
   return errors;
 }
-module.exports = { validate, validateText };
+function validateUS(us, text, wait, data) {
+  const errors = [], slugs = new Set(data.ipos.filter((i) => !us.list.some((r) => r.t === i.ticker)).map((i) => i.slug)), G = Object.keys(require('./us.js').GROUPS);
+  const scan = (where, v) => { if (typeof v === 'string') { if (!/^https?:/.test(v)) for (const [re, what] of BANNED) if (re.test(v)) errors.push(`${where}: text contains ${what}`); } else if (v && typeof v === 'object') Object.values(v).forEach((x) => scan(where, x)); };
+  for (const [t, x] of Object.entries(text)) {
+    if (!/^[a-z0-9-]+$/.test(x.slug || '')) errors.push(`${t}: bad slug`);
+    if (slugs.has(x.slug)) errors.push(`${t}: slug ${x.slug} is used twice`);
+    slugs.add(x.slug);
+    if (!x.n || !x.line || !G.includes(x.g)) errors.push(`${t}: needs n, line and a known group g`);
+    if (!(x.what || []).length && !data.ipos.some((i) => i.ticker === t)) errors.push(`${t}: needs what`);
+    scan(t, x);
+  }
+  for (const r of us.list) if (!DATE.test(r.date) || !(r.offer > 0) || !(r.last > 0)) errors.push(`${r.t}: price or date missing in us.json`);
+  for (const x of wait.filed) if (!x.what || !G.includes(x.g) || !DATE.test(x.filed)) errors.push(`${x.n}: incomplete in us-pipeline.json`);
+  scan('us-pipeline', wait);
+  return errors;
+}
+module.exports = { validate, validateText, validateUS };

@@ -9,8 +9,26 @@
   "The two SME issues are [Conceptia Technologies](conceptia-technologies), which designs ships, and [Utazzo Services](utazzo-services), a travel agency with 32 staff."
  ],
  "more": [
-  ["How this week's issues closed", "[Supreet Chemicals](supreet-chemicals) drew bids for 45 times its shares. [Sagar Defence](sagar-defence-engineering), at ₹3,409 crore the largest of the week, managed 1.84 times. At [Neptune Holidays](neptune-holidays), individual investors took up only a quarter of their portion."],
-  ["What opened on the exchange", "Four companies made their mainboard debut on Thursday 24 December. Carlsberg India opened 20% above its issue price and Hotel Polo Towers 10% below. Since July, [about one mainboard IPO in five has opened lower](listed/)."],
-  ["SME bids may get smaller", "On 22 December SEBI's board approved cutting the smallest SME bid from ₹2 lakh to ₹1 lakh. The old limit applies until the new rules are notified. [More on SME IPOs](guides/sme-ipos/)."]
- ]
+  [
+   "How this week's issues closed",
+   "[Supreet Chemicals](supreet-chemicals) drew bids for 45 times its shares. [Sagar Defence](sagar-defence-engineering), at ₹3,409 crore the largest of the week, managed 1.84 times. At [Neptune Holidays](neptune-holidays), individual investors took up only a quarter of their portion."
+  ],
+  [
+   "What opened on the exchange",
+   "Four companies made their mainboard debut on Thursday 24 December. Carlsberg India opened 20% above its issue price and Hotel Polo Towers 10% below. Since July, [about one mainboard IPO in five has opened lower](listed/)."
+  ],
+  [
+   "SME bids may get smaller",
+   "On 22 December SEBI's board approved cutting the smallest SME bid from ₹2 lakh to ₹1 lakh. The old limit applies until the new rules are notified. [More on SME IPOs](guides/sme-ipos/)."
+  ]
+ ],
+ "us": {
+  "title": "America's biggest year for IPOs left most new shares below their price",
+  "paras": [
+   "US IPOs raised about $230 billion in 2026, more than in any year before. One company, [SpaceX](spacex), raised a third of it. [Anthropic](anthropic) raised a little more than that again.",
+   "The buyers have done less well. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more.",
+   "The best of the year is not an AI company. [Veradermics](veradermics), which is testing a pill for hair loss, was sold at $17 and now trades above $150. It still has nothing on sale.",
+   "US markets are shut today. On Monday, insiders of [ITG](itg), which lays fibre cables, can sell for the first time. Those shares are most of the company, and the price has already halved."
+  ]
+ }
 }

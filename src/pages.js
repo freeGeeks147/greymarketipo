@@ -1,9 +1,10 @@
 'use strict';
 const L = require('./lib.js');
-const { esc, fmt, price, band, size } = L;
+const { esc, fmt } = L;
 const ipoPage = require('./ipo-page.js');
 const { table } = ipoPage;
-const GUIDES = require('./guides.js');
+const U = require('./us.js'), UP = require('./us-pages.js');
+const GUIDES = [...require('./guides-us.js'), ...require('./guides.js')].sort((a, b) => !!b.us - !!a.us || /from-india/.test(b.path) - /from-india/.test(a.path));
 const REG = require('./registrars.json');
 
 const TOOLS = [
@@ -18,10 +19,6 @@ const crumb = (base, p, t) => `<p class="crumb"><a href="${base}${p}">${t}</a></
 const KEY = '<p class="key"><span><i class="k-bid"></i>Bidding open</span><span><i class="k-hold"></i>Waiting: allotment, then refunds or shares</span><span><i class="k-list"></i>Expected listing day</span></p>';
 const field = (id, label, value, help, attrs = '') => `<label class="field"><span>${label}</span><input id="${id}" type="number" inputmode="decimal" min="0" step="any" value="${value}" ${attrs}>${help ? `<small>${help}</small>` : ''}</label>`;
 
-function usTable(list, base) {
-  return `<div class="scroll"><table class="stack"><thead><tr><th>Company</th><th>Status</th><th class="n">Offer price</th><th class="n">First trade</th><th class="n">Difference</th><th class="n">Raised</th><th>Started trading</th></tr></thead><tbody>${list.map((i) => `<tr><th scope="row"><a href="${base}ipo/${i.slug}/">${esc(i.name)}</a><small>${esc(i.exchange)}: ${esc(i.ticker)}</small></th><td class="st">${L.badge(i, L.nowIST())}</td><td class="n" data-l="Offer price">${band(i)}</td><td class="n" data-l="First trade">${i.listPrice ? price(i, i.listPrice) : 'Not yet'}</td><td class="n" data-l="Difference">${i.listPrice ? L.pct((i.listPrice / i.high - 1) * 100) : 'Not yet'}</td><td class="n" data-l="Raised">${size(i)}</td><td class="nw" data-l="Started trading">${i.listing ? fmt(i.listing, 'year') : 'No date set'}</td></tr>`).join('')}</tbody></table></div>`;
-}
-
 /* [text](slug-or-path) in the briefing becomes a link */
 const md = (t, b) => esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, x, p) => `<a href="${b}${p.includes('/') ? p : `ipo/${p}/`}">${x}</a>`);
 
@@ -31,28 +28,34 @@ function spread(s, label) {
   return `<div class="spread" role="img" aria-label="${label}: ${s.buckets.map(([n, c]) => `${n}, ${c}`).join('; ')}">${s.buckets.map(([n, c]) => `<div><span>${n}</span><i class="${/Down/.test(n) ? 'c2' : /Flat/.test(n) ? 'c0' : 'c1'}" style="width:${(c / max * 100).toFixed(1)}%"></i><b>${c}</b></div>`).join('')}</div>`;
 }
 
-module.exports = function pages({ ipos: data, companies: co, brief, filings, stats }, cfg, now) {
+module.exports = function pages({ ipos: data, companies: co, brief, filings, stats, us: raw, usText, wait }, cfg, now) {
   const inAll = data.ipos.filter((i) => i.market === 'IN');
   const main = inAll.filter((i) => i.board === 'Mainboard'), sme = inAll.filter((i) => i.board === 'SME');
-  const us = data.ipos.filter((i) => i.market === 'US');
+  const us = U(raw, usText, data.ipos);
+  stats = { ...stats, us: us.stats };
+  const fill = (t) => t.replace(/\{(\w+)\}/g, (_, k) => (k in us.stats ? Math.abs(Math.round(us.stats[k])) : _));
   const updated = `<p><small>Last checked ${fmt(data.lastChecked, 'year')}. Dates can change at short notice.</small></p>`;
   const view = (name, html) => `<div data-view="${name}">${html}</div>`;
   const P = [];
   const slugOf = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const glance = (list, b) => `<div class="scroll"><table class="stack"><thead><tr><th>Company</th><th class="n">Income, last year</th><th class="n">Change</th><th class="n">Profit, last year</th><th class="n">Borrowings, latest</th><th class="n">Promoters hold after</th></tr></thead><tbody>${list.map((i) => [i, L.keyFigures(co[i.slug])]).filter((x) => x[1]).map(([i, k]) => `<tr><th scope="row"><a href="${b}ipo/${i.slug}/">${esc(i.name)}</a></th><td class="n" data-l="Income, last year">₹${L.num(k.income, 0)} crore</td><td class="n" data-l="Change">${L.pct(k.growth)}</td><td class="n" data-l="Profit, last year">₹${L.num(k.profit, 1)} crore</td><td class="n" data-l="Borrowings, latest">₹${L.num(k.debt, 0)} crore</td><td class="n" data-l="Promoters hold after">${k.hold ? k.hold + '%' : 'Not confirmed'}</td></tr>`).join('')}</tbody></table></div><p><small>Year to March 2026.</small></p>`;
 
-  const ctx = { inAll, co, stats };
-  P.push({ path: '', title: `${cfg.siteName}: IPOs this week in India and the US, explained`,
-    description: 'What is opening, closing and listing this week, what each company really does, and what its accounts show. Indian mainboard, SME and US IPOs.',
+  const ctx = { inAll, co, stats, us };
+  P.push({ path: '', title: `${cfg.siteName}: US and Indian IPOs, explained`,
+    description: 'Every company that listed in the US this year and every IPO open in India: what it does, what its accounts show and what the share has done.',
     jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.siteName, url: cfg.baseUrl + '/' },
-    body: (b) => `<div class="front"><article class="brief"><p class="date">${fmt(brief.date, 'year')}</p><h1>${esc(brief.title)}</h1>
+    body: (b) => `<div class="front"><article class="brief"><p class="date">${fmt(brief.date, 'year')}</p><h1>${esc(fill(brief.us.title))}</h1>
+${brief.us.paras.map((p) => `<p>${md(fill(p), b)}</p>`).join('')}<p><a class="btn" href="${b}us/listed/">All ${us.list.length} US listings</a></p></article>
+<aside><h2>US insiders can sell next</h2>${UP.next(us, now, 4, b)}<p><a href="${b}us/lockups/">All dates</a></p></aside></div>
+<h2>US listings by industry</h2>${UP.tiles(us, b)}
+<div class="cols"><section><h2>Up most since the offer</h2>${UP.ends(UP.best(us, 5), b)}</section><section><h2>Down most since the offer</h2>${UP.ends(UP.worst(us, 5), b)}</section></div>${UP.asOf(us)}
+<section class="land"><p class="crumb"><a href="${b}india/">India IPOs</a></p><div class="front"><article class="brief"><h2>${esc(brief.title)}</h2>
 ${brief.paras.map((p) => `<p>${md(p, b)}</p>`).join('')}</article>
-<aside><h2>Next dates</h2>${view('agenda', L.agenda(inAll, now, b))}</aside></div>
+<aside><h2>Next dates in India</h2>${view('agenda', L.agenda(inAll, now, b))}</aside></div>
 <div class="trio">${brief.more.map(([t, p]) => `<section><h2>${esc(t)}</h2><p>${md(p, b)}</p></section>`).join('')}</div>
 ${view('home', L.groups(inAll.filter((i) => ['open', 'soon'].includes(L.status(i, now).key)), now, b))}
-<h2>When your money is tied up</h2><p>Each row runs from the first day of bidding to listing.</p><div class="panel">${view('timeline', L.timeline(inAll, now, b))}${KEY}</div>
-<h2>US IPOs</h2>${usTable(us, b)}${updated}
-<h2>Worth a read</h2>${links(guideLinks(GUIDES.slice(0, 5)), b)}
+<h2>When your money is tied up</h2><p>Each row runs from the first day of bidding to listing.</p><div class="panel">${view('timeline', L.timeline(inAll, now, b))}${KEY}</div>${updated}</section>
+<h2>Worth a read</h2>${links(guideLinks([...GUIDES.filter((g) => g.us).slice(0, 4), ...GUIDES.filter((g) => !g.us).slice(0, 2)]), b)}
 <h2>Work out your own numbers</h2>${links(TOOLS, b)}` });
 
   P.push({ path: 'india/', title: 'Mainboard IPOs in India: open, upcoming and recently listed', description: 'Mainboard IPOs on NSE and BSE with bidding dates, price band, smallest bid, issue size and listing date.',
@@ -62,14 +65,10 @@ ${view('home', L.groups(inAll.filter((i) => ['open', 'soon'].includes(L.status(i
     body: (b) => `<h1>SME IPOs in India</h1><p class="lead">Smaller companies on NSE Emerge and BSE SME. The smallest bid is more than ₹2 lakh, and after listing you can usually trade only in whole lots.</p>${view('sme', L.groups(sme, now, b))}${updated}
 <h2>The accounts at a glance</h2>${glance(sme, b)}
 <p><b>A change is coming.</b> SEBI's board approved a lower minimum bid of ₹1 lakh on 22 December 2026. The present rules apply until the new ones are notified. <a href="${b}guides/sme-ipos/">What is different about SME IPOs</a></p>` });
-  P.push({ path: 'us/', title: 'US IPOs for Indian investors: offer price against first trade', description: 'Recent and filed US IPOs with offer price, first trade price, amount raised and lock-up dates, explained for investors in India.',
-    body: (b) => `<h1>US IPOs</h1><p class="lead">The offer price makes the news. The first trade is what most people can actually pay, so we show both.</p>${usTable(us, b)}${updated}
-<h2>How 2026's US listings have done</h2><p>We took the ${stats.us.count} companies that listed in the US this year, leaving out offers at $10, which are nearly all blank-cheque companies set up to buy another business. On ${fmt(stats.us.asOf)}:</p>
-<ul><li>${stats.us.below} were below their offer price and ${stats.us.above} were above it.</li><li>${stats.us.halved} had lost half their value or more, and ${stats.us.doubled} had more than doubled.</li><li>The one in the middle was down ${Math.abs(stats.us.median)}%.</li></ul><p><small>Our count from <a href="${stats.us.source.url}" rel="nofollow noopener">Stock Analysis</a> prices. The comparison is with the offer price, which most people buying from India do not get.</small></p>
-<h2>Buying from India</h2><p>Indian residents can send money abroad under the RBI's Liberalised Remittance Scheme and buy once the share starts trading.</p>${links([TOOLS[3], ...guideLinks(GUIDES.filter((g) => /us-ipos/.test(g.path))), ['unlocks/', 'Share unlocks', 'Dates when insiders are allowed to sell.']], b)}` });
-  P.push({ path: 'unlocks/', title: 'IPO lock-up and anchor lock-in expiry dates: India and US', description: 'Dates when anchor investors in India and insiders in the US are allowed to sell their IPO shares.',
-    body: (b) => `<h1>When early investors can sell</h1><p class="lead">For a time after an IPO, some shareholders may not sell. When that ends, many more shares can reach the market.</p>${view('unlocks', L.unlockTable(data.ipos, now, b))}${updated}
-<h2>How the dates work</h2><p>In India, anchor investors must hold half their shares for 30 days from allotment and the other half for 90 days. We count from the planned allotment date, so our dates move if allotment moves.</p><p>In the US, each company sets its own lock-up in the prospectus. Many run for 180 days, and some release shares in steps.</p><p>An unlock date means shares can be sold, not that they will be.</p>` });
+  P.push(...UP.pages(us, wait, data, co, cfg, now, { spread, links, table, guides: GUIDES }));
+  P.push({ path: 'unlocks/', title: 'Anchor lock-in expiry dates for Indian IPOs', description: 'Dates when anchor investors are allowed to sell their shares in recent Indian IPOs.',
+    body: (b) => `<h1>When anchor investors can sell</h1><p class="lead">For a time after an IPO, some shareholders may not sell. When that ends, many more shares can reach the market. For American shares, see <a href="${b}us/lockups/">US lock-up dates</a>.</p>${view('unlocks', L.unlockTable(inAll, now, b))}${updated}
+<h2>How the dates work</h2><p>Anchor investors must hold half their shares for 30 days from allotment and the other half for 90 days. We count from the planned allotment date, so our dates move if allotment moves.</p><p>An unlock date means shares can be sold, not that they will be.</p>` });
   const m = stats.main, sm = stats.sme, since = `${fmt(stats.from)} to ${fmt(stats.to, 'year')}`;
   const ends = (l) => table(['Company', 'Issue price', 'Opened at', 'Difference'], l.map((x) => [`${esc(x.name)}<small>${fmt(x.date)}</small>`, '₹' + L.num(x.issue), '₹' + L.num(x.list), L.pct((x.list / x.issue - 1) * 100)]));
   P.push({ path: 'listed/', title: 'How IPOs opened in 2026: listing prices and the full spread', description: `${m.count + sm.count} IPOs listed since July 2026: how many opened above, at or below the issue price, the best, the worst and the latest listings.`,
@@ -112,23 +111,23 @@ ${view('home', L.groups(inAll.filter((i) => ['open', 'soon'].includes(L.status(i
 <h2>How we count</h2><p>For Indian shares sold on the exchange within 12 months: securities transaction tax of 0.1% of the sale, and 20% tax plus 4% cess on the gain. We leave out surcharge, small exchange fees and losses you can set off. If you hold for more than 12 months, the rate is 12.5% on gains above ₹1.25 lakh a year.</p>` });
   P.push({ path: TOOLS[3][0], title: 'US IPO cost calculator from India: TCS, currency cost and opening price', description: 'See how many US shares your rupees buy after TCS, bank charges and the gap between offer price and first trade.',
     body: (b) => `${crumb(b, 'tools/', 'Calculators')}<h1>US IPO cost from India</h1><p class="lead">How much money you need, and how many shares it really buys.</p>
-<div class="calc" data-calc="us"><div class="panel"><label class="field"><span>Fill in prices from</span><select id="pick"><option value="">My own figures</option>${us.filter((i) => i.listPrice).map((i) => `<option value="${i.slug}"${i.slug === 'spacex' ? ' selected' : ''}>${esc(i.name)}</option>`).join('')}</select></label>${field('amount', 'Amount to invest (₹)', 200000)}${field('sent', 'Already sent abroad this financial year (₹)', 0)}${field('rate', 'Rupees for one US dollar', 90, 'An example, not today\'s rate. Type the current one.')}${field('markup', 'Bank\'s currency markup (%)', 1.5)}${field('fee', 'Transfer fee (₹)', 1000)}${field('offer', 'Offer price ($)', 135)}${field('opening', 'Price you expect to pay ($)', 150)}</div><div class="panel out" aria-live="polite" id="out"></div></div>
+<div class="calc" data-calc="us"><div class="panel"><label class="field"><span>Fill in prices from</span><select id="pick"><option value="">My own figures</option>${us.list.filter((r) => r.first && !r.unusual).sort((x, y) => x.n.localeCompare(y.n)).map((r) => `<option value="${r.offer},${r.first}"${r.t === 'SPCX' ? ' selected' : ''}>${esc(r.n)}</option>`).join('')}</select></label>${field('amount', 'Amount to invest (₹)', 200000)}${field('sent', 'Already sent abroad this financial year (₹)', 0)}${field('rate', 'Rupees for one US dollar', 90, 'An example, not today\'s rate. Type the current one.')}${field('markup', 'Bank\'s currency markup (%)', 1.5)}${field('fee', 'Transfer fee (₹)', 1000)}${field('offer', 'Offer price ($)', 135)}${field('opening', 'Price you expect to pay ($)', 150)}</div><div class="panel out" aria-live="polite" id="out"></div></div>
 <h2>How we count</h2><p>Your bank collects tax at source (TCS) of 20% on investment money sent abroad above ₹10 lakh in a financial year, counting all your transfers. We apply it only to the part above ₹10 lakh. It is not an extra tax: you can set it against your income tax or claim it back, but the money is out of your hands until then.</p><p>Tax on your gains, and the foreign asset section of your tax return, are separate. Ask a chartered accountant.</p>` });
 
-  P.push({ path: 'guides/', title: 'IPO guides in plain English, with real examples', description: 'How to read IPO accounts, what P/E really shows, how allotment works, SME rules, applying with UPI and buying US IPOs from India.', body: (b) => `<h1>Guides</h1><p class="lead">Written around companies that are raising money right now, not made-up ones.</p>${links(guideLinks(GUIDES), b)}` });
-  GUIDES.forEach((g) => P.push({ path: g.path, title: g.title, description: g.desc, body: (b) => `${crumb(b, 'guides/', 'Guides')}<div class="read"><h1>${g.name}</h1>${g.body(b, ctx)}</div>` }));
+  P.push({ path: 'guides/', title: 'IPO guides in plain English, with real examples', description: 'How to read IPO accounts, what P/E really shows, how allotment works, SME rules, applying with UPI and buying US IPOs from India.', body: (b) => `<h1>Guides</h1><p class="lead">Written around real companies and this year's IPOs, not made-up ones.</p><h2>US IPOs</h2>${links(guideLinks(GUIDES.filter((g) => g.us)), b)}<h2>Indian IPOs</h2>${links(guideLinks(GUIDES.filter((g) => !g.us)), b)}` });
+  GUIDES.forEach((g) => P.push({ path: g.path, nav: g.us && /from-india/.test(g.path) ? 'us' : 'guides', title: g.title, description: g.desc, body: (b) => `${crumb(b, 'guides/', 'Guides')}<div class="read"><h1>${g.name}</h1>${g.body(b, ctx)}</div>` }));
 
   P.push({ path: 'about/', title: `About ${cfg.siteName} and its sources`, description: 'How we collect and check IPO facts, and what we choose not to publish.',
-    body: (b) => `<h1>About and sources</h1><p>${esc(cfg.siteName)} puts IPO facts in date order for investors in India, for Indian and US issues.</p>
-<h2>How we check</h2><ul><li>Every IPO needs at least two different sources, which are linked on its page.</li><li>If sources disagree, we use the figure most of them give and say so on the page.</li><li>If we cannot confirm something, it says "Not confirmed". We do not guess.</li></ul><p>We mostly read news reports, broker sites and websites that summarise the prospectus, not the exchanges directly, so check the prospectus before you act.</p><h2>How it is made</h2><p>The facts are gathered and the text is drafted with the help of AI software, from the sources linked on each page. If you spot a mistake, trust the prospectus.</p>
+    body: (b) => `<h1>About and sources</h1><p>${esc(cfg.siteName)} explains IPOs in India and the US for readers in India.</p>
+<h2>How we check</h2><ul><li>Every Indian IPO needs at least two different sources, which are linked on its page.</li><li>US prices, accounts and lock-up dates come mostly from one data site, Stock Analysis, which takes them from company filings. Each US page links to the filing on SEC EDGAR so you can check. The larger companies also have news sources.</li><li>If sources disagree, we use the figure most of them give and say so on the page.</li><li>If we cannot confirm something, it says "Not confirmed". We do not guess.</li></ul><p>We mostly read news reports, broker sites and websites that summarise the prospectus, not the exchanges directly, so check the prospectus before you act.</p><h2>How it is made</h2><p>The facts are gathered and the text is drafted with the help of AI software, from the sources linked on each page. If you spot a mistake, trust the prospectus.</p>
 <h2>What we do not publish</h2><ul><li>Ratings, or advice to apply or stay away.</li><li>Listing price predictions.</li><li><a href="${b}guides/no-grey-market-premium/">Grey market prices</a>.</li></ul>` });
   P.push({ path: 'disclaimer/', title: 'Disclaimer', description: `${cfg.siteName} is not registered with SEBI and does not give investment advice.`,
     body: () => `<h1>Disclaimer</h1><p><b>We are not registered with SEBI</b> as a research analyst, investment adviser, broker or in any other role. We are not registered with the US SEC either.</p><p>This site gives general information from public sources. Nothing on it is investment advice, a research report, a recommendation, or an offer to buy or sell any security.</p><p>Listing an IPO here does not mean we support it. The order of IPOs follows their dates, not our opinion.</p><p>The calculators give estimates from the numbers you type. They do not predict allotment or price.</p><p>We try to be accurate, but figures can be wrong or out of date. Read the prospectus on the SEBI, exchange or SEC website, and speak to a SEBI-registered adviser if you need advice. You can lose money in an IPO.</p><p>We do not take applications, handle money, or ask for your PAN, demat or bank details. We have no Telegram or WhatsApp tips group. Anyone who says otherwise is not us.</p>` });
   P.push({ path: 'privacy/', title: 'Privacy', description: `What ${cfg.siteName} does and does not collect.`,
     body: () => `<h1>Privacy</h1><p>We have no accounts and no sign-up. What you type in the calculators, your IPO checks and your notes stay in your own browser. Clearing your browser data deletes them.</p><p>Our hosting company may keep normal server logs, such as IP addresses, to run and protect the service.</p>${cfg.adsenseClient ? '<p>We show ads from Google. Google and its partners use cookies to choose and measure ads. You can change this in <a href="https://adssettings.google.com/">Google ad settings</a>.</p>' : '<p>We do not use ads or tracking cookies.</p>'}` });
   if (cfg.contactEmail) P.push({ path: 'contact/', title: 'Contact', description: 'Report a wrong figure or ask a question.', body: () => `<h1>Contact</h1><p>Found a wrong figure? Send it with a link to the source: <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p><p>We cannot tell you whether to apply for an IPO.</p>` });
-  P.push({ path: '404.html', absolute: true, title: 'Page not found', description: 'Page not found', body: (b) => `<h1>Page not found</h1><p>The IPO may have been removed or the address may be wrong.</p><p><a href="${b}">Go to the timeline</a></p>` });
+  P.push({ path: '404.html', absolute: true, title: 'Page not found', description: 'Page not found', body: (b) => `<h1>Page not found</h1><p>The IPO may have been removed or the address may be wrong.</p><p><a href="${b}">Go to the front page</a></p>` });
 
-  data.ipos.forEach((i) => P.push(ipoPage(i, co[i.slug], data, now)));
+  data.ipos.filter((i) => i.market === 'IN' || !us.by[i.ticker]).forEach((i) => P.push(ipoPage(i, co[i.slug], data, now)));
   return P;
 };

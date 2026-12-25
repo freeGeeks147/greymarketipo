@@ -6,9 +6,10 @@ const data = require('./data/ipos.json');
 const L = require('./src/lib.js');
 const layout = require('./src/layout.js');
 const companies = require('./data/companies.json'), brief = require('./data/briefing.json'), filings = require('./data/filings.json'), stats = require('./data/listing-stats.json');
-const { validate, validateText } = require('./src/validate.js');
+const raw = require('./data/us.json'), usText = require('./data/us-text.json'), wait = require('./data/us-pipeline.json');
+const { validate, validateText, validateUS } = require('./src/validate.js');
 
-const errors = [...validate(data), ...validateText(companies, brief, data)];
+const errors = [...validate(data), ...validateText(companies, brief, data), ...validateUS(raw, usText, wait, data)];
 if (errors.length) { console.error('Data problems:\n- ' + errors.join('\n- ')); process.exit(1); }
 cfg.baseUrl = cfg.baseUrl.replace(/\/+$/, '');
 
@@ -16,14 +17,20 @@ const OUT = path.join(__dirname, 'site');
 const write = (p, s) => { const f = path.join(OUT, p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
 for (const f of fs.readdirSync(OUT)) if (f !== 'assets') fs.rmSync(path.join(OUT, f), { recursive: true });
 
+const now = L.nowIST();
+const pages = require('./src/pages.js')({ ipos: data, companies, brief, filings, stats, us: raw, usText, wait }, cfg, now);
+/* what the search box looks through: name, note, path */
+const find = [...raw.list.filter((r) => usText[r.t]).map((r) => [usText[r.t].n, `${r.t}, US. ${usText[r.t].line}`, `ipo/${usText[r.t].slug}/`]),
+  ...data.ipos.filter((i) => !raw.list.some((r) => r.t === i.ticker)).map((i) => [i.name, `${i.market === 'US' ? `${i.ticker}, US, waiting to list` : `India, ${i.board}`}. ${companies[i.slug].line}`, `ipo/${i.slug}/`]),
+  ...wait.filed.filter((x) => !x.slug).concat(wait.talked).map((x) => [x.n, `${x.t ? x.t + ', ' : ''}US, waiting to list`, 'us/pipeline/']),
+  ...pages.filter((p) => p.group).map((p) => [p.title.split(':')[0], 'US industry', p.path]),
+  ...pages.filter((p) => /^(guides|tools)\/./.test(p.path)).map((p) => [p.title.split(':')[0], p.path.startsWith('g') ? 'Guide' : 'Calculator', p.path])];
 const src = (f) => fs.readFileSync(path.join(__dirname, 'src', f), 'utf8');
 const assets = { 'lib.js': src('lib.js'), 'app.js': src('app.js'), 'style.css': src('style.css'),
-  'data.js': 'window.IPO_DATA=' + JSON.stringify({ ipos: data.ipos.map(({ sources, check, notes, ...i }) => ({ ...i, k: i.market === 'IN' ? L.keyFigures(companies[i.slug]) : null })), holidays: cfg.holidays }) + ';\n' };
+  'data.js': 'window.IPO_DATA=' + JSON.stringify({ ipos: data.ipos.map(({ sources, check, notes, ...i }) => ({ ...i, k: i.market === 'IN' ? L.keyFigures(companies[i.slug]) : null })), holidays: cfg.holidays, find }) + ';\n' };
 const ver = crypto.createHash('sha1').update(Object.values(assets).join('')).digest('hex').slice(0, 8);
 for (const [f, s] of Object.entries(assets)) write('assets/' + f, s);
 
-const now = L.nowIST();
-const pages = require('./src/pages.js')({ ipos: data, companies, brief, filings, stats }, cfg, now);
 for (const p of pages) write(p.absolute ? p.path : p.path + 'index.html', layout(cfg, p, ver));
 
 /* calendar files */

@@ -77,3 +77,19 @@ test('written text: every IPO has a profile, and advice is refused', () => {
   const bad = { ...companies, 'oswal-cables': { ...companies['oswal-cables'], line: 'You should buy this' } };
   assert.match(V.validateText(bad, brief, data).join(), /opinion/);
 });
+
+const us = require('../data/us.json'), usText = require('../data/us-text.json'), wait = require('../data/us-pipeline.json'), loadUS = require('../src/us.js');
+test('US data passes the rules, and advice is refused there too', () => {
+  assert.deepStrictEqual(V.validateUS(us, usText, wait, data), []);
+  const t = Object.keys(usText)[5];
+  assert.match(V.validateUS(us, { ...usText, [t]: { ...usText[t], what: ['You should buy this'] } }, wait, data).join(), /opinion/);
+});
+test('US counts add up and leave out shares with no offer price', () => {
+  const x = loadUS(us, usText, data.ipos);
+  assert.equal(x.stats.buckets.reduce((s, b) => s + b[1], 0), x.stats.count);
+  assert.equal(x.groups.reduce((s, g) => s + g.list.length, 0), x.list.length);
+  assert.equal(x.by.PS.ret, null);
+  near(x.by.CBRS.ret, (x.by.CBRS.last / 185 - 1) * 100);
+  const seen = x.unlocks.map((u) => u.t + u.date + (u.shares || ''));
+  assert.equal(new Set(seen).size, seen.length);
+});
