@@ -117,7 +117,7 @@
     return '<div class="scroll"><table class="ipos stack"><thead><tr><th>Company</th><th>Status</th><th>Bidding</th><th class="n">Price band</th><th class="n">Smallest bid</th><th class="n">Issue size</th><th>Listing</th></tr></thead><tbody>' +
       list.map(function (i) {
         var m = minAmount(i);
-        return '<tr><th scope="row">' + link(i, base) + '<small>' + (i.board === 'SME' ? 'SME' : 'Mainboard') + '</small></th><td class="st">' + badge(i, now) + '</td><td data-l="Bidding">' + fmt(i.open) + ' to ' + fmt(i.close) +
+        return '<tr><th scope="row">' + link(i, base) + '<small>' + esc(i.business.replace(/\.$/, '')) + '</small></th><td class="st">' + badge(i, now) + '</td><td data-l="Bidding">' + fmt(i.open) + ' to ' + fmt(i.close) +
           '</td><td class="n" data-l="Price band">' + band(i) + '</td><td class="n" data-l="Smallest bid">' + (m ? inr(m) : 'Not confirmed') + '</td><td class="n" data-l="Issue size">' + size(i) + '</td><td data-l="Listing">' + fmt(i.listing) + '</td></tr>';
       }).join('') + '</tbody></table></div>';
   }
@@ -128,6 +128,51 @@
       return l.length ? '<section><h2>' + x[1] + '</h2>' + table(l, now, base) + '</section>' : '';
     }).join('');
     return out || '<p class="empty">Nothing to show right now.</p>';
+  }
+
+  /* What happens on each of the next days: opening, last day, allotment, listing. */
+  function agenda(ipos, now, base) {
+    var kinds = [['open', 'Opens'], ['close', 'Last day to bid'], ['allotment', 'Allotment due'], ['listing', 'Lists']], out = '', shown = 0;
+    for (var k = 0; k < 14 && shown < 5; k++) {
+      var d = addDays(now.day, k), row = kinds.map(function (t) {
+        var l = ipos.filter(function (i) { return i[t[0]] === d && !(t[0] === 'listing' && i.listPrice != null); });
+        return l.length ? '<p><b>' + t[1] + ':</b> ' + l.map(function (i) { return link(i, base); }).join(', ') + '</p>' : '';
+      }).join('');
+      if (row) { out += '<li><h3>' + (k === 0 ? 'Today, ' : k === 1 ? 'Tomorrow, ' : '') + fmt(d, 'dow') + '</h3>' + row + '</li>'; shown++; }
+    }
+    return out ? '<ul class="agenda">' + out + '</ul>' : '<p class="empty">No dates announced for the next two weeks.</p>';
+  }
+
+  /* Bid sizes for each investor group, at the top price. Limits: ₹2 lakh retail, ₹10 lakh small non-institutional. */
+  function lots(i) {
+    if (!i.lot || !i.high) return null;
+    var one = i.lot * i.high, ten = Math.floor(1000000 / one), out = [];
+    if (i.board === 'SME') {
+      out.push({ name: 'Individual, fixed size', lots: i.minLots }, { name: 'Larger bidder, smallest', lots: i.minLots + 1 });
+      if (ten + 1 > i.minLots + 1) out.push({ name: 'Above ₹10 lakh, smallest', lots: ten + 1 });
+    } else {
+      var two = Math.floor(200000 / one);
+      out.push({ name: 'Retail, smallest', lots: 1 }, { name: 'Retail, largest', lots: two }, { name: '₹2 lakh to ₹10 lakh, smallest', lots: two + 1 }, { name: 'Above ₹10 lakh, smallest', lots: ten + 1 });
+    }
+    return out;
+  }
+  /* Market value against the last full year, and against the latest part-year scaled to 12 months. */
+  function valuation(c) {
+    var a = c && c.accounts;
+    if (!a || !c.mcap || !a.profit) return null;
+    var full = a.lastMonths < 12 ? a.profit.length - 2 : a.profit.length - 1, last = a.profit.length - 1;
+    if (a.profit[full] <= 0) return null;
+    return { pe: c.mcap / a.profit[full], sales: c.mcap / a.income[full], latest: a.lastMonths < 12 && a.profit[last] > 0 ? c.mcap / (a.profit[last] * 12 / a.lastMonths) : null };
+  }
+  function keyFigures(c) {
+    var a = c && c.accounts, v = valuation(c);
+    if (!a || !a.debt) return null;
+    var n = a.profit.length - 1, f = a.lastMonths < 12 ? n - 1 : n;
+    return { income: a.income[f], growth: (a.income[f] / a.income[f - 1] - 1) * 100, profit: a.profit[f], debt: a.debt[n], pe: v && v.pe, hold: c.hold && c.hold[1] };
+  }
+  function sources(i, c) {
+    var seen = {};
+    return i.sources.concat((c && c.sources) || []).filter(function (s) { return !seen[s.url] && (seen[s.url] = true); });
   }
 
   function unlocks(ipos) {
@@ -200,5 +245,5 @@
 
   return { esc: esc, addDays: addDays, addWorking: addWorking, diff: diff, nowIST: nowIST, fmt: fmt, num: num, inr: inr, price: price,
     band: band, size: size, minAmount: minAmount, pct: pct, status: status, badge: badge, timeline: timeline, table: table, groups: groups,
-    unlocks: unlocks, unlockTable: unlockTable, odds: odds, plan: plan, blockDates: blockDates, profit: profit, usCost: usCost };
+    agenda: agenda, lots: lots, valuation: valuation, keyFigures: keyFigures, sources: sources, unlocks: unlocks, unlockTable: unlockTable, odds: odds, plan: plan, blockDates: blockDates, profit: profit, usCost: usCost };
 });

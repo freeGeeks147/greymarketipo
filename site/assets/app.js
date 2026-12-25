@@ -12,6 +12,7 @@
     var key = function (i) { return L.status(i, now).key; };
     var views = {
       timeline: function () { return L.timeline(IN, now, base); },
+      agenda: function () { return L.agenda(IN, now, base); },
       home: function () { return L.groups(IN.filter(function (i) { return key(i) === 'open' || key(i) === 'soon'; }), now, base); },
       main: function () { return L.groups(IN.filter(function (i) { return i.board === 'Mainboard'; }), now, base); },
       sme: function () { return L.groups(IN.filter(function (i) { return i.board === 'SME'; }), now, base); },
@@ -111,7 +112,8 @@
     }).join('');
     var draw = function () {
       var list = [].map.call($('cmp-pick').querySelectorAll('select'), function (s) { return bySlug(s.value); }).filter(Boolean), nw = L.nowIST();
-      var f = [['Status', function (i) { return L.badge(i, nw); }], ['Type', function (i) { return i.board; }], ['Bidding', function (i) { return L.fmt(i.open) + ' to ' + L.fmt(i.close); }], ['Allotment', function (i) { return L.fmt(i.allotment); }], ['Listing', function (i) { return L.fmt(i.listing); }], ['Price band', L.band], ['Smallest bid', function (i) { var m = L.minAmount(i); return m ? L.inr(m) : 'Not confirmed'; }], ['Issue size', L.size], ['Goes to the company', function (i) { return i.fresh == null ? 'Not confirmed' : Math.round(i.fresh / (i.fresh + i.ofs) * 100) + '%'; }]];
+      var f = [['Status', function (i) { return L.badge(i, nw); }], ['Type', function (i) { return i.board; }], ['Bidding', function (i) { return L.fmt(i.open) + ' to ' + L.fmt(i.close); }], ['Allotment', function (i) { return L.fmt(i.allotment); }], ['Listing', function (i) { return L.fmt(i.listing); }], ['Price band', L.band], ['Smallest bid', function (i) { var m = L.minAmount(i); return m ? L.inr(m) : 'Not confirmed'; }], ['Issue size', L.size], ['Goes to the company', function (i) { return i.fresh == null ? 'Not confirmed' : Math.round(i.fresh / (i.fresh + i.ofs) * 100) + '%'; }],
+        ['What it does', function (i) { return L.esc(i.business); }], ['Income last year', function (i) { return i.k ? '₹' + L.num(i.k.income) + ' crore' : ''; }], ['Change on the year before', function (i) { return i.k ? L.pct(i.k.growth) : ''; }], ['Profit last year', function (i) { return i.k ? '₹' + L.num(i.k.profit) + ' crore' : ''; }], ['Borrowings, latest', function (i) { return i.k ? '₹' + L.num(i.k.debt) + ' crore' : ''; }], ['Value of company, times last year\'s profit', function (i) { return i.k && i.k.pe ? i.k.pe.toFixed(1) : ''; }], ['Promoters hold after', function (i) { return i.k && i.k.hold ? i.k.hold + '%' : 'Not confirmed'; }]];
       $('cmp').innerHTML = list.length ? '<div class="scroll"><table><thead><tr><th></th>' + list.map(function (i) { return '<th><a href="' + base + 'ipo/' + i.slug + '/">' + L.esc(i.name) + '</a></th>'; }).join('') + '</tr></thead><tbody>' + f.map(function (r) { return '<tr><th scope="row">' + r[0] + '</th>' + list.map(function (i) { return '<td>' + r[1](i) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' : '<p>Choose at least one IPO.</p>';
     };
     $('cmp-pick').addEventListener('input', draw);

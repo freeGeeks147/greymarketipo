@@ -5,9 +5,10 @@ const cfg = require('./site.config.json');
 const data = require('./data/ipos.json');
 const L = require('./src/lib.js');
 const layout = require('./src/layout.js');
-const { validate } = require('./src/validate.js');
+const companies = require('./data/companies.json'), brief = require('./data/briefing.json'), filings = require('./data/filings.json'), stats = require('./data/listing-stats.json');
+const { validate, validateText } = require('./src/validate.js');
 
-const errors = validate(data);
+const errors = [...validate(data), ...validateText(companies, brief, data)];
 if (errors.length) { console.error('Data problems:\n- ' + errors.join('\n- ')); process.exit(1); }
 cfg.baseUrl = cfg.baseUrl.replace(/\/+$/, '');
 
@@ -17,12 +18,12 @@ for (const f of fs.readdirSync(OUT)) if (f !== 'assets') fs.rmSync(path.join(OUT
 
 const src = (f) => fs.readFileSync(path.join(__dirname, 'src', f), 'utf8');
 const assets = { 'lib.js': src('lib.js'), 'app.js': src('app.js'), 'style.css': src('style.css'),
-  'data.js': 'window.IPO_DATA=' + JSON.stringify({ ipos: data.ipos, holidays: cfg.holidays }) + ';\n' };
+  'data.js': 'window.IPO_DATA=' + JSON.stringify({ ipos: data.ipos.map(({ sources, check, notes, ...i }) => ({ ...i, k: i.market === 'IN' ? L.keyFigures(companies[i.slug]) : null })), holidays: cfg.holidays }) + ';\n' };
 const ver = crypto.createHash('sha1').update(Object.values(assets).join('')).digest('hex').slice(0, 8);
 for (const [f, s] of Object.entries(assets)) write('assets/' + f, s);
 
 const now = L.nowIST();
-const pages = require('./src/pages.js')(data, cfg, now);
+const pages = require('./src/pages.js')({ ipos: data, companies, brief, filings, stats }, cfg, now);
 for (const p of pages) write(p.absolute ? p.path : p.path + 'index.html', layout(cfg, p, ver));
 
 /* calendar files */

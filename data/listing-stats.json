@@ -1,0 +1,332 @@
+{
+ "from": "2026-07-01",
+ "to": "2026-12-24",
+ "source": {
+  "name": "IPO Track",
+  "url": "https://ipotrack.in/listed-ipo"
+ },
+ "main": {
+  "count": 112,
+  "median": 7.7,
+  "above": 81,
+  "flat": 8,
+  "below": 23,
+  "buckets": [
+   [
+    "Down 20% or more",
+    2
+   ],
+   [
+    "Down 10–20%",
+    3
+   ],
+   [
+    "Down 0–10%",
+    18
+   ],
+   [
+    "Flat",
+    8
+   ],
+   [
+    "Up 0–10%",
+    33
+   ],
+   [
+    "Up 10–20%",
+    18
+   ],
+   [
+    "Up 20–50%",
+    22
+   ],
+   [
+    "Up 50% or more",
+    8
+   ]
+  ],
+  "months": [
+   [
+    7,
+    14,
+    7.8
+   ],
+   [
+    8,
+    17,
+    22.0
+   ],
+   [
+    9,
+    32,
+    5.8
+   ],
+   [
+    10,
+    18,
+    5.5
+   ],
+   [
+    11,
+    8,
+    3.9
+   ],
+   [
+    12,
+    23,
+    1.8
+   ]
+  ],
+  "after": {
+   "openedUp": 74,
+   "belowListing": 37,
+   "belowIssue": 20
+  },
+  "best": [
+   {
+    "name": "Tempsens Instruments",
+    "date": "2026-08-28",
+    "issue": 300.0,
+    "list": 634
+   },
+   {
+    "name": "Adroit Industries (India)",
+    "date": "2026-09-30",
+    "issue": 134.0,
+    "list": 250
+   },
+   {
+    "name": "ESDS Software Solution",
+    "date": "2026-09-04",
+    "issue": 429.0,
+    "list": 757
+   },
+   {
+    "name": "Tonbo Imaging India",
+    "date": "2026-10-23",
+    "issue": 700.0,
+    "list": 1160
+   },
+   {
+    "name": "Orient Cables",
+    "date": "2026-10-05",
+    "issue": 272.0,
+    "list": 450
+   },
+   {
+    "name": "BLS Polymers",
+    "date": "2026-11-03",
+    "issue": 150.0,
+    "list": 248
+   }
+  ],
+  "worst": [
+   {
+    "name": "Annu Projects",
+    "date": "2026-09-02",
+    "issue": 99.0,
+    "list": 72
+   },
+   {
+    "name": "ArMee Infotech",
+    "date": "2026-09-30",
+    "issue": 375.0,
+    "list": 280
+   },
+   {
+    "name": "Waterways Leisure Tourism (Cordelia Cruises)",
+    "date": "2026-07-01",
+    "issue": 808.0,
+    "list": 681
+   },
+   {
+    "name": "Hotel Polo Towers",
+    "date": "2026-12-24",
+    "issue": 268.0,
+    "list": 240
+   },
+   {
+    "name": "Skyways Air Services",
+    "date": "2026-09-01",
+    "issue": 138.0,
+    "list": 124
+   },
+   {
+    "name": "Prasol Chemicals",
+    "date": "2026-09-16",
+    "issue": 676.0,
+    "list": 610
+   }
+  ]
+ },
+ "sme": {
+  "count": 108,
+  "median": 0.2,
+  "above": 57,
+  "flat": 16,
+  "below": 35,
+  "buckets": [
+   [
+    "Down 20% or more",
+    10
+   ],
+   [
+    "Down 10–20%",
+    3
+   ],
+   [
+    "Down 0–10%",
+    22
+   ],
+   [
+    "Flat",
+    16
+   ],
+   [
+    "Up 0–10%",
+    24
+   ],
+   [
+    "Up 10–20%",
+    11
+   ],
+   [
+    "Up 20–50%",
+    8
+   ],
+   [
+    "Up 50% or more",
+    14
+   ]
+  ],
+  "months": [
+   [
+    7,
+    12,
+    10.7
+   ],
+   [
+    8,
+    12,
+    12.7
+   ],
+   [
+    9,
+    31,
+    0.8
+   ],
+   [
+    10,
+    28,
+    0.0
+   ],
+   [
+    11,
+    8,
+    0.5
+   ],
+   [
+    12,
+    17,
+    0.0
+   ]
+  ],
+  "after": {
+   "openedUp": 44,
+   "belowListing": 20,
+   "belowIssue": 10
+  },
+  "best": [
+   {
+    "name": "Millworks Technologies",
+    "date": "2026-07-21",
+    "issue": 331.0,
+    "list": 628.9
+   },
+   {
+    "name": "Maxwell Engineering Solutions",
+    "date": "2026-11-06",
+    "issue": 158.0,
+    "list": 300.2
+   },
+   {
+    "name": "Vans Electroengineerings",
+    "date": "2026-10-07",
+    "issue": 118.0,
+    "list": 224.2
+   },
+   {
+    "name": "SpectraA Technology Solutions",
+    "date": "2026-09-24",
+    "issue": 118.0,
+    "list": 224.2
+   },
+   {
+    "name": "Shree Balaji (Mala) Textiles",
+    "date": "2026-07-29",
+    "issue": 70.0,
+    "list": 133
+   },
+   {
+    "name": "Farm Peace",
+    "date": "2026-09-08",
+    "issue": 59.0,
+    "list": 112.1
+   }
+  ],
+  "worst": [
+   {
+    "name": "Sham Foam",
+    "date": "2026-08-18",
+    "issue": 130.0,
+    "list": 89.25
+   },
+   {
+    "name": "Fly-Hi Maritime Travels",
+    "date": "2026-09-08",
+    "issue": 102.0,
+    "list": 81.6
+   },
+   {
+    "name": "Antala Industries",
+    "date": "2026-11-11",
+    "issue": 66.0,
+    "list": 52.8
+   },
+   {
+    "name": "Pind Hospitality",
+    "date": "2026-10-06",
+    "issue": 99.0,
+    "list": 79.2
+   },
+   {
+    "name": "TNA Solutions",
+    "date": "2026-10-09",
+    "issue": 70.0,
+    "list": 56
+   },
+   {
+    "name": "Core4 Engineers",
+    "date": "2026-10-30",
+    "issue": 93.0,
+    "list": 74.4
+   }
+  ],
+  "atCap": 7,
+  "atFloor": 9
+ },
+ "us": {
+  "count": 110,
+  "below": 66,
+  "above": 44,
+  "median": -8.2,
+  "doubled": 7,
+  "halved": 21,
+  "asOf": "2026-12-24",
+  "spac": 161,
+  "source": {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/ipos/2026/"
+  }
+ }
+}

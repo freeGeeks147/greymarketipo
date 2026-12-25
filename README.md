@@ -57,3 +57,12 @@ src/style.css       design
 src/validate.js     data rules
 site/               the finished website (generated)
 ```
+
+## Content files
+
+- `data/ipos.json`: dates, prices, bids, listings.
+- `data/companies.json`: what each company does, accounts, points to notice, use of money, sellers.
+- `data/briefing.json`: the written piece on the home page.
+- `data/filings.json`: companies that have filed draft papers.
+- `data/listing-stats.json`: counts of how IPOs opened.
+- `src/guides.js`: guides and glossary. `src/registrars.json`: allotment status links.

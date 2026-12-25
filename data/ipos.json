@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-25",
   "ipos": [
     {
       "slug": "supreet-chemicals",
@@ -7,7 +7,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "Speciality chemicals maker based in Vapi, Gujarat.",
+      "business": "Makes chemicals that dye, drug and paint makers buy.",
       "currency": "INR",
       "low": 134,
       "high": 142,
@@ -47,11 +47,12 @@
         }
       ],
       "subscription": {
-        "retail": 18.41,
-        "nii": 118.34,
-        "qib": 27.38,
-        "total": 42.39,
-        "asOf": "24 December 2026, at close"
+        "retail": 20.07,
+        "nii": 125.59,
+        "qib": 29.01,
+        "total": 45.24,
+        "asOf": "24 December 2026, 5:54 pm",
+        "apps": 1758444
       }
     },
     {
@@ -60,7 +61,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "",
+      "business": "Builds housing, factories and sewage plants on contract.",
       "currency": "INR",
       "low": 129,
       "high": 136,
@@ -74,12 +75,9 @@
       "allotment": "2026-12-28",
       "listing": "2026-12-30",
       "registrar": "MUFG Intime India",
-      "leads": "",
+      "leads": "Mefcom Capital Markets",
       "notes": [],
-      "check": [
-        "The split between fresh issue and offer for sale comes from one source.",
-        "Sites disagree on the market value after listing, so we do not show it."
-      ],
+      "check": [],
       "sources": [
         {
           "name": "Anand Rathi",
@@ -95,11 +93,12 @@
         }
       ],
       "subscription": {
-        "retail": 7.44,
-        "nii": 9.98,
+        "retail": 7.65,
+        "nii": 10.03,
         "qib": 1.9,
-        "total": 6.4,
-        "asOf": "24 December 2026, at close"
+        "total": 6.52,
+        "asOf": "24 December 2026, 5:54 pm",
+        "apps": 222186
       }
     },
     {
@@ -108,7 +107,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "",
+      "business": "Makes unmanned boats, underwater craft and drones for defence.",
       "currency": "INR",
       "low": 93,
       "high": 98,
@@ -124,11 +123,13 @@
       "registrar": "MUFG Intime India",
       "leads": "JM Financial, IIFL Capital, Kotak Mahindra Capital, UBS",
       "notes": [
-        "15.4 crore shares were allotted to anchor investors at ₹98."
+        "15.4 crore shares were allotted to anchor investors at ₹98.",
+        "Staff get ₹9 off each share."
       ],
       "check": [
         "One site shows a lot of 152 shares. Most show 153.",
-        "One site rounds the issue size to ₹3,412 crore."
+        "One site rounds the issue size to ₹3,412 crore.",
+        "One source puts the promoters' holding before the issue at 41.11%, counting all possible shares. We show the 62.27% figure from another."
       ],
       "sources": [
         {
@@ -145,11 +146,12 @@
         }
       ],
       "subscription": {
-        "retail": 2.76,
-        "nii": 1.72,
-        "qib": 1.4,
-        "total": 1.73,
-        "asOf": "24 December 2026, at close"
+        "retail": 2.98,
+        "nii": 1.82,
+        "qib": 1.47,
+        "total": 1.84,
+        "asOf": "24 December 2026, 5:54 pm",
+        "apps": 553657
       }
     },
     {
@@ -158,27 +160,26 @@
       "market": "IN",
       "board": "SME",
       "exchange": "BSE SME",
-      "business": "",
+      "business": "Weaves plastic sacks for feed, grain and minerals.",
       "currency": "INR",
       "low": 84,
       "high": 84,
       "lot": 1600,
       "minLots": 2,
       "size": 47.47,
-      "fresh": null,
-      "ofs": null,
+      "fresh": 38.06,
+      "ofs": 9.41,
       "open": "2026-12-22",
       "close": "2026-12-24",
       "allotment": "2026-12-28",
       "listing": null,
-      "registrar": "",
-      "leads": "",
+      "registrar": "Purva Sharegistry",
+      "leads": "Smart Horizon Capital Advisors",
       "notes": [
-        "Fixed price issue.",
-        "Bids came to 1.31 times the shares on offer in total, and 1.84 times for retail, when bidding closed on 24 December."
+        "Fixed price issue: everyone pays ₹84."
       ],
       "check": [
-        "The allotment date and the bid figures come from one source."
+        "The allotment date comes from one source."
       ],
       "sources": [
         {
@@ -189,7 +190,15 @@
           "name": "IPO Market",
           "url": "https://www.ipomarket.in/ipo/maharaja-polyfab-sme-ipo"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 1.83,
+        "nii": 0.8,
+        "qib": null,
+        "total": 1.32,
+        "asOf": "24 December 2026, 5:54 pm",
+        "apps": 1516
+      }
     },
     {
       "slug": "neptune-holidays",
@@ -197,21 +206,21 @@
       "market": "IN",
       "board": "SME",
       "exchange": "BSE SME",
-      "business": "",
+      "business": "Arranges trips for other travel agents and companies.",
       "currency": "INR",
       "low": 68,
       "high": 72,
       "lot": 1600,
       "minLots": 2,
       "size": 33.18,
-      "fresh": null,
-      "ofs": null,
+      "fresh": 26.68,
+      "ofs": 6.5,
       "open": "2026-12-21",
       "close": "2026-12-23",
       "allotment": "2026-12-24",
       "listing": "2026-12-29",
-      "registrar": "",
-      "leads": "Horizon Management",
+      "registrar": "Bigshare Services",
+      "leads": "Smart Horizon Capital Advisors",
       "notes": [],
       "check": [
         "The listing date comes from one source."
@@ -225,7 +234,15 @@
           "name": "IPO Market",
           "url": "https://www.ipomarket.in/ipo/neptune-holidays-sme-ipo"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 0.24,
+        "nii": 3.66,
+        "qib": 2.46,
+        "total": 1.12,
+        "asOf": "23 December 2026, 5:54 pm",
+        "apps": 518
+      }
     },
     {
       "slug": "ecofuel-systems-india",
@@ -233,7 +250,7 @@
       "market": "IN",
       "board": "SME",
       "exchange": "NSE Emerge",
-      "business": "",
+      "business": "Converts vehicles to run on CNG and LPG.",
       "currency": "INR",
       "low": 102,
       "high": 108,
@@ -263,11 +280,12 @@
         }
       ],
       "subscription": {
-        "retail": 4.42,
-        "nii": 2.99,
+        "retail": 4.46,
+        "nii": 2.84,
         "qib": 4.35,
-        "total": 3.92,
-        "asOf": "23 December 2026, at close"
+        "total": 3.89,
+        "asOf": "23 December 2026, 5:54 pm",
+        "apps": 7471
       }
     },
     {
@@ -276,7 +294,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "",
+      "business": "Makes the wires and cables that carry power across the grid.",
       "currency": "INR",
       "low": 100,
       "high": 106,
@@ -316,7 +334,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "Rice exporter that sells to other businesses. Incorporated in 2014.",
+      "business": "Buys, mills and exports rice.",
       "currency": "INR",
       "low": 52,
       "high": 57,
@@ -332,7 +350,7 @@
       "registrar": "MUFG Intime India",
       "leads": "Choice Capital Advisors",
       "notes": [
-        "The fresh money is meant for repaying debt and general corporate purposes."
+        "Staff get ₹5 off each share."
       ],
       "check": [],
       "sources": [
@@ -356,7 +374,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "",
+      "business": "Installs CCTV and fingerprint systems, with its own software.",
       "currency": "INR",
       "low": 252,
       "high": 265,
@@ -370,12 +388,13 @@
       "allotment": "2026-12-31",
       "listing": "2027-01-04",
       "registrar": "Bigshare Services",
-      "leads": "",
+      "leads": "Motilal Oswal Investment Advisors",
       "notes": [
         "The whole issue is an offer for sale, so the company itself receives nothing."
       ],
       "check": [
-        "One site shows a lot of 53 shares. Most show 56."
+        "One site shows a lot of 53 shares. Most show 56.",
+        "Sources give the order book as ₹140 crore or ₹154 crore, for different dates. We use the later one."
       ],
       "sources": [
         {
@@ -394,7 +413,7 @@
       "market": "IN",
       "board": "SME",
       "exchange": "NSE Emerge",
-      "business": "",
+      "business": "Designs ships and resells engineering software.",
       "currency": "INR",
       "low": 77,
       "high": 81,
@@ -408,11 +427,11 @@
       "allotment": "2026-12-31",
       "listing": "2027-01-04",
       "registrar": "Integrated Registry Management Services",
-      "leads": "",
-      "notes": [],
-      "check": [
-        "The registrar comes from one source."
+      "leads": "GYR Capital Advisors",
+      "notes": [
+        "₹5.96 crore was placed with anchor investors before the issue opens."
       ],
+      "check": [],
       "sources": [
         {
           "name": "Zerodha",
@@ -434,7 +453,7 @@
       "market": "IN",
       "board": "SME",
       "exchange": "BSE SME",
-      "business": "",
+      "business": "Sells holidays, group tours and company travel.",
       "currency": "INR",
       "low": 63,
       "high": 63,
@@ -448,12 +467,13 @@
       "allotment": "2026-12-31",
       "listing": "2027-01-04",
       "registrar": "MAS Services",
-      "leads": "",
+      "leads": "Horizon Management",
       "notes": [
         "Fixed price issue."
       ],
       "check": [
-        "One site says the lot size is not announced yet. Another shows 2,000 shares, with two lots as the smallest bid."
+        "One site says the lot size is not announced yet. Another shows 2,000 shares, with two lots as the smallest bid.",
+        "Issue expenses and working capital figures come from one source."
       ],
       "sources": [
         {
@@ -476,7 +496,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "",
+      "business": "Makes lab-grown diamonds, and the machines that grow them.",
       "currency": "INR",
       "low": 512,
       "high": 539,
@@ -492,15 +512,15 @@
       "registrar": "MUFG Intime India",
       "leads": "IIFL Capital Services, Axis Capital",
       "subscription": {
-        "retail": 25.2,
-        "nii": 121.03,
-        "qib": 226.58,
-        "total": 103.27,
-        "asOf": "22 December 2026, 11:37 pm"
+        "retail": 26.53,
+        "nii": 127.41,
+        "qib": 238.53,
+        "total": 108.72,
+        "asOf": "22 December 2026, 5:46 pm",
+        "apps": 6028858
       },
       "notes": [],
       "check": [
-        "Another snapshot shows 108.72 times overall and 26.53 times for retail.",
         "One site lists allotment on 24 December."
       ],
       "sources": [
@@ -520,7 +540,7 @@
       "market": "IN",
       "board": "Mainboard",
       "exchange": "NSE, BSE",
-      "business": "",
+      "business": "Turns waste paper into writing, packing and cup paper.",
       "currency": "INR",
       "low": 68,
       "high": 72,
@@ -534,8 +554,8 @@
       "allotment": "2026-12-21",
       "listing": "2026-12-23",
       "listPrice": 71,
-      "registrar": "",
-      "leads": "",
+      "registrar": "Bigshare Services",
+      "leads": "Pantomath Capital Advisors",
       "notes": [],
       "check": [],
       "sources": [
@@ -551,7 +571,15 @@
           "name": "IPO Track",
           "url": "https://ipotrack.in/listed-ipo"
         }
-      ]
+      ],
+      "subscription": {
+        "retail": 6.3,
+        "nii": 16.75,
+        "qib": 3.23,
+        "total": 7.66,
+        "asOf": "18 December 2026, 5:53 pm",
+        "apps": 555480
+      }
     },
     {
       "slug": "nscale",
@@ -560,7 +588,7 @@
       "board": "US",
       "exchange": "NYSE",
       "ticker": "NSCL",
-      "business": "AI cloud and data centre company from the UK.",
+      "business": "Builds and rents out data centres for AI.",
       "currency": "USD",
       "low": null,
       "high": null,
@@ -590,7 +618,7 @@
       "board": "US",
       "exchange": "Nasdaq",
       "ticker": "DDR",
-      "business": "UK company developing cancer medicines. It has no product sales yet.",
+      "business": "Tests cancer drugs that stop tumours repairing themselves.",
       "currency": "USD",
       "low": null,
       "high": null,
@@ -621,7 +649,7 @@
       "board": "US",
       "exchange": "Nasdaq",
       "ticker": "DIAG",
-      "business": "US company developing medicines for blood vessel diseases. It has no revenue yet.",
+      "business": "Tests antibody drugs for blood vessel disease.",
       "currency": "USD",
       "low": null,
       "high": null,
@@ -655,7 +683,7 @@
       "board": "US",
       "exchange": "Nasdaq",
       "ticker": "LIS",
-      "business": "Developer of laser-based uranium enrichment for nuclear fuel.",
+      "business": "Wants to enrich uranium with lasers.",
       "currency": "USD",
       "low": 6,
       "high": 6,
@@ -688,7 +716,7 @@
       "board": "US",
       "exchange": "Nasdaq",
       "ticker": "ANT",
-      "business": "AI company that makes Claude.",
+      "business": "Makes the Claude AI models.",
       "currency": "USD",
       "low": 83,
       "high": 83,
@@ -741,7 +769,7 @@
       "board": "US",
       "exchange": "Nasdaq",
       "ticker": "SPCX",
-      "business": "Rockets, satellites and satellite internet.",
+      "business": "Launches rockets and runs the Starlink internet service.",
       "currency": "USD",
       "low": 135,
       "high": 135,
@@ -794,7 +822,8 @@
       "source": {
         "name": "IPO Track",
         "url": "https://ipotrack.in/listed-ipo"
-      }
+      },
+      "board": "Mainboard"
     },
     {
       "name": "APPL Containers",
@@ -804,7 +833,8 @@
       "source": {
         "name": "Business Today",
         "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
-      }
+      },
+      "board": "Mainboard"
     },
     {
       "name": "Ujin Pharma",
@@ -815,7 +845,8 @@
       "source": {
         "name": "Business Today",
         "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
-      }
+      },
+      "board": "Mainboard"
     },
     {
       "name": "Hotel Polo Towers",
@@ -826,6 +857,18 @@
       "source": {
         "name": "Business Today",
         "url": "https://www.businesstoday.in/markets/trending-stocks/story/ujin-pharma-appl-containers-make-positive-market-debut-hotel-polo-towers-lists-at-10-discount-575440-2026-12-24"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Harit Industries",
+      "board": "SME",
+      "date": "2026-12-24",
+      "issue": 120.0,
+      "list": 114,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
       }
     },
     {
@@ -836,7 +879,8 @@
       "source": {
         "name": "IPO Market",
         "url": "https://www.ipomarket.in/"
-      }
+      },
+      "board": "Mainboard"
     },
     {
       "name": "Sillverton Industries",
@@ -846,6 +890,51 @@
       "source": {
         "name": "IPO Market",
         "url": "https://www.ipomarket.in/"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Meta Tech Ventures",
+      "board": "SME",
+      "date": "2026-12-22",
+      "issue": 77.0,
+      "list": 61.6,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Dasra Healthcare",
+      "board": "SME",
+      "date": "2026-12-22",
+      "issue": 194.0,
+      "list": 180,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Alps Digital Devices",
+      "board": "SME",
+      "date": "2026-12-22",
+      "issue": 118.0,
+      "list": 118,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Paptech Corp",
+      "board": "SME",
+      "date": "2026-12-22",
+      "issue": 100.0,
+      "list": 100.08,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
       }
     },
     {
@@ -857,7 +946,8 @@
         "name": "IPO Market",
         "url": "https://www.ipomarket.in/"
       },
-      "other": 164.9
+      "other": 164.9,
+      "board": "Mainboard"
     },
     {
       "name": "OYO (Oravel Stays)",
@@ -867,6 +957,18 @@
       "source": {
         "name": "IPO Market",
         "url": "https://www.ipomarket.in/"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Govindah Nutrition",
+      "board": "SME",
+      "date": "2026-12-18",
+      "issue": 178.0,
+      "list": 178,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
       }
     },
     {
@@ -877,13 +979,136 @@
       "source": {
         "name": "IPO Market",
         "url": "https://www.ipomarket.in/"
-      }
+      },
+      "board": "Mainboard"
     },
     {
       "name": "Lalbaba Engineering",
       "date": "2026-12-17",
       "issue": 422,
       "list": 530.05,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "SOBO Films Holding",
+      "board": "SME",
+      "date": "2026-12-16",
+      "issue": 81.0,
+      "list": 79,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Aditya Creative Ornaments",
+      "board": "SME",
+      "date": "2026-12-16",
+      "issue": 106.0,
+      "list": 105.9,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "InCred Holdings",
+      "board": "Mainboard",
+      "date": "2026-12-16",
+      "issue": 130.0,
+      "list": 129.8,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Veritas Finance",
+      "board": "Mainboard",
+      "date": "2026-12-16",
+      "issue": 351.0,
+      "list": 325,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Milestone Gears",
+      "board": "Mainboard",
+      "date": "2026-12-15",
+      "issue": 222.0,
+      "list": 227,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Mehta Hitech Industries",
+      "board": "Mainboard",
+      "date": "2026-12-15",
+      "issue": 240.0,
+      "list": 270,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Mother Agri Food",
+      "board": "SME",
+      "date": "2026-12-15",
+      "issue": 42.0,
+      "list": 45,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Shreyas Fabtech",
+      "board": "SME",
+      "date": "2026-12-14",
+      "issue": 70.0,
+      "list": 79.95,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Gujarat Victory Forgings",
+      "board": "Mainboard",
+      "date": "2026-12-14",
+      "issue": 152.0,
+      "list": 152,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Yogiraj Powertech",
+      "board": "SME",
+      "date": "2026-12-14",
+      "issue": 81.0,
+      "list": 81,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Cloud Interiors",
+      "board": "SME",
+      "date": "2026-12-14",
+      "issue": 66.0,
+      "list": 63,
       "source": {
         "name": "IPO Track",
         "url": "https://ipotrack.in/listed-ipo"
@@ -898,13 +1123,136 @@
         "name": "IPO Guru",
         "url": "https://www.ipoguru.in/mainboard-ipos"
       },
-      "other": 718.5
+      "other": 718.5,
+      "board": "Mainboard"
+    },
+    {
+      "name": "Shree Balajee Tapes & Packaging",
+      "board": "SME",
+      "date": "2026-12-11",
+      "issue": 114.0,
+      "list": 114,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Integris Medtech",
+      "board": "Mainboard",
+      "date": "2026-12-11",
+      "issue": 473.0,
+      "list": 480,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Travelstack Tech",
+      "board": "Mainboard",
+      "date": "2026-12-11",
+      "issue": 175.0,
+      "list": 173.9,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Vishwas Refoils & Consumer",
+      "board": "SME",
+      "date": "2026-12-10",
+      "issue": 90.0,
+      "list": 96,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Encube Ethicals",
+      "board": "Mainboard",
+      "date": "2026-12-10",
+      "issue": 657.0,
+      "list": 945,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
     },
     {
       "name": "Monomark Engineering",
       "date": "2026-12-09",
       "issue": 65,
       "list": 77,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Swara Baby Products",
+      "board": "Mainboard",
+      "date": "2026-12-09",
+      "issue": 111.0,
+      "list": 112.1,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "A J Packaging",
+      "board": "SME",
+      "date": "2026-12-08",
+      "issue": 180.0,
+      "list": 200,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Matangi Rubber",
+      "board": "Mainboard",
+      "date": "2026-12-08",
+      "issue": 172.0,
+      "list": 172,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Airpro Technology India",
+      "board": "SME",
+      "date": "2026-12-04",
+      "issue": 99.0,
+      "list": 99.9,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Foodlink F&B Holdings (India)",
+      "board": "Mainboard",
+      "date": "2026-12-03",
+      "issue": 191.0,
+      "list": 192,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      }
+    },
+    {
+      "name": "Shree Siddhivinayak Greentech Industries",
+      "board": "SME",
+      "date": "2026-12-02",
+      "issue": 142.0,
+      "list": 141,
       "source": {
         "name": "IPO Track",
         "url": "https://ipotrack.in/listed-ipo"

@@ -1,6 +1,6 @@
 'use strict';
 const { esc } = require('./lib.js');
-const NAV = [['', 'Timeline'], ['india/', 'India'], ['sme/', 'SME'], ['us/', 'US'], ['unlocks/', 'Share unlocks'], ['tools/', 'Calculators'], ['guides/', 'Guides']];
+const NAV = [['', 'This week'], ['india/', 'Mainboard'], ['sme/', 'SME'], ['us/', 'US'], ['allotment/', 'Allotment'], ['listed/', 'Listings'], ['filings/', 'Upcoming'], ['guides/', 'Guides'], ['tools/', 'Calculators']];
 
 /* page: {path, title, description, body, jsonld, script} ; path '' is home, 'india/' is /india/ */
 module.exports = function layout(cfg, page, ver) {
@@ -33,7 +33,7 @@ ${cfg.adsenseClient ? `<script async src="https://pagead2.googlesyndication.com/
 <main id="main" class="wrap">
 ${page.body(base)}
 </main>
-<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}listed/">Recent listings</a><a href="${base}compare/">Compare IPOs</a>${contact}</nav>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}compare/">Compare IPOs</a><a href="${base}unlocks/">When early investors can sell</a><a href="${base}guides/glossary/">Glossary</a>${contact}</nav>
 <p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
 <script src="${base}assets/lib.js?v=${ver}"></script>
 <script src="${base}assets/data.js?v=${ver}"></script>

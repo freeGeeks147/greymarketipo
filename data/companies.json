@@ -1,0 +1,1579 @@
+{
+ "supreet-chemicals": {
+  "line": "Makes chemicals that dye, drug and paint makers buy",
+  "founded": 1992,
+  "base": "Vapi, Gujarat",
+  "people": "267 staff and 132 contract workers",
+  "face": 2,
+  "mcap": 1400.97,
+  "promoters": "Harjindersingh, Narendrakaur and Manjeetsingh Sarna",
+  "hold": [
+   73.22,
+   52.32
+  ],
+  "sellers": [],
+  "what": [
+   "Supreet sits in the middle of the chemical chain. It does not sell to shoppers. It makes intermediates, the part-finished chemicals that other factories turn into textile dyes, medicines, crop sprays, paints and shampoo.",
+   "Everything comes from three linked plants in Vapi. The list of products has grown from 114 in FY24 to 168 by June 2026. Of its 276 customers, 244 are in India and the other 32 are spread over 14 countries. It also makes chemicals on contract for other companies."
+  ],
+  "numbers": [
+   "Income went from ₹243 crore to ₹416 crore in two years, and profit from ₹25.6 crore to ₹58.2 crore. Borrowings more than doubled over the same time.",
+   "Be careful with the June 2026 quarter. A profit of ₹25.3 crore in three months looks like a big jump. But ₹13.7 crore of the pre-tax figure was a one-off item. Without it, profit before tax would have been about ₹20.5 crore, not ₹34.3 crore."
+  ],
+  "watch": [
+   [
+    "The one-off item is not explained",
+    "One reading of the prospectus says it does not state clearly what the ₹13.7 crore was. Look for \"exceptional item\" in the restated accounts."
+   ],
+   [
+    "The new plant nearly doubles capacity",
+    "Fourth plant takes capacity from 6,962 to 12,985 tonnes a year. The extra output still has to be sold."
+   ],
+   [
+    "Nobody is selling out",
+    "All ₹400 crore is new shares, so it all goes to the company, less costs. The founders' share drops because new shares are created."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    243.27,
+    369.15,
+    416.3,
+    106.76
+   ],
+   "ebitda": [
+    40.33,
+    78.42,
+    92.08,
+    25.97
+   ],
+   "profit": [
+    25.59,
+    51.92,
+    58.22,
+    25.25
+   ],
+   "debt": [
+    80.89,
+    200.7,
+    193.35,
+    144.84
+   ],
+   "worth": [
+    186.48,
+    237.21,
+    294.19,
+    319.35
+   ]
+  },
+  "use": [
+   [
+    "Build a fourth plant next to the existing ones",
+    272.5
+   ],
+   [
+    "Repay loans",
+    65
+   ]
+  ],
+  "quota": [
+   "50%",
+   "15%",
+   "35%"
+  ],
+  "sources": [
+   {
+    "name": "Multibagg AI, prospectus notes: Supreet one-off item",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/supreet-chemicals-june-profit-item-rhp"
+   }
+  ]
+ },
+ "krishna-buildspace": {
+  "line": "Builds housing, factories and sewage plants on contract",
+  "founded": 2013,
+  "base": "Gujarat",
+  "people": "229 staff and 209 contract workers",
+  "face": 10,
+  "mcap": 536.53,
+  "promoters": "Six members of the Sorathia and Bhanderi families",
+  "hold": [
+   95.24,
+   71.23
+  ],
+  "sellers": [
+   [
+    "Mohanbhai Sorathiya",
+    8.16
+   ],
+   [
+    "Jayantibhai Sorathia",
+    4.08
+   ]
+  ],
+  "what": [
+   "Krishna Buildspace is a building contractor. It bids for a job, designs it, builds it and hands it over: homes, factories, hospitals, roads, drains. Subsidiaries design and build sewage treatment plants.",
+   "It has finished 85 projects in 11 states and 2 union territories over about ten years. On 31 October 2026 it had 29 under way, with ₹704 crore of work still to be done. That is about 2.7 times its FY26 income."
+  ],
+  "numbers": [
+   "FY26 was a strong year: income up 39% to ₹257 crore, profit up 66% to ₹25 crore. In the next six months it earned ₹159 crore and ₹14 crore.",
+   "Contractors pay for cement and workers first and collect later, so growth eats cash. That explains the main use of this money: ₹80 crore for day-to-day working capital."
+  ],
+  "watch": [
+   [
+    "Its customers are changing fast",
+    "Private clients made up about 54% of the order book in September 2026, against about 6% in FY24. State-owned companies fell from 71% to 43%."
+   ],
+   [
+    "One project is a fifth of the order book",
+    "A dairy plant in Uttar Pradesh accounts for about ₹150 crore of the ₹704 crore."
+   ],
+   [
+    "A dispute over Gujarat government work",
+    "An August 2024 order bars it from state work through one Navsari division for three years. The company is contesting it. The prospectus covers this under litigation."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Sep 2026"
+   ],
+   "lastMonths": 6,
+   "income": [
+    172.76,
+    184.53,
+    256.9,
+    159.07
+   ],
+   "ebitda": [
+    22.52,
+    28.41,
+    42.51,
+    25.27
+   ],
+   "profit": [
+    11.3,
+    15.1,
+    25.08,
+    14
+   ],
+   "debt": [
+    52.17,
+    59.46,
+    77.4,
+    89.33
+   ],
+   "worth": [
+    29.8,
+    46.07,
+    81.62,
+    95.4
+   ]
+  },
+  "use": [
+   [
+    "Working capital",
+    80
+   ],
+   [
+    "Machinery",
+    5.17
+   ]
+  ],
+  "quota": [
+   "50%",
+   "15%",
+   "35%"
+  ],
+  "sources": [
+   {
+    "name": "Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Krishna order book",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/krishna-buildspace-private-order-book-rhp"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Krishna Gujarat dispute",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/krishna-buildspace-challenges-work-bar-rhp"
+   }
+  ]
+ },
+ "sagar-defence-engineering": {
+  "line": "Makes unmanned boats, underwater craft and drones for defence",
+  "founded": 2015,
+  "base": "Chakan, Pune",
+  "people": "442",
+  "face": 2,
+  "mcap": 21630.37,
+  "discount": 9,
+  "promoters": "Nikunj Parashar, Mridul Babbar, Lakshay Dang and four others",
+  "hold": [
+   62.27,
+   36.16
+  ],
+  "sellers": [
+   [
+    "Promoters and promoter group",
+    null
+   ]
+  ],
+  "what": [
+   "Sagar Defence builds boats that sail without a crew, craft that work underwater, and drones, along with the software that lets them steer themselves. Two factories in Chakan, near Pune, do the building. A third is on the way there.",
+   "It was picked in the Indian Navy's start-up challenge for swarms of self-driving boats, and that led to a contract. In 2024 one of its boats made a passage of about 1,500 km on its own. It also works with Liquid Robotics, a Boeing company."
+  ],
+  "numbers": [
+   "In FY24 this was a loss-making company with ₹40 crore of income. In FY26 it had ₹265 crore of income and ₹88 crore of profit. The first half of FY27 alone brought ₹102 crore of profit.",
+   "The price assumes a lot more to come. At ₹98 a share the whole company is valued at ₹21,630 crore, which is about 82 times last year's income. Among the Indian IPOs on this site, the next highest is Anjali Labtech, at about 14 times."
+  ],
+  "watch": [
+   [
+    "One buyer: the government",
+    "The Government of India was 97% of FY26 sales and about 86% in the six months after."
+   ],
+   [
+    "The order book shrank",
+    "₹890 crore on 30 September 2026, down from ₹1,108 crore in March."
+   ],
+   [
+    "Two-thirds of the money goes to sellers",
+    "₹2,209.5 crore of the ₹3,409.5 crore goes to existing shareholders, many of them promoters. The prospectus shows what each one paid for their shares."
+   ],
+   [
+    "A big project far from Pune",
+    "₹725 crore is for a campus at a fishing harbour in Nellore district, Andhra Pradesh. Building it on time and on budget is one of the risks the prospectus lists."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Sep 2026"
+   ],
+   "lastMonths": 6,
+   "income": [
+    40.09,
+    119.01,
+    264.95,
+    231.26
+   ],
+   "ebitda": [
+    5.29,
+    49.55,
+    120.93,
+    133.99
+   ],
+   "profit": [
+    -6.26,
+    30.86,
+    87.9,
+    101.61
+   ],
+   "debt": [
+    72.21,
+    28.43,
+    54.62,
+    170.46
+   ],
+   "worth": [
+    -1.44,
+    267.98,
+    451.44,
+    651.8
+   ]
+  },
+  "use": [
+   [
+    "Campus and shipyard in Nellore district",
+    724.78
+   ],
+   [
+    "Research and development",
+    170
+   ],
+   [
+    "Machines for the Chakan plants",
+    82.72
+   ]
+  ],
+  "quota": [
+   "75%",
+   "15%",
+   "10%"
+  ],
+  "sources": [
+   {
+    "name": "Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Sagar customers",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/sagar-defence-government-revenue-concentration-rhp"
+   },
+   {
+    "name": "5paisa, order book",
+    "url": "https://www.5paisa.com/blog/sagar-defence-seeks-rs21650-crore-valuation-against-rs890-crore-order-book"
+   }
+  ]
+ },
+ "oswal-cables": {
+  "line": "Makes the wires and cables that carry power across the grid",
+  "founded": 1971,
+  "base": "Jaipur, Rajasthan",
+  "people": "202 staff and 438 contract workers",
+  "face": 5,
+  "mcap": 2303.4,
+  "promoters": "Puneet Talera and Gaurav Talera",
+  "hold": [
+   93,
+   75.04
+  ],
+  "sellers": [
+   [
+    "Manak Chand Talera",
+    52.3
+   ],
+   [
+    "Surendra Talera",
+    52.3
+   ],
+   [
+    "Shakuntala Talera",
+    15.2
+   ],
+   [
+    "Madhu Talera",
+    15.2
+   ]
+  ],
+  "what": [
+   "When a new power line goes up, someone has to make the thick bare wire strung between the towers. Oswal Cables, set up in 1971, does that for lines of up to 765 kV. It also makes cables for homes, railways and industry, and builds transmission lines and substations itself.",
+   "It runs plants at Bagru near Jaipur and Medak in Telangana. A third, at Mahindra World City in Jaipur, is being set up to make power cables, house wiring and solar cables. It has sold to 24 countries since it began exporting in 1992."
+  ],
+  "numbers": [
+   "FY26 went nowhere: income slipped 2% to ₹626 crore and profit slipped 3% to ₹28.9 crore. Then the next six months brought in ₹657 crore, more than the whole year before, and ₹44 crore of profit.",
+   "That is why you will see two very different price-to-earnings figures for this IPO. On the full year it is about 80. On the latest six months doubled up, it is about 26. Both are correct sums; they rest on different months.",
+   "Borrowings have tripled since March 2024, to ₹314 crore."
+  ],
+  "watch": [
+   [
+    "Ten buyers bring in most of the money",
+    "The top ten were 79% of sales in the latest six months, up from 58% in FY26. The largest one alone was about 22%, with no long-term contract."
+   ],
+   [
+    "The third plant had not produced anything by September",
+    "It is meant to lift cable capacity from 28,200 to 146,200 km a year, about five times. Its cost is put at about ₹201 crore."
+   ],
+   [
+    "Cash went out, not in, during FY26",
+    "One reading of the prospectus shows a cash outflow of ₹52.5 crore for the year. See the cash flow statement."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Sep 2026"
+   ],
+   "lastMonths": 6,
+   "income": [
+    504.46,
+    638.9,
+    626.47,
+    657.11
+   ],
+   "ebitda": [
+    34.28,
+    53.63,
+    56.97,
+    67.42
+   ],
+   "profit": [
+    26.74,
+    29.77,
+    28.93,
+    44.23
+   ],
+   "debt": [
+    104.34,
+    118.43,
+    233.32,
+    314.13
+   ],
+   "worth": [
+    78.95,
+    108.58,
+    137.45,
+    181.77
+   ]
+  },
+  "use": [
+   [
+    "Set up the third plant in Jaipur",
+    178.74
+   ],
+   [
+    "Repay loans",
+    48
+   ]
+  ],
+  "quota": null,
+  "sources": [
+   {
+    "name": "Multibagg AI, prospectus notes: Oswal customers",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/oswal-cables-customer-revenue-concentration-rhp"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Oswal cash flow",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/oswal-cables-fiscal-2026-outflow-rhp"
+   }
+  ]
+ },
+ "shriram-food-industry": {
+  "line": "Buys, mills and exports rice",
+  "founded": 2014,
+  "base": "Nagpur, Maharashtra",
+  "people": "163",
+  "face": 10,
+  "mcap": 599.64,
+  "discount": 5,
+  "promoters": "Anup Goyal, Nitesh Chaudhari, Aman Goyal and two group companies",
+  "hold": [
+   100,
+   74.9
+  ],
+  "sellers": [
+   [
+    "Greta Industries",
+    26.79
+   ],
+   [
+    "Orient Dealtrade",
+    2.85
+   ]
+  ],
+  "what": [
+   "Shriram Food sells Indian rice abroad: parboiled, white and broken, to buyers in Asia, Africa, Russia and the Middle East. It has shipped to more than 37 countries.",
+   "It has mills in Nagpur and in Kachchh, but for now it is mostly a trader. Trading, which means buying finished rice and selling it on, was about 83% of FY26 sales. The Kachchh mill, opened in FY26, is the larger of the two at 1.8 lakh tonnes a year."
+  ],
+  "numbers": [
+   "This is a thin-margin business. On ₹1,376 crore of income in FY26 it kept ₹32 crore, or about ₹2.35 on every ₹100. A small change in rice prices, freight or the rupee can move profit a lot.",
+   "Income stood still in FY26 while profit fell 24%. The June 2026 quarter then brought in ₹508 crore, over a third of the previous full year. Borrowings also rose by ₹92 crore in those three months."
+  ],
+  "watch": [
+   [
+    "China suspended its registration in March 2026",
+    "China's customs office lists which foreign food plants may sell there. Shriram's registration was suspended, so it cannot export rice to China for now."
+   ],
+   [
+    "Five buyers are over half of sales",
+    "The top five were 57% of FY26 sales. The top ten were 77% in the June 2026 quarter."
+   ],
+   [
+    "Nearly all of this issue is for small investors",
+    "At least 70% is set aside for retail and at most 1% for institutions. In most mainboard issues here, institutions get half or more."
+   ],
+   [
+    "Rice exports depend on policy",
+    "India has limited rice exports before, through bans, duties and price floors."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    674.07,
+    1370.71,
+    1375.62,
+    508.22
+   ],
+   "ebitda": [
+    27.82,
+    73.55,
+    57.18,
+    22.68
+   ],
+   "profit": [
+    14.48,
+    42.76,
+    32.35,
+    13.76
+   ],
+   "debt": [
+    24.03,
+    222.36,
+    162.83,
+    254.51
+   ],
+   "worth": [
+    102.96,
+    145.69,
+    177.45,
+    191.36
+   ]
+  },
+  "use": [
+   [
+    "Repay loans",
+    70
+   ]
+  ],
+  "quota": [
+   "Up to 1%",
+   "At least 29%",
+   "At least 70%"
+  ],
+  "sources": [
+   {
+    "name": "Multibagg AI, prospectus notes: Shriram top customers",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-food-top-customers-revenue-rhp"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Shriram and China",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-food-industry-limited-china-rhp"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Shriram trading share",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-foods-trading-revenue-model-rhp"
+   }
+  ]
+ },
+ "transline-technologies": {
+  "line": "Installs CCTV and fingerprint systems, with its own software",
+  "founded": 2001,
+  "people": "464",
+  "face": 2,
+  "mcap": 2376.39,
+  "promoters": "Arun, Amita and Drishti Gupta and RKG Enterprises",
+  "hold": [
+   70.81,
+   52.81
+  ],
+  "sellers": [
+   [
+    "RKG Enterprises",
+    211.54
+   ],
+   [
+    "Amita Gupta",
+    145.75
+   ],
+   [
+    "Arun Gupta (HUF)",
+    70.46
+   ],
+   [
+    "Rahul Jain",
+    1.33
+   ]
+  ],
+  "what": [
+   "Transline puts in cameras, control rooms and fingerprint or face scanners, mostly as large projects for government bodies, police, city authorities and companies. One of its jobs is a control centre for cameras at 151 railway stations.",
+   "It also writes software, such as tools that watch the video feeds or check that the cameras are working. That part is still small: subscriptions were under 1% of FY25 sales."
+  ],
+  "numbers": [
+   "Three good years: income from ₹226 crore to ₹490 crore, profit from ₹35 crore to ₹70 crore.",
+   "Then a weak quarter. From April to June 2026 it had ₹47 crore of sales and lost ₹2.3 crore. Project companies often book more work late in the financial year, so one quarter does not settle anything. But it is newer than the figures in most summaries of this IPO."
+  ],
+  "watch": [
+   [
+    "The company gets nothing from this IPO",
+    "All ₹429 crore goes to the people selling, almost all of it to the promoters."
+   ],
+   [
+    "Fewer orders in hand",
+    "₹140 crore on 30 September 2026. FY26 income was ₹490 crore. An earlier filing had shown ₹255 crore."
+   ],
+   [
+    "Customers owe it a lot",
+    "In June 2026 it was owed ₹113 crore, and had done another ₹147 crore of work that it had not yet billed."
+   ],
+   [
+    "A few customers matter most",
+    "The largest was 35% of sales in the June 2026 quarter and the top five were 77%."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26"
+   ],
+   "lastMonths": 12,
+   "income": [
+    226.34,
+    371.91,
+    489.8
+   ],
+   "ebitda": [
+    52.27,
+    79.37,
+    109.23
+   ],
+   "profit": [
+    35.47,
+    48.33,
+    70.28
+   ],
+   "debt": [
+    41.43,
+    86.08,
+    110.71
+   ],
+   "worth": [
+    83.7,
+    178.56,
+    249.09
+   ]
+  },
+  "use": [],
+  "quota": null,
+  "sources": [
+   {
+    "name": "IPO Central",
+    "url": "https://ipocentral.in/transline-technologies-ipo-review/"
+   },
+   {
+    "name": "DSIJ",
+    "url": "https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-beyond-cctv-how-does-its-business-model-compare-with-aditya-infotech-61165"
+   },
+   {
+    "name": "Multibagg AI, prospectus notes: Transline software share",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/transline-saas-fy25-revenue-mix-drhp"
+   }
+  ],
+  "lossInLatest": "₹2.3 crore loss, April to June 2026"
+ },
+ "conceptia-technologies": {
+  "line": "Designs ships and resells engineering software",
+  "founded": 2004,
+  "base": "Bengaluru",
+  "people": "230",
+  "face": 10,
+  "mcap": 78.1,
+  "promoters": "Anildas Thulasidas, Jithesh Ayyappan Pillai and Geetha Das",
+  "hold": [
+   54.5,
+   39.79
+  ],
+  "sellers": [],
+  "what": [
+   "Conceptia began as a ship design firm and still draws up plans for commercial, naval and research vessels. A second arm resells engineering software such as SOLIDWORKS and trains people to use it. A third supplies technical staff.",
+   "It works from Bengaluru, Chennai, Kochi and Visakhapatnam, close to the shipyards. It is now writing its own inspection software, which is not on sale yet."
+  ],
+  "numbers": [
+   "The path has been bumpy. Income fell from ₹69 crore to ₹63 crore in FY25, then jumped 46% to ₹92 crore. Profit went ₹3.1 crore, ₹1.8 crore, ₹6.0 crore.",
+   "The June 2026 quarter was slow: ₹16 crore of income and ₹1.1 crore of profit. Four quarters like that would make a smaller year than FY26."
+  ],
+  "watch": [
+   [
+    "The founders will hold under 40%",
+    "Their share falls from 54.5% to 39.8%, because new shares are being created."
+   ],
+   [
+    "Part of the business depends on other companies' products",
+    "A reseller earns a margin on software it does not own, so its terms with the software maker matter. Look for them in the prospectus."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    68.8,
+    63.44,
+    92.34,
+    16.31
+   ],
+   "ebitda": [
+    5.95,
+    4.24,
+    10.18,
+    2.09
+   ],
+   "profit": [
+    3.13,
+    1.79,
+    6.03,
+    1.09
+   ],
+   "debt": [
+    2.45,
+    5.28,
+    4.3,
+    6.95
+   ],
+   "worth": [
+    13.6,
+    15.41,
+    21.24,
+    22.39
+   ]
+  },
+  "use": [
+   [
+    "Working capital",
+    9.9
+   ],
+   [
+    "Repay loans",
+    6.5
+   ]
+  ],
+  "quota": [
+   "50%",
+   "15%",
+   "35%"
+  ],
+  "sources": [
+   {
+    "name": "Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/"
+   }
+  ]
+ },
+ "utazzo-services": {
+  "line": "Sells holidays, group tours and company travel",
+  "founded": 2012,
+  "base": "Pitampura, Delhi",
+  "people": "32",
+  "face": 10,
+  "mcap": 65.67,
+  "promoters": "Ashutosh Dwivedi and Prachi Dwivedi",
+  "hold": [
+   91.94,
+   67.45
+  ],
+  "sellers": [],
+  "what": [
+   "Utazzo is a travel agency. It plans holidays in India and abroad for families, runs group tours, and handles flights, hotels, visas and events for companies. Customers come through its website, its own centres and partner agents.",
+   "It is small, with 32 staff at the end of October 2026 and income of ₹22 crore last year."
+  ],
+  "numbers": [
+   "Income has barely moved in three years, from ₹19.6 crore to ₹22.3 crore. Profit has swung: ₹2.4 crore, then ₹1.0 crore, then ₹4.2 crore.",
+   "So the FY26 jump came from keeping more of each rupee, not from selling much more. The prospectus should show which costs fell."
+  ],
+  "watch": [
+   [
+    "Costs take a large slice",
+    "Issue expenses are put at ₹3.37 crore, about 19% of the ₹17.49 crore raised."
+   ],
+   [
+    "Most of the money is for running the business",
+    "₹11 crore goes to working capital and ₹0.5 crore to its booking technology."
+   ],
+   [
+    "A fixed price",
+    "There is no price band. Everyone pays ₹63."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    19.59,
+    20.22,
+    22.27,
+    5.55
+   ],
+   "ebitda": [
+    3.6,
+    1.57,
+    5.95,
+    1.64
+   ],
+   "profit": [
+    2.35,
+    0.97,
+    4.22,
+    1.12
+   ],
+   "debt": [
+    1.9,
+    0.22,
+    1.72,
+    4.08
+   ],
+   "worth": [
+    3.54,
+    6.93,
+    10.32,
+    11.44
+   ]
+  },
+  "use": [
+   [
+    "Working capital",
+    11
+   ],
+   [
+    "Booking technology",
+    0.5
+   ],
+   [
+    "General company purposes",
+    2.62
+   ],
+   [
+    "Cost of the issue",
+    3.37
+   ]
+  ],
+  "quota": [
+   "None",
+   "50%",
+   "50%"
+  ],
+  "sources": [
+   {
+    "name": "Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/"
+   }
+  ]
+ },
+ "maharaja-polyfab": {
+  "line": "Weaves plastic sacks for feed, grain and minerals",
+  "founded": 2021,
+  "base": "Bargarh, Odisha",
+  "people": "171",
+  "face": 10,
+  "mcap": 158.18,
+  "promoters": "Rohit, Ganesh, Deepak and Puran Mal Sharma",
+  "hold": [
+   87.25,
+   60.31
+  ],
+  "sellers": [
+   [
+    "Six members of the Sharma family",
+    9.41
+   ]
+  ],
+  "what": [
+   "Those woven white sacks that hold cattle feed, rice or cement: Maharaja Polyfab makes them, in sizes that carry from 5 kg to 100 kg. It melts plastic granules into tape, weaves the tape, then prints, laminates and stitches the bags to order.",
+   "It is a young company. The first unit at Bargarh in Odisha started in FY23 and the second in 2024. Together they can make 6,800 tonnes a year."
+  ],
+  "numbers": [
+   "The second unit changed the scale. Income went from ₹24 crore to ₹56 crore in FY26, and profit from ₹2.9 crore to ₹10.7 crore.",
+   "Out of every ₹100 of income in FY26, about ₹36 was left before interest, tax and depreciation. That is a lot for a maker of plastic bags. The prospectus is the place to see why.",
+   "Borrowings of ₹37 crore are larger than the shareholders' own money in the business, ₹28 crore."
+  ],
+  "watch": [
+   [
+    "The track record is short",
+    "There is one full year with both units running."
+   ],
+   [
+    "Retail filled its part, larger bidders did not",
+    "Individual investors bid for 1.83 times their share. The other group bid for 0.80 times."
+   ],
+   [
+    "Plastic follows oil",
+    "Polypropylene granules are the main raw material and their price moves with oil."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Sep 2026"
+   ],
+   "lastMonths": 6,
+   "income": [
+    18.6,
+    23.56,
+    56.36,
+    33.02
+   ],
+   "ebitda": [
+    4.71,
+    9.07,
+    20.09,
+    11.85
+   ],
+   "profit": [
+    0.82,
+    2.87,
+    10.66,
+    6.64
+   ],
+   "debt": [
+    15.27,
+    27.29,
+    33.22,
+    37.28
+   ],
+   "worth": [
+    3.53,
+    8.9,
+    21.06,
+    27.7
+   ]
+  },
+  "use": [
+   [
+    "Machinery",
+    22.04
+   ],
+   [
+    "Repay loans",
+    6.5
+   ],
+   [
+    "General company purposes",
+    4.86
+   ]
+  ],
+  "quota": [
+   "None",
+   "50%",
+   "50%"
+  ],
+  "sources": [
+   {
+    "name": "Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/"
+   }
+  ]
+ },
+ "neptune-holidays": {
+  "line": "Arranges trips for other travel agents and companies",
+  "founded": 2009,
+  "people": "85 staff, with its subsidiary",
+  "face": 10,
+  "mcap": 120.18,
+  "promoters": "Dinesh Kumar, Chandra Prakash and Santoshi Bhatter and group companies",
+  "hold": [
+   100,
+   71.55
+  ],
+  "sellers": [
+   [
+    "Bhatter family and group companies",
+    6.5
+   ]
+  ],
+  "what": [
+   "Neptune mostly works behind the scenes. Travel agents and companies hire it to book the hotels, trains, flights and cars for trips to Bhutan, the North-East, eastern India and Rajasthan. It also sells some holidays directly and arranges weddings and conferences.",
+   "It has branches in Rajasthan, Himachal Pradesh, Sikkim and Odisha."
+  ],
+  "numbers": [
+   "FY26 was poor. Income fell 7% to ₹121 crore and profit fell 85%, from ₹6.9 crore to ₹1.0 crore.",
+   "Then April to June 2026 brought ₹4.9 crore of profit, almost five times the whole year before. Summer is the busy season for hill holidays, so that quarter may not be a guide to the other three.",
+   "This is where a price-to-earnings figure can mislead. Multiply the best quarter by four and you get about 6. Use the last full year and you get about 119."
+  ],
+  "watch": [
+   [
+    "Small investors mostly stayed out",
+    "Individual investors bid for 0.24 times the shares set aside for them. Larger bidders took the total to 1.12 times."
+   ],
+   [
+    "Most of the new money repays loans",
+    "About ₹20 crore goes to clearing debt at the company and its subsidiary."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    110.36,
+    129.7,
+    121.21,
+    57.88
+   ],
+   "ebitda": [
+    12.74,
+    11.39,
+    4.75,
+    7.06
+   ],
+   "profit": [
+    8.88,
+    6.87,
+    1.01,
+    4.87
+   ],
+   "debt": [
+    18.84,
+    19.48,
+    20.52,
+    37.32
+   ],
+   "worth": [
+    20.84,
+    26.98,
+    28.96,
+    33.83
+   ]
+  },
+  "use": [
+   [
+    "Repay loans at its subsidiary",
+    13.3
+   ],
+   [
+    "Repay its own loans",
+    6.56
+   ]
+  ],
+  "quota": [
+   "1%",
+   "25%",
+   "74%"
+  ],
+  "sources": [
+   {
+    "name": "Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
+   },
+   {
+    "name": "IPO Central",
+    "url": "https://ipocentral.in/neptune-holidays-ipo-review/"
+   }
+  ]
+ },
+ "ecofuel-systems-india": {
+  "line": "Converts vehicles to run on CNG and LPG",
+  "founded": 2003,
+  "people": "62 people, with directors",
+  "face": 10,
+  "mcap": 234.88,
+  "promoters": "Virendra, Nemin and Vibha Vora",
+  "hold": null,
+  "sellers": [],
+  "what": [
+   "Ecofuel sells and fits the kits that let a petrol or diesel vehicle run on CNG, LPG or LNG: the pressure reducer, the wiring, the control unit. It serves autos, cars and heavy trucks, through dealers, fleets and government tenders.",
+   "It does not design the core of these kits. They come from the Lovato brand, and Ecofuel has the sole right to sell them in India under an agreement with Landi Renzo of Italy."
+  ],
+  "numbers": [
+   "Income grew 17% in FY26 to ₹96 crore, but profit hardly moved: ₹12.3 crore to ₹12.4 crore.",
+   "The six months to September 2026 brought ₹75 crore of income and ₹7.5 crore of profit. So sales are running faster than last year while each rupee of sales earns less."
+  ],
+  "watch": [
+   [
+    "The whole business leans on one agreement",
+    "If the Lovato arrangement ended or changed, so would the business. Check its length and terms."
+   ],
+   [
+    "Fuel prices drive demand",
+    "People convert vehicles when gas is much cheaper than petrol or diesel."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Sep 2026"
+   ],
+   "lastMonths": 6,
+   "income": [
+    76.3,
+    81.58,
+    95.81,
+    74.9
+   ],
+   "ebitda": [
+    11.75,
+    17.72,
+    18.74,
+    11.52
+   ],
+   "profit": [
+    7.36,
+    12.26,
+    12.36,
+    7.54
+   ],
+   "debt": [
+    18.99,
+    11.76,
+    27.53,
+    13.17
+   ],
+   "worth": [
+    58.81,
+    71.07,
+    83.49,
+    91.08
+   ]
+  },
+  "use": [
+   [
+    "Working capital",
+    32.59
+   ],
+   [
+    "Buying, converting and certifying vehicles",
+    13.01
+   ]
+  ],
+  "quota": [
+   "1%",
+   "35%",
+   "64%"
+  ],
+  "sources": []
+ },
+ "anjali-labtech": {
+  "line": "Makes lab-grown diamonds, and the machines that grow them",
+  "founded": 2021,
+  "base": "Surat, Gujarat",
+  "people": "2,101",
+  "face": 5,
+  "mcap": 9010,
+  "promoters": "Rajnikant Radadiya and Sandipbhai Radadiya",
+  "hold": [
+   96.76,
+   84.89
+  ],
+  "sellers": [
+   [
+    "Shilpaben Radadiya",
+    75
+   ],
+   [
+    "Madhubhai Radadiya",
+    75
+   ],
+   [
+    "Nehalben Radadiya",
+    25
+   ]
+  ],
+  "what": [
+   "A lab-grown diamond is a real diamond made in a machine in a few weeks. Anjali does both ends of the job: it builds the machines, and it uses them to grow, cut and polish stones, some of which it sets in jewellery.",
+   "An industry study used for the prospectus puts its share of the world market for these machines at 36% by number, and 41% in India. The company was set up only in 2021."
+  ],
+  "numbers": [
+   "The growth and the margins are both unusual. Income rose from ₹228 crore to ₹624 crore in two years, and almost ₹32 of every ₹100 was profit.",
+   "Machines are a third of sales but about two-thirds of the profit, by one reading of the prospectus."
+  ],
+  "watch": [
+   [
+    "One customer bought all the machines",
+    "Every machine sold in FY26 went to a single buyer, which made it 32% of total sales."
+   ],
+   [
+    "Diamond prices are falling",
+    "Its average price for a polished carat fell from ₹14,205 to ₹6,784 in FY26. It sold about twice as many carats, which hid the fall."
+   ],
+   [
+    "The plan is to grow more diamonds itself",
+    "₹515 crore goes to machines it will keep, so the company will depend more on the price of stones."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    227.86,
+    478.48,
+    624.39,
+    245.62
+   ],
+   "ebitda": [
+    109.87,
+    184.64,
+    264.22,
+    101.79
+   ],
+   "profit": [
+    90.06,
+    146.79,
+    200.92,
+    77.58
+   ],
+   "debt": [
+    18.95,
+    111.94,
+    137.83,
+    146.15
+   ],
+   "worth": [
+    172.33,
+    318.56,
+    518.96,
+    596.5
+   ]
+  },
+  "use": [
+   [
+    "Machines to grow its own diamonds",
+    514.97
+   ],
+   [
+    "General company purposes",
+    192.06
+   ],
+   [
+    "Repay loans",
+    75
+   ],
+   [
+    "New head office in Surat",
+    74.27
+   ]
+  ],
+  "quota": [
+   "50%",
+   "15%",
+   "35%"
+  ],
+  "sources": [
+   {
+    "name": "Multibagg AI, prospectus notes: Anjali machine buyer",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/anjali-labtech-mpcvd-sales-concentration-drhp-cmxird4w2002juokyrkcgp2je"
+   },
+   {
+    "name": "DSIJ",
+    "url": "https://insights.dsij.in/dsijarticledetail/anjali-labtech-ipo-day-2-1093x-subscribed-key-details-and-risks-61107"
+   }
+  ]
+ },
+ "sillverton-industries": {
+  "line": "Turns waste paper into writing, packing and cup paper",
+  "founded": 1995,
+  "base": "Muzaffarnagar, Uttar Pradesh",
+  "people": "1,151",
+  "face": 5,
+  "mcap": 2023.07,
+  "promoters": "Akshay, Rajeev, Rajesh, Monica and Sanjeev Jain",
+  "hold": [
+   100,
+   78.99
+  ],
+  "sellers": [
+   [
+    "Members of the Jain family",
+    169.2
+   ]
+  ],
+  "what": [
+   "Sillverton runs one large paper mill on 59 acres in Muzaffarnagar. It pulps, cleans and presses fibre into notebook paper, brown kraft paper for boxes, and the coated board used for paper cups. It can make 3.6 lakh tonnes a year.",
+   "Since 2024 it has also run a plant on the same site that bottles drinking water for a consumer goods company under a five-year contract."
+  ],
+  "numbers": [
+   "FY26 was flat: income up 4% to ₹1,048 crore, profit down 2% to ₹102 crore. The six months to September 2026 were stronger, with ₹76 crore of profit.",
+   "Borrowings jumped from ₹205 crore to ₹501 crore in FY26 as it built its own power plant. Part of this issue repays the short-term loan used for that."
+  ],
+  "watch": [
+   [
+    "One site",
+    "All the paper comes from a single location."
+   ],
+   [
+    "Four of every ten rupees went to the sellers",
+    "₹169 crore of the ₹425 crore went to members of the promoter family."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Sep 2026"
+   ],
+   "lastMonths": 6,
+   "income": [
+    890.09,
+    1008.27,
+    1048.4,
+    646.36
+   ],
+   "ebitda": [
+    120.05,
+    158.23,
+    167.15,
+    130.58
+   ],
+   "profit": [
+    88.62,
+    103.81,
+    101.57,
+    75.54
+   ],
+   "debt": [
+    186.21,
+    204.82,
+    500.7,
+    437.55
+   ],
+   "worth": [
+    331.37,
+    435.05,
+    536.91,
+    612.6
+   ]
+  },
+  "use": [
+   [
+    "Own power plant, including the loan taken for it",
+    107.55
+   ],
+   [
+    "Repay other loans",
+    60
+   ],
+   [
+    "General company purposes",
+    37.33
+   ],
+   [
+    "Rewinders, sheeters, warehouses and a biogas plant",
+    25.37
+   ]
+  ],
+  "quota": [
+   "50%",
+   "15%",
+   "35%"
+  ],
+  "sources": []
+ },
+ "spacex": {
+  "line": "Launches rockets and runs the Starlink internet service",
+  "base": "United States",
+  "people": "About 22,000",
+  "what": [
+   "SpaceX launches satellites for governments and companies on rockets that land and fly again. It also runs Starlink, which sells internet by satellite to homes and businesses. It also reports an AI segment.",
+   "It raised $75 billion in June 2026. For scale, that is more than all the Indian IPOs on this site put together, many times over."
+  ],
+  "numbers": [
+   "Sales grew from $10.4 billion in 2023 to $18.7 billion in 2025, and reached $32.0 billion in the twelve months to September 2026. It moved from an operating profit in 2024 to a loss in 2025.",
+   "The spending is on building: $20.9 billion went into equipment and facilities in 2025."
+  ],
+  "watch": [
+   [
+    "The price has been a wild ride",
+    "It was offered at $135, first traded at $150, has been as high as $225.64 and as low as $104.83, and closed at $155.15 on 24 December 2026."
+   ],
+   [
+    "More shares become free to sell in 2027",
+    "Releases are due in March, May and June. The June one covers Elon Musk's shares."
+   ]
+  ],
+  "accounts": {
+   "unit": "$ million",
+   "periods": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "lastMonths": 12,
+   "income": [
+    10387,
+    14015,
+    18674
+   ],
+   "op": [
+    507,
+    742,
+    -2064
+   ]
+  },
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/stocks/spcx/"
+   }
+  ]
+ },
+ "anthropic": {
+  "line": "Makes the Claude AI models",
+  "base": "United States",
+  "people": "About 5,300",
+  "what": [
+   "Anthropic makes the Claude family of AI models. It earns money from developers and companies that build on the models, from subscriptions to the Claude app, and from a coding tool.",
+   "It is set up as a public benefit corporation, which means its directors must weigh a stated public purpose along with shareholders' returns."
+  ],
+  "numbers": [
+   "Sales went from $41 million in 2023 to $4.6 billion in 2025, and $35.3 billion in the twelve months to September 2026.",
+   "Losses are large as well. The operating loss was $8.1 billion in 2025. The net loss for the twelve months to September 2026 was $120.9 billion, far more than sales, so look at how much of it was paid in cash and how much is accounting entries."
+  ],
+  "watch": [
+   [
+    "A sharp fall, then a sharp rise",
+    "First trade at $111.50. Four trading days later it touched $73.85. It closed at $157.05 on 24 December 2026."
+   ],
+   [
+    "Three large releases of shares are close",
+    "About a billion shares in total become free to sell in January and February 2027."
+   ]
+  ],
+  "accounts": {
+   "unit": "$ million",
+   "periods": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "lastMonths": 12,
+   "income": [
+    41,
+    386,
+    4585
+   ],
+   "op": [
+    -551,
+    -2980,
+    -8060
+   ]
+  },
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/stocks/ant/"
+   }
+  ]
+ },
+ "lis-technologies": {
+  "line": "Wants to enrich uranium with lasers",
+  "base": "United States",
+  "people": "29",
+  "what": [
+   "Nuclear power stations need uranium in which one type of atom has been concentrated. Most of the world does this with spinning machines called centrifuges. LIS is developing a way to do it with lasers.",
+   "It has no sales. Buyers of this share are paying for a technology that has not yet been used commercially."
+  ],
+  "numbers": [
+   "It lost about $33 million in its latest twelve months. The IPO sold 3.1 million shares at $6, or $18.6 million, so the money raised is less than one year of losses."
+  ],
+  "watch": [
+   [
+    "Few shares, big swings",
+    "In its first seven trading days the price ranged from $6.50 to $16.85. It rose 25% on 24 December alone, to $9.83."
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/stocks/lis/"
+   }
+  ]
+ },
+ "nscale": {
+  "line": "Builds and rents out data centres for AI",
+  "base": "United Kingdom",
+  "founded": 2023,
+  "what": [
+   "Nscale finds land and power, builds data centres, fills them with AI chips and rents out the computing. It was founded in 2023.",
+   "It has filed for a listing on the NYSE but has not set a price or a date."
+  ],
+  "numbers": [
+   "Sales were $33 million in 2025 and $163 million in the twelve months to June 2026. The net loss in those twelve months was $1.4 billion.",
+   "It had $2.9 billion of debt at the end of 2025. Data centres are paid for long before they earn."
+  ],
+  "watch": [
+   [
+    "No price yet",
+    "Until a price range is filed, there is no way to work out what the company would be valued at."
+   ]
+  ],
+  "accounts": {
+   "unit": "$ million",
+   "periods": [
+    "2024",
+    "2025"
+   ],
+   "lastMonths": 12,
+   "income": [
+    19.1,
+    33
+   ],
+   "op": [
+    -16.1,
+    -169.8
+   ]
+  },
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/stocks/nscl/"
+   }
+  ]
+ },
+ "artios-pharma": {
+  "line": "Tests cancer drugs that stop tumours repairing themselves",
+  "base": "United Kingdom",
+  "founded": 2016,
+  "what": [
+   "Cancer cells carry a lot of damaged DNA and survive by patching it. Artios is testing medicines that block the patching, so that the cancer cell dies and healthy cells do not.",
+   "Nothing is on sale. The drugs are still in trials on patients."
+  ],
+  "numbers": [
+   "It lost $67 million in the twelve months to September 2026. The filing itself warns of doubt about whether it can keep going without new money."
+  ],
+  "watch": [
+   [
+    "Trial results decide everything",
+    "With one or two drugs in testing, a single result can make or break the share."
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/stocks/ddr/"
+   }
+  ]
+ },
+ "diagonal-therapeutics": {
+  "line": "Tests antibody drugs for blood vessel disease",
+  "base": "United States",
+  "founded": 2022,
+  "what": [
+   "Some diseases happen because a signal between cells is too weak. Diagonal designs antibodies that pull two parts of the signal together to switch it back on. Its lead drug, DIAG723, is being tested on patients.",
+   "It was founded in 2022 and has nothing on sale."
+  ],
+  "numbers": [
+   "It lost $39 million in the twelve months to September 2026."
+  ],
+  "watch": [
+   [
+    "It is early",
+    "Most drugs that enter human trials never reach the market."
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Stock Analysis",
+    "url": "https://stockanalysis.com/stocks/diag/"
+   }
+  ]
+ }
+}

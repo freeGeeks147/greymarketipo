@@ -60,3 +60,20 @@ test('US cost: TCS only above ₹10 lakh', () => {
   assert.equal(L.usCost({ ...o, amount: 200000, sent: 1200000 }).tcs, 40000);
   assert.equal(L.usCost({ ...o, amount: 200000 }).tcs, 0);
 });
+const companies = require('../data/companies.json'), brief = require('../data/briefing.json');
+const V = require('../src/validate.js');
+test('bid sizes for each group', () => {
+  const l = L.lots({ board: 'Mainboard', lot: 260, high: 57 }).map((x) => x.lots);
+  assert.deepStrictEqual(l, [1, 13, 14, 68]);
+  assert.deepStrictEqual(L.lots({ board: 'SME', lot: 1600, high: 81, minLots: 2 }).map((x) => x.lots), [2, 3, 8]);
+});
+test('valuation on the full year and on the latest months', () => {
+  const v = L.valuation(companies['neptune-holidays']);
+  near(v.pe, 120.18 / 1.01, 1e-6); near(v.latest, 120.18 / (4.87 * 4), 1e-6);
+  assert.equal(L.valuation(companies['transline-technologies']).latest, null);
+});
+test('written text: every IPO has a profile, and advice is refused', () => {
+  assert.deepStrictEqual(V.validateText(companies, brief, data), []);
+  const bad = { ...companies, 'oswal-cables': { ...companies['oswal-cables'], line: 'You should buy this' } };
+  assert.match(V.validateText(bad, brief, data).join(), /opinion/);
+});
