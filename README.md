@@ -69,3 +69,8 @@ site/               the finished website (generated)
 - `data/filings.json`: companies that have filed draft papers.
 - `data/listing-stats.json`: counts of how IPOs opened.
 - `src/guides.js`: guides and glossary. `src/registrars.json`: allotment status links.
+
+## Comments
+
+Put your Disqus short name in `disqusShortname` in `site.config.json` and run `node build.js`. Empty means no comment box.
+In Disqus, open Admin, Settings, Moderation and set pre-moderation to All, so nothing appears until you approve it.

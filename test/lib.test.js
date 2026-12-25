@@ -93,3 +93,11 @@ test('US counts add up and leave out shares with no offer price', () => {
   const seen = x.unlocks.map((u) => u.t + u.date + (u.shares || ''));
   assert.equal(new Set(seen).size, seen.length);
 });
+
+test('comment box shows only with a Disqus name, on company and guide pages', () => {
+  const layout = require('../src/layout.js'), page = (path) => ({ path, title: 'T', description: 'D', body: () => '' }), cfg = { siteName: 'S', baseUrl: 'https://x.test' };
+  assert.doesNotMatch(layout(cfg, page('ipo/a/'), '1'), /disqus/i);
+  const on = { ...cfg, disqusShortname: 'my-site' };
+  assert.match(layout(on, page('ipo/a/'), '1'), /data-disqus="my-site" data-id="ipo\/a\/"/);
+  assert.doesNotMatch(layout(on, page('us/listed/'), '1'), /data-disqus/);
+});

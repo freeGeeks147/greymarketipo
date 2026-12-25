@@ -11,6 +11,7 @@ const { validate, validateText, validateUS } = require('./src/validate.js');
 
 const errors = [...validate(data), ...validateText(companies, brief, data), ...validateUS(raw, usText, wait, data)];
 if (errors.length) { console.error('Data problems:\n- ' + errors.join('\n- ')); process.exit(1); }
+if (cfg.disqusShortname && !/^[a-z0-9-]+$/i.test(cfg.disqusShortname)) { console.error('disqusShortname should be only the short name, such as my-site'); process.exit(1); }
 cfg.baseUrl = cfg.baseUrl.replace(/\/+$/, '');
 
 const OUT = path.join(__dirname, 'site');

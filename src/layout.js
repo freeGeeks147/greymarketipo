@@ -6,6 +6,14 @@ const SUB = {
   in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'How they opened'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-ins'], ['compare/', 'Compare']]
 };
 
+/* Comment section. Nothing loads from Disqus until the reader presses the button. */
+const comments = (cfg, page, url) => (!cfg.disqusShortname || !/^(ipo|guides)\/./.test(page.path) || /glossary/.test(page.path) ? '' : `<section class="talk"><h2>Questions and comments</h2>
+<p>Ask about the business, the dates or the accounts, or tell us about a mistake. Every comment is read before it appears.</p>
+<p><small>Not allowed: tips to buy or sell, price targets, phone numbers, and Telegram or WhatsApp links. Never post your PAN, demat or bank details. Comments are readers' own views, not ours.</small></p>
+<button class="btn" type="button" data-disqus="${esc(cfg.disqusShortname)}" data-id="${esc(page.path)}" data-url="${esc(url)}" data-title="${esc(page.title)}">Read or write comments</button>
+<p><small>Comments run on Disqus, which may set cookies and show ads.</small></p><div id="disqus_thread" aria-live="polite"></div><noscript><p>Comments need JavaScript.</p></noscript></section>
+`);
+
 /* page: {path, title, description, body, jsonld, script} ; path '' is home, 'india/' is /india/ */
 module.exports = function layout(cfg, page, ver) {
   const depth = page.path.split('/').length - 1;
@@ -39,7 +47,7 @@ ${cfg.adsenseClient ? `<script async src="https://pagead2.googlesyndication.com/
 ${SUB[sec] ? `<nav class="sub" aria-label="${sec === 'us' ? 'US IPOs' : 'India IPOs'}"><div class="wrap">${SUB[sec].map(([p, t]) => link(p, t, page.path === p || (p === 'us/industries/' && page.group))).join('')}</div></nav>` : ''}</header>
 <main id="main" class="wrap">
 ${page.body(base)}
-</main>
+${comments(cfg, page, url)}</main>
 <footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}india/">India IPOs</a><a href="${base}guides/glossary/">Glossary</a>${contact}</nav>
 <p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
 <script src="${base}assets/lib.js?v=${ver}"></script>

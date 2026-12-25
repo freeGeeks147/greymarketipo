@@ -130,3 +130,4 @@ table.us td{white-space:nowrap}h2.first{margin-top:.5rem}.front>div{min-width:0}
 .path .last span{font-weight:650}
 header.top .sub .wrap{flex-wrap:wrap;gap:0 1.4rem;padding-block:0}
 @media(max-width:44rem){header.top .sub .wrap{gap:0 1.1rem;padding-block:.25rem}.sub a{padding:.4rem 0}table.us tr{grid-template-columns:1fr 1fr 1.25fr}table.us td[data-l=Offer],table.us td[data-l=Latest],table.us td[data-l=Change]{order:1}table.us td[data-l=Industry],table.us td[data-l=Listed],table.us td[data-l^=Company]{order:2}table.us td{font-size:.95rem}}
+.talk{border-top:4px solid var(--ink);margin-top:3rem;padding-top:.5rem;max-width:46rem}.talk h2{margin-top:1rem}.btn:disabled{opacity:.6;cursor:default}#disqus_thread{margin-top:1.25rem}

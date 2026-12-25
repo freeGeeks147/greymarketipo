@@ -74,6 +74,19 @@
     run();
   }
 
+  /* comments: load only when asked */
+  var talk = document.querySelector('[data-disqus]');
+  if (talk) talk.addEventListener('click', function () {
+    var d = talk.dataset, s = document.createElement('script');
+    window.disqus_config = function () { this.page.identifier = d.id; this.page.url = d.url; this.page.title = d.title; };
+    s.src = 'https://' + d.disqus + '.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', String(Date.now()));
+    s.onerror = function () { $('disqus_thread').innerHTML = '<p>Comments did not load. An ad blocker may be stopping them.</p>'; talk.disabled = false; talk.textContent = 'Try again'; };
+    talk.disabled = true; talk.textContent = 'Loading comments';
+    s.onload = function () { talk.hidden = true; };
+    document.body.appendChild(s);
+  });
+
   /* checklist */
   var cl = document.querySelector('[data-checklist]');
   if (cl) {
