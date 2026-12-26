@@ -3,6 +3,7 @@
 const L = require('./lib.js');
 const REG = require('./registrars.json');
 const S0 = require('./seo.js');
+const W = require('./words.js');
 const { esc, fmt, inr, price, band, size } = L;
 
 const CHECKLIST = [
@@ -25,7 +26,7 @@ function bars(title, values, a, cls) {
     return `<rect x="${x.toFixed(1)}" y="${(v >= 0 ? y(0) - h : t).toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="2" class="${cls}${part ? ' part' : ''}"/><text x="${(k * w + w / 2).toFixed(1)}" y="${(v >= 0 ? y(0) - h - 5 : y(v) + 13).toFixed(1)}" class="v">${short(v).replace('-', '−')}</text><text x="${(k * w + w / 2).toFixed(1)}" y="${H - 4}" class="p">${part ? `${a.lastMonths} months` : a.periods[k]}</text>`;
   }).join('')}</svg></figure>`;
 }
-const table = (head, rows, cls = '') => `<div class="scroll"><table class="${cls}"><thead><tr>${head.map((h, k) => `<th${k ? ' class="n"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, k) => (k ? `<td class="n">${c}</td>` : `<th scope="row">${c}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
+const table = (head, rows, cls = '') => `<div class="scroll"><table class="${cls}"><thead><tr>${head.map((h, k) => `<th${k ? ' class="n"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, k) => (k ? `<td class="n" data-l="${head[k]}">${c}</td>` : `<th scope="row">${c}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
 const paras = (p) => (p || []).map((t) => `<p>${esc(t)}</p>`).join('');
 
 function accounts(c, us) {
@@ -117,10 +118,12 @@ module.exports = function ipoPage(i, c, data, now) {
       return `<p class="crumb"><a href="${base}${us ? 'us/' : i.board === 'SME' ? 'sme/' : 'india/'}">${us ? 'US IPOs' : i.board === 'SME' ? 'SME IPOs' : 'Mainboard IPOs'}</a></p>
 <h1>${esc(i.name)} IPO</h1>
 <p class="lead">${esc(c.line)}. <span data-badge="${i.slug}">${L.badge(i, now)}</span></p>
+${us ? '' : `<p class="short">Bidding runs from ${fmt(i.open)} to ${fmt(i.close, 'year')}.${min ? ` The smallest bid is ${inr(min)}.` : ''} Anyone who gets no shares has their money released.</p>`}
 <div class="doc"><aside><ol class="steps">${steps.map(([k, d]) => `<li><span>${k}</span><b>${fmt(d, 'dow')}</b></li>`).join('')}</ol>
 ${us ? '' : `<p><a class="btn" href="dates.ics" download="${i.slug}-ipo.ics">Add dates to my calendar</a></p>`}
 <dl class="side">${facts.filter((f) => f[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></aside>
-<article><nav class="jump" aria-label="On this page">${sections.map((s) => `<a href="#${s[0]}">${s[1]}</a>`).join('')}</nav>
+<article>${W.box(us ? ['IPO', 'Offer price', 'First trade', 'Ticker', 'Exchange', 'Prospectus'] : ['Bid', 'Price band', 'Lot', 'Allotment', 'Listing', 'Issue size', 'Face value', 'Registrar', ...(i.board === 'SME' ? ['SME platform'] : [])], base)}
+<nav class="jump" aria-label="On this page">${sections.map((s) => `<a href="#${s[0]}">${s[1]}</a>`).join('')}</nav>
 ${sections.map((s) => s[2]).join('\n')}
 ${i.notes.length ? `<section><h2>Also worth knowing</h2><ul>${i.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : ''}
 ${notes(i.slug, us)}

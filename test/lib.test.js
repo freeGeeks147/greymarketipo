@@ -116,3 +116,9 @@ test('every page has a title and description that fit in search results, and val
     if (crumbs) for (const c of crumbs.itemListElement) assert.ok(paths.has(c.item.replace('https://x.test/', '')), `breadcrumb to a missing page: ${c.item}`);
   }
 });
+
+test('every explained word is unique and its search link works', () => {
+  const { WORDS, slug } = require('../src/words.js'), ids = WORDS.map((w) => slug(w[0]));
+  assert.equal(new Set(ids).size, ids.length);
+  assert.deepEqual(WORDS.map((w) => w[0].toLowerCase()), WORDS.map((w) => w[0].toLowerCase()).sort((a, b) => a.localeCompare(b)));
+});

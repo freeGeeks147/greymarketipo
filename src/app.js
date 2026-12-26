@@ -34,9 +34,10 @@
     find.hidden = false;
     var esc = L.esc, hits = [];
     var look = function () {
-      var q = box.value.trim().toLowerCase();
+      var plain = function (t) { return t.toLowerCase().replace(/[-.?!']/g, ''); };
+      var q = plain(box.value).trim(); q = q.replace(/^(what|how|why|is|are|does|do|the|an|a|of|meaning) (?=.)/, '').replace(/^(is|are|does|do) (?=.)/, '').replace(/^(an|a|the) (?=.)/, '').replace(/ (meaning|share price|share|ipo)$/, '');
       hits = !q ? [] : D.find.map(function (f) {
-        var n = f[0].toLowerCase(), s = f[1].toLowerCase();
+        var n = plain(f[0]), s = plain(f[1]);
         return [n === q || s.indexOf(q + ',') === 0 ? 0 : n.indexOf(q) === 0 ? 1 : (' ' + n).indexOf(' ' + q) >= 0 ? 2 : n.indexOf(q) >= 0 && q.length > 2 ? 3 : (' ' + s).indexOf(' ' + q) >= 0 && q.length > 2 ? 4 : 9, f];
       }).filter(function (h) { return h[0] < 9; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 8);
       menu.innerHTML = hits.length ? hits.map(function (h) { return '<li><a href="' + base + h[1][2] + '">' + esc(h[1][0]) + '<small>' + esc(h[1][1]) + '</small></a></li>'; }).join('') : '<li class="none">Nothing found. Try a shorter word.</li>';

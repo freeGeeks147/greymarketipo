@@ -5,38 +5,7 @@ const { esc } = L;
 const { table } = require('./ipo-page.js');
 const a = (b, slug, t) => `<a href="${b}ipo/${slug}/">${t}</a>`;
 
-const GLOSSARY = [
-  ['Allotment', 'The step where the registrar decides who gets shares. It usually happens on the working day after bidding closes.'],
-  ['Anchor investor', 'A large institution that buys shares the day before the IPO opens. It must hold half of them for 30 days and the rest for 90.'],
-  ['ASBA', 'Applying through your bank so that the money stays in your account, blocked, until allotment. It keeps earning interest.'],
-  ['Basis of allotment', 'A document from the registrar showing how many applied in each group and how shares were shared out.'],
-  ['Book building', 'Setting the final price by collecting bids within a price band.'],
-  ['Cut-off price', 'A tick-box for retail bidders that means "I will pay whatever final price is set". It keeps your bid valid.'],
-  ['DRHP', 'Draft red herring prospectus. The first public document, filed with SEBI months before the IPO. It has no price.'],
-  ['EBITDA', 'Profit before interest, tax, and the yearly write-down of machines and buildings. It is not cash in the bank.'],
-  ['Face value', 'A nominal value printed on the share, such as ₹2 or ₹10. It has nothing to do with what the share is worth.'],
-  ['Fixed price issue', 'An IPO with one price and no band. Common among SME issues.'],
-  ['Fresh issue', 'New shares. The money goes to the company.'],
-  ['Listing', 'The first day the share trades on an exchange, normally three working days after bidding closes.'],
-  ['Lock-in or lock-up', 'A period during which certain shareholders may not sell.'],
-  ['Lot', 'The number of shares you must bid for in multiples of. Bids are in whole lots.'],
-  ['Market maker', 'A broker that must keep offering to buy and sell an SME share for a set period, so that trading does not dry up.'],
-  ['Net worth, or shareholders\' funds', 'What the company owns less what it owes.'],
-  ['NII or HNI', 'Non-institutional investor: anyone bidding for more than ₹2 lakh who is not an institution.'],
-  ['Offer for sale', 'Existing shareholders selling. The money goes to them, not to the company.'],
-  ['Order book', 'Work a company has won but not yet done.'],
-  ['Price band', 'The range you can bid in, such as ₹100 to ₹106.'],
-  ['Price-to-earnings, P/E', 'The value of the whole company divided by its yearly profit.'],
-  ['Promoter', 'In India, the people or companies who control the business, usually the founders.'],
-  ['QIB', 'Qualified institutional buyer: mutual funds, insurers, foreign funds and banks.'],
-  ['Registrar', 'The firm that processes applications, runs the draw and sends out shares.'],
-  ['Restated accounts', 'Past accounts redone on one consistent basis for the prospectus.'],
-  ['RHP', 'Red herring prospectus. The near-final document, out a few days before the IPO opens. Read this one.'],
-  ['SME platform', 'Separate sections of NSE (Emerge) and BSE for smaller companies, with larger minimum bids.'],
-  ['Subscription', 'Bids received divided by shares on offer. "5 times" means five bids for every share.'],
-  ['TCS', 'Tax collected at source. Your bank takes it when you send large sums abroad, and you claim it back in your return.'],
-  ['UPI mandate', 'The request in your UPI app that blocks the money. Your application does not count until you approve it.']
-];
+const { WORDS: GLOSSARY, slug } = require('./words.js');
 
 const GUIDES = [
   { path: 'guides/pe-ratio/', name: 'Why two sites show different P/E for one IPO', blurb: 'Worked out for every IPO on this site.', title: 'IPO P/E ratio: why websites show different figures',
@@ -109,6 +78,6 @@ const GUIDES = [
 <h2>Your tax return</h2><p>Foreign shares go in the foreign assets section of your Indian return, even if you made no profit. A chartered accountant can tell you how gains are taxed for you.</p><p><a href="${b}tools/us-ipo-cost/">Work out the cost</a></p>` },
   { path: 'guides/glossary/', name: 'IPO words in plain English', blurb: `${GLOSSARY.length} terms, one or two lines each.`, title: 'IPO glossary: every term in plain English',
     desc: 'Short, plain meanings for IPO terms: ASBA, anchor, cut-off price, DRHP, RHP, NII, QIB, offer for sale and more.',
-    body: () => `<dl class="points">${GLOSSARY.map(([t, d]) => `<div id="${t.toLowerCase().replace(/[^a-z]+/g, '-')}"><dt>${t}</dt><dd>${d}</dd></div>`).join('')}</dl>` }
+    body: () => `<dl class="points">${GLOSSARY.map(([t, d]) => `<div id="${slug(t)}"><dt>${t}</dt><dd>${d}</dd></div>`).join('')}</dl>` }
 ];
 module.exports = GUIDES;

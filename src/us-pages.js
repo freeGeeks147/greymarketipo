@@ -3,6 +3,7 @@
 const L = require('./lib.js');
 const U = require('./us.js');
 const usPage = require('./us-page.js');
+const W = require('./words.js');
 const { chg, usd } = usPage;
 const { esc, fmt, pct } = L;
 
@@ -10,7 +11,7 @@ const link = (r, b) => `<a href="${b}ipo/${r.slug}/">${esc(r.n)}</a>`;
 const ends = (l, b) => `<ul class="rank">${l.map((r) => `<li>${link(r, b)}${chg(r.ret)}<small>${esc(r.line)}</small></li>`).join('')}</ul>`;
 const best = (us, n) => us.list.filter((r) => r.ret != null).sort((x, y) => y.ret - x.ret).slice(0, n);
 const worst = (us, n) => us.list.filter((r) => r.ret != null).sort((x, y) => x.ret - y.ret).slice(0, n);
-const tiles = (us, b) => `<ul class="tiles">${us.groups.map((g) => `<li><a href="${b}us/${g.slug}/"><b>${g.name}</b><span>${g.list.length} companies</span><small>${[...g.list].sort((x, y) => (y.mc || 0) - (x.mc || 0)).slice(0, 3).map((r) => esc(r.n)).join(', ')}</small></a></li>`).join('')}</ul>`;
+const tiles = (us, b, mini) => `<ul class="tiles${mini ? ' mini' : ''}">${us.groups.map((g) => `<li><a href="${b}us/${g.slug}/"><b>${g.name}</b><span>${g.list.length} companies</span><small>${[...g.list].sort((x, y) => (y.mc || 0) - (x.mc || 0)).slice(0, 3).map((r) => esc(r.n)).join(', ')}</small></a></li>`).join('')}</ul>`;
 const next = (us, now, n, b) => { const l = us.unlocks.filter((u) => u.date >= now.day), days = [...new Set(l.map((u) => u.date))].slice(0, n);
   return `<ul class="agenda">${days.map((d) => `<li><h3>${fmt(d, 'dow')}</h3>${l.filter((u) => u.date === d).map((u) => `<p>${link(u.r, b)}: ${u.shares ? `${L.num(u.shares / 1e6, u.shares < 1e7 ? 1 : 0)} million shares` : esc(u.text)} can be sold</p>`).join('')}</li>`).join('')}</ul>`; };
 
@@ -41,10 +42,10 @@ module.exports = { full, next, tiles, ends, best, worst, asOf, link };
 module.exports.pages = function (us, wait, data, co, cfg, now, h) {
   const P = [], s = us.stats, add = (p) => P.push({ nav: 'us', ...p }), big = us.list.filter((r) => r.raised).sort((a, b) => b.raised - a.raised);
   add({ path: 'us/', updated: us.asOf, title: 'US IPOs 2026: new listings, prices now and what they do', description: `All ${us.list.length} US IPOs of 2026 we follow: offer price, latest price, accounts and lock-up dates, explained in plain English.`,
-    body: (b) => `<h1>US IPOs in ${us.year}</h1><p class="lead">${us.list.length} companies, each with its own page: what it does, what it earns and what the share has done since. <a href="${b}us/listed/">See the full list</a></p>
+    body: (b) => `<h1>US IPOs in ${us.year}</h1><p class="lead">${us.list.length} companies, each with its own page: what it does, what it earns and what the share has done since. <a href="${b}us/listed/">See the full list</a></p>${W.box(['IPO', 'Share', 'Offer price', 'Insider', 'Lock-in or lock-up', 'Blank-cheque company'], b)}
 <div class="front"><div><h2 class="first">Where they stand now</h2>${h.spread(s, 'US listings by change since the offer price')}<p>${s.below} of ${s.count} are below their offer price. The middle one is ${s.median < 0 ? 'down' : 'up'} ${Math.abs(s.median).toFixed(0)}%. By one count, US IPOs raised $230 billion in 2026, the most ever. <a href="https://www.renaissancecapital.com/IPO-Center/News" rel="nofollow noopener">Renaissance Capital</a></p>${asOf(us)}</div>
-<aside><h2>Insiders can sell next</h2>${next(us, now, 5, b)}<p><a href="${b}us/lockups/">All lock-up dates</a></p></aside></div>
-<h2>Choose an industry</h2>${tiles(us, b)}
+<aside><h2>Insiders can sell next</h2><p>Staff and early investors may sell their shares from these days.</p>${next(us, now, 5, b)}<p><a href="${b}us/lockups/">All lock-up dates</a></p></aside></div>
+<h2>Choose an industry</h2>${tiles(us, b, true)}
 <div class="cols"><section><h2>Up most since the offer</h2>${ends(best(us, 8), b)}</section><section><h2>Down most since the offer</h2>${ends(worst(us, 8), b)}</section></div>
 <h2>The biggest sales of the year</h2><p>Among those whose size we have confirmed.</p><div class="scroll"><table class="stack"><thead><tr><th>Company</th><th class="n">Raised</th><th class="n">Offer</th><th class="n">First trade</th><th class="n">Latest</th><th class="n">Change from offer</th></tr></thead><tbody>${big.slice(0, 12).map((r) => `<tr><th scope="row">${link(r, b)}<small>${esc(r.line)}</small></th><td class="n" data-l="Raised">${U.usd(r.raised)}</td><td class="n" data-l="Offer">${r.unusual ? 'See page' : usd(r.offer)}</td><td class="n" data-l="First trade">${r.first ? usd(r.first) : 'Not confirmed'}</td><td class="n" data-l="Latest">${usd(r.last)}</td><td class="n" data-l="Change from offer">${r.ret == null ? 'See page' : chg(r.ret)}</td></tr>`).join('')}</tbody></table></div>
 <h2>Waiting to list</h2><p>${wait.filed.slice(0, 6).map((x) => `<b>${esc(x.n)}</b>`).join(', ')} and others have filed papers. <a href="${b}us/pipeline/">What they do and where they have got to</a></p>

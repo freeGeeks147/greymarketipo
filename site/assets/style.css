@@ -132,3 +132,9 @@ table.us td{white-space:nowrap}h2.first{margin-top:.5rem}.front>div{min-width:0}
 header.top .sub .wrap{flex-wrap:wrap;gap:0 1.4rem;padding-block:0}
 @media(max-width:44rem){header.top .sub .wrap{gap:0 1.1rem;padding-block:.25rem}.sub a{padding:.4rem 0}table.us tr{grid-template-columns:1fr 1fr 1.25fr}table.us td[data-l=Offer],table.us td[data-l=Latest],table.us td[data-l=Change]{order:1}table.us td[data-l=Industry],table.us td[data-l=Listed],table.us td[data-l^=Company]{order:2}table.us td{font-size:.95rem}}
 .talk{border-top:4px solid var(--ink);margin-top:3rem;padding-top:.5rem;max-width:46rem}.talk h2{margin-top:1rem}.btn:disabled{opacity:.6;cursor:default}#disqus_thread{margin-top:1.25rem}
+.hello{margin-bottom:2rem}.brief h2{margin:.1rem 0 .6rem;font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem);line-height:1.15}
+.ways{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13.5rem),1fr));gap:.75rem}.ways a{display:block;height:100%;box-sizing:border-box;padding:.85rem 1rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-decoration:none}.ways a:hover{border-color:var(--bid)}.ways b{display:block;color:var(--link);font-size:1.1rem}.ways span{display:block;font-size:.95rem;color:var(--mute)}.ways a.new{background:var(--bid);border-color:var(--bid)}.ways a.new b,.ways a.new span{color:#fff}
+@media(prefers-color-scheme:dark){.ways a.new b,.ways a.new span{color:#06140e}}
+.words{background:var(--soft);border-radius:10px;padding:.35rem 1rem;max-width:46rem}.words dl{margin:.25rem 0}.words dl div{padding:.45rem 0}.words dt{font-weight:700}.words dd{margin:0}.short{font-size:1.12rem;margin-top:0}.toc li{margin:.3rem 0}
+@media(max-width:44rem){.tiles.mini{grid-template-columns:1fr 1fr;gap:.6rem}.tiles.mini small{display:none}}
+@media(max-width:24rem){nav.main{gap:0 .5rem}nav.main a{font-size:.94rem}}

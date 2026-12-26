@@ -3,10 +3,10 @@ const { esc } = require('./lib.js');
 const { graph } = require('./seo.js');
 /* the logo, same drawing as static/favicon.svg */
 const MARK = require('fs').readFileSync(require('path').join(__dirname, '../static/favicon.svg'), 'utf8').trim().replace('<svg ', '<svg aria-hidden="true" width="30" height="30" ');
-const TOP = [['us', 'us/', 'US IPOs'], ['in', 'india/', 'India IPOs'], ['guides', 'guides/', 'Guides'], ['tools', 'tools/', 'Calculators']];
+const TOP = [['start', 'start/', 'Start here'], ['us', 'us/', 'US IPOs'], ['in', 'india/', 'India IPOs'], ['guides', 'guides/', 'Guides'], ['tools', 'tools/', 'Tools']];
 const SUB = {
-  us: [['us/', 'Overview'], ['us/listed/', 'All 2026 listings'], ['us/industries/', 'Industries'], ['us/pipeline/', 'Waiting to list'], ['us/lockups/', 'Lock-ups'], ['guides/us-ipos-from-india/', 'Buying from India']],
-  in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'How they opened'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-ins'], ['compare/', 'Compare']]
+  us: [['us/', 'Overview'], ['us/listed/', 'All companies'], ['us/industries/', 'By industry'], ['us/pipeline/', 'Coming soon'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
+  in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'Listing prices'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-in dates'], ['compare/', 'Compare']]
 };
 
 /* Comment section. Nothing loads from Disqus until the reader presses the button. */
@@ -55,12 +55,12 @@ ${cfg.adsenseClient ? `<script async src="https://pagead2.googlesyndication.com/
 <div class="notice"><div class="wrap">We are not registered with SEBI. This site shows facts, not advice on what to buy. <a href="${base}disclaimer/">Read the disclaimer</a></div></div>
 <header class="top"><div class="wrap"><a class="brand" href="${base}">${MARK}<span>${esc(cfg.siteName).replace(/ (\S+)$/, ' <span>$1</span>')}</span></a>
 <nav class="main" aria-label="Main">${TOP.map(([k, p, t]) => link(p, t, k === sec)).join('')}</nav>
-<form class="find" role="search" action="${base}us/listed/" hidden><input type="search" aria-label="Find a company" placeholder="Find a company or ticker" autocomplete="off"><ul hidden></ul></form></div>
+<form class="find" role="search" action="${base}us/listed/" hidden><input type="search" aria-label="Find a company or a word" placeholder="Find a company or a word" autocomplete="off"><ul hidden></ul></form></div>
 ${SUB[sec] ? `<nav class="sub" aria-label="${sec === 'us' ? 'US IPOs' : 'India IPOs'}"><div class="wrap">${SUB[sec].map(([p, t]) => link(p, t, page.path === p || (p === 'us/industries/' && page.group) || (p === 'us/lockups/' && page.path.startsWith(p)))).join('')}</div></nav>` : ''}</header>
 <main id="main" class="wrap">
 ${page.body(base)}
 ${comments(cfg, page, url)}</main>
-<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}us/pipeline/">Upcoming US IPOs</a><a href="${base}india/">India IPOs</a><a href="${base}allotment/">IPO allotment</a><a href="${base}guides/glossary/">Glossary</a>${contact}</nav>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}start/">New to IPOs? Start here</a><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}us/pipeline/">Upcoming US IPOs</a><a href="${base}india/">India IPOs</a><a href="${base}allotment/">IPO allotment</a><a href="${base}guides/glossary/">Glossary</a>${contact}</nav>
 <p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with any government, SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
 <script src="${base}assets/lib.js?v=${ver}"></script>
 <script src="${base}assets/data.js?v=${ver}"></script>

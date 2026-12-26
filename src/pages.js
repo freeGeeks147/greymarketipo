@@ -6,6 +6,7 @@ const { table } = ipoPage;
 const U = require('./us.js'), UP = require('./us-pages.js');
 const GUIDES = [...require('./guides-us.js'), ...require('./guides.js')].sort((a, b) => !!b.us - !!a.us || /from-india/.test(b.path) - /from-india/.test(a.path));
 const REG = require('./registrars.json');
+const W = require('./words.js');
 
 const TOOLS = [
   ['tools/money-planner/', 'IPO money planner', 'Choose the IPOs you want and see how much cash is blocked on each day.'],
@@ -44,25 +45,29 @@ module.exports = function pages({ ipos: data, companies: co, brief, filings, sta
   const ctx = { inAll, co, stats, us };
   P.push({ path: '', updated: brief.date, title: `${cfg.siteName}: US IPO list, prices and lock-up dates`,
     description: 'US IPOs of 2026 with prices now, accounts and insider lock-up dates, plus Indian IPOs open this week. Facts in plain English, no tips.',
-    body: (b) => `<div class="front"><article class="brief"><p class="date">${fmt(brief.date, 'year')}</p><h1>${esc(fill(brief.us.title))}</h1>
+    body: (b) => `<div class="hello"><h1>New IPOs, explained in plain words</h1><p class="lead">An IPO is the first time a company sells its shares to the public. We show what each company does, what it earns and what happened to its price.</p>
+<ul class="ways"><li><a class="new" href="${b}start/"><b>New to this? Start here</b><span>Shares and IPOs from the very beginning</span></a></li><li><a href="${b}us/"><b>US IPOs</b><span>${us.list.length} companies and their prices now</span></a></li><li><a href="${b}india/"><b>Indian IPOs</b><span>Dates and how much you need</span></a></li><li><a href="${b}guides/glossary/"><b>IPO words</b><span>Short meanings, A to Z</span></a></li></ul></div>
+<div class="front"><article class="brief"><p class="date">Latest news, ${fmt(brief.date, 'year')}</p><h2>${esc(fill(brief.us.title))}</h2>
 ${brief.us.paras.map((p) => `<p>${md(fill(p), b)}</p>`).join('')}<p><a class="btn" href="${b}us/listed/">All ${us.list.length} US listings</a></p></article>
-<aside><h2>US insiders can sell next</h2>${UP.next(us, now, 4, b)}<p><a href="${b}us/lockups/">All dates</a></p></aside></div>
-<h2>US listings by industry</h2>${UP.tiles(us, b)}
-<div class="cols"><section><h2>Up most since the offer</h2>${UP.ends(UP.best(us, 5), b)}</section><section><h2>Down most since the offer</h2>${UP.ends(UP.worst(us, 5), b)}</section></div>${UP.asOf(us)}
+<aside><h2>US insiders can sell next</h2><p>Staff and early investors may sell their shares from these days.</p>${UP.next(us, now, 4, b)}<p><a href="${b}us/lockups/">All dates</a></p></aside></div>
+<h2>US companies by industry</h2>${UP.tiles(us, b, true)}
+<div class="cols"><section><h2>US shares that rose most since the IPO</h2>${UP.ends(UP.best(us, 3), b)}</section><section><h2>US shares that fell most since the IPO</h2>${UP.ends(UP.worst(us, 3), b)}</section></div>${UP.asOf(us)}
 <section class="land"><p class="crumb"><a href="${b}india/">India IPOs</a></p><div class="front"><article class="brief"><h2>${esc(brief.title)}</h2>
 ${brief.paras.map((p) => `<p>${md(p, b)}</p>`).join('')}</article>
 <aside><h2>Next dates in India</h2>${view('agenda', L.agenda(inAll, now, b))}</aside></div>
-<div class="trio">${brief.more.map(([t, p]) => `<section><h2>${esc(t)}</h2><p>${md(p, b)}</p></section>`).join('')}</div>
 ${view('home', L.groups(inAll.filter((i) => ['open', 'soon'].includes(L.status(i, now).key)), now, b))}
-<h2>When your money is tied up</h2><p>Each row runs from the first day of bidding to listing.</p><div class="panel">${view('timeline', L.timeline(inAll, now, b))}${KEY}</div>${updated}</section>
-<h2>Worth a read</h2>${links(guideLinks([...GUIDES.filter((g) => g.us).slice(0, 4), ...GUIDES.filter((g) => !g.us).slice(0, 2)]), b)}
+<p><a href="${b}india/">All Indian IPOs and this week's results</a></p>${updated}</section>
+<h2>Guides</h2>${links(guideLinks([...GUIDES.filter((g) => g.us).slice(0, 4), ...GUIDES.filter((g) => !g.us).slice(0, 2)]), b)}
 <h2>Work out your own numbers</h2>${links(TOOLS, b)}` });
 
+  P.push(require('./start.js')(us));
   P.push({ path: 'india/', updated: data.lastChecked, title: 'Mainboard IPOs in India: open, upcoming and recent', description: 'Open and upcoming mainboard IPOs on NSE and BSE: dates, price band, lot size, smallest bid, issue size and listing date.',
-    body: (b) => `<h1>Mainboard IPOs in India</h1><p class="lead">Larger companies listing on NSE and BSE. A retail bid can be up to ₹2 lakh.</p>${view('main', L.groups(main, now, b))}${updated}<p><a href="${b}compare/">Compare IPOs side by side</a></p>
+    body: (b) => `<h1>Mainboard IPOs in India</h1><p class="lead">Larger companies listing on NSE and BSE, the two Indian exchanges. One person can bid up to ₹2 lakh as a retail investor.</p>${W.box(['Bid', 'Price band', 'Lot', 'Issue size', 'Allotment', 'Listing', 'Subscription', 'Retail investor'], b)}${view('main', L.groups(main, now, b))}
+<h2>When your money is tied up</h2><p>Each row runs from the first day of bidding to listing.</p><div class="panel">${view('timeline', L.timeline(inAll, now, b))}${KEY}</div>
+<div class="trio">${brief.more.map(([t, p]) => `<section><h2>${esc(t)}</h2><p>${md(p, b)}</p></section>`).join('')}</div>${updated}<p><a href="${b}compare/">Compare IPOs side by side</a></p>
 <h2>The accounts at a glance</h2>${glance(main, b)}` });
   P.push({ path: 'sme/', updated: data.lastChecked, title: 'SME IPO list: open and upcoming, with smallest bid', description: 'Open and upcoming SME IPOs on NSE Emerge and BSE SME: dates, price, lot size and the smallest amount you can bid.',
-    body: (b) => `<h1>SME IPOs in India</h1><p class="lead">Smaller companies on NSE Emerge and BSE SME. The smallest bid is more than ₹2 lakh, and after listing you can usually trade only in whole lots.</p>${view('sme', L.groups(sme, now, b))}${updated}
+    body: (b) => `<h1>SME IPOs in India</h1><p class="lead">Smaller companies on NSE Emerge and BSE SME. The smallest bid is more than ₹2 lakh, and after listing you can usually trade only in whole lots.</p>${W.box(['Bid', 'Price band', 'Lot', 'Issue size', 'Allotment', 'Listing', 'Subscription', 'SME platform', 'Market maker'], b)}${view('sme', L.groups(sme, now, b))}${updated}
 <h2>The accounts at a glance</h2>${glance(sme, b)}
 <p><b>A change is coming.</b> SEBI's board approved a lower minimum bid of ₹1 lakh on 22 December 2026. The present rules apply until the new ones are notified. <a href="${b}guides/sme-ipos/">What is different about SME IPOs</a></p>` });
   P.push(...UP.pages(us, wait, data, co, cfg, now, { spread, links, table, guides: GUIDES }));
@@ -115,7 +120,7 @@ ${view('home', L.groups(inAll.filter((i) => ['open', 'soon'].includes(L.status(i
 <div class="calc" data-calc="us"><div class="panel"><label class="field"><span>Fill in prices from</span><select id="pick"><option value="">My own figures</option>${us.list.filter((r) => r.first && !r.unusual).sort((x, y) => x.n.localeCompare(y.n)).map((r) => `<option value="${r.offer},${r.first}"${r.t === 'SPCX' ? ' selected' : ''}>${esc(r.n)}</option>`).join('')}</select></label>${field('amount', 'Amount to invest (₹)', 200000)}${field('sent', 'Already sent abroad this financial year (₹)', 0)}${field('rate', 'Rupees for one US dollar', 90, 'An example, not today\'s rate. Type the current one.')}${field('markup', 'Bank\'s currency markup (%)', 1.5)}${field('fee', 'Transfer fee (₹)', 1000)}${field('offer', 'Offer price ($)', 135)}${field('opening', 'Price you expect to pay ($)', 150)}</div><div class="panel out" aria-live="polite" id="out"></div></div>
 <h2>How we count</h2><p>Your bank collects tax at source (TCS) of 20% on investment money sent abroad above ₹10 lakh in a financial year, counting all your transfers. We apply it only to the part above ₹10 lakh. It is not an extra tax: you can set it against your income tax or claim it back, but the money is out of your hands until then.</p><p>Tax on your gains, and the foreign asset section of your tax return, are separate. Ask a chartered accountant.</p>` });
 
-  P.push({ path: 'guides/', title: 'IPO guides in plain English, with real examples', description: 'IPO guides in plain English: lock-ups, first-day prices, S-1 filings, allotment, SME rules, UPI and buying US IPOs from India.', body: (b) => `<h1>IPO guides</h1><p class="lead">Written around real companies and this year's IPOs, not made-up ones.</p><h2>US IPOs</h2>${links(guideLinks(GUIDES.filter((g) => g.us)), b)}<h2>Indian IPOs</h2>${links(guideLinks(GUIDES.filter((g) => !g.us)), b)}` });
+  P.push({ path: 'guides/', title: 'IPO guides in plain English, with real examples', description: 'IPO guides in plain English: lock-ups, first-day prices, S-1 filings, allotment, SME rules, UPI and buying US IPOs from India.', body: (b) => `<h1>IPO guides</h1><p class="lead">Written around real companies and this year's IPOs, not made-up ones.</p><p><a class="btn" href="${b}start/">New to IPOs? Start here</a></p><h2>US IPOs</h2>${links(guideLinks(GUIDES.filter((g) => g.us)), b)}<h2>Indian IPOs</h2>${links(guideLinks(GUIDES.filter((g) => !g.us)), b)}` });
   GUIDES.forEach((g) => P.push({ path: g.path, nav: g.us && /from-india/.test(g.path) ? 'us' : 'guides', kind: 'Article', trail: [['guides/', 'Guides']], crumb: g.name, title: g.title, description: g.desc, body: (b) => `${crumb(b, 'guides/', 'Guides')}<div class="read"><h1>${g.name}</h1>${g.body(b, ctx)}</div>` }));
 
   P.push({ path: 'about/', title: `About ${cfg.siteName} and its sources`, description: 'How we collect and check IPO facts, and what we choose not to publish.',
@@ -132,3 +137,5 @@ ${view('home', L.groups(inAll.filter((i) => ['open', 'soon'].includes(L.status(i
   data.ipos.filter((i) => i.market === 'IN' || !us.by[i.ticker]).forEach((i) => P.push(ipoPage(i, co[i.slug], data, now)));
   return P;
 };
+
+module.exports.search = [['US IPOs', 'All US companies and their prices now', 'us/'], ['India IPOs', 'Dates and how much you need', 'india/'], ['Allotment status', 'Where to check if you got shares', 'allotment/'], ['Start here: what is an IPO?', 'For complete beginners', 'start/'], ...W.WORDS.map(([t, d]) => [t, `Meaning. ${d}`, `guides/glossary/#${W.slug(t)}`]), ...GUIDES.map((g) => [g.name, `Guide. ${g.blurb}`, g.path]), ...TOOLS.map(([p, t, d]) => [t, `Tool. ${d}`, p])];

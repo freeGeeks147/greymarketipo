@@ -3,6 +3,7 @@
 const L = require('./lib.js');
 const U = require('./us.js');
 const S0 = require('./seo.js');
+const W = require('./words.js');
 const ipoPage = require('./ipo-page.js');
 const { bars, table, paras, notes, accounts } = ipoPage;
 const { esc, fmt, pct } = L;
@@ -45,14 +46,14 @@ function path(r, base) {
 function locks(r, us, now, base) {
   const l = us.unlocks.filter((u) => u.t === r.t);
   if (!l.length) return '';
-  return `<section id="lockup"><h2>When insiders can sell</h2>${table(['Date', 'Shares', 'Part of the company'], l.map((u) => [`${fmt(u.date, 'year')}<small>${u.date < now.day ? 'Passed' : 'Still to come'}${u.url ? `, <a href="${esc(u.url)}" rel="nofollow noopener">SEC filing</a>` : ''}</small>`, u.shares ? L.num(u.shares / 1e6, 1) + ' million' : esc(u.text), u.part ? `about ${L.num(u.part, u.part < 1 ? 1 : 0)}%` : 'Not worked out']))}
-<p>From these dates the holders may sell. It does not mean they will. ${us.steps[r.t] ? `<a href="${base}us/lockups/${r.slug}/">The full ${esc(r.n)} lock-up schedule</a>. ` : ''}<a href="${base}guides/us-lock-ups/">How lock-ups work</a></p></section>`;
+  return `<section id="lockup"><h2>When insiders can sell</h2><p>Staff and early investors agreed not to sell for a while. That promise ends on the dates below.</p>${table(['Date', 'Shares', 'Part of the company'], l.map((u) => [`${fmt(u.date, 'year')}<small>${u.date < now.day ? 'Passed' : 'Still to come'}${u.url ? `, <a href="${esc(u.url)}" rel="nofollow noopener">SEC filing</a>` : ''}</small>`, u.shares ? L.num(u.shares / 1e6, 1) + ' million' : esc(u.text), u.part ? `about ${L.num(u.part, u.part < 1 ? 1 : 0)}%` : 'Not worked out']), 'stack')}
+<p>They may sell from then. It does not mean they will. ${us.steps[r.t] ? `<a href="${base}us/lockups/${r.slug}/">The full ${esc(r.n)} lock-up schedule</a>. ` : ''}<a href="${base}guides/us-lock-ups/">How lock-ups work</a></p></section>`;
 }
 
 module.exports = function usPage(r, c, us, data, now) {
   const g = us.group[r.g], i = r.ipo, title = r.n, peers = g.list.filter((x) => x !== r).sort((a, b) => (b.mc || 0) - (a.mc || 0)).slice(0, 6);
   const first = r.first || (i && i.listPrice), acc = c && c.accounts ? accounts(c, true) : c && c.numbers ? paras(c.numbers) : money(r), watch = (c && c.watch) || r.watch, what = (c && c.what) || r.what;
-  const facts = [['Latest price', `${usd(r.last)} (${fmt(r.asOf)})`], ['Against the offer', r.ret == null ? null : pct(r.ret)], ['Whole company at that price', U.usd(r.mc)], ['Raised in the IPO', r.raised ? U.usd(r.raised) + (r.raisedNote ? `, ${r.raisedNote}` : '') : null], ['Exchange', r.ex || (i && i.exchange)], ['Ticker', r.t], ['Industry', g.name], ['Staff', r.staff ? L.num(r.staff) : null], ['Legal name', r.legal === r.n ? null : r.legal]];
+  const facts = [['Latest price', `${usd(r.last)} (${fmt(r.asOf)})`], ['Change since the offer', r.ret == null ? null : pct(r.ret)], ['Value of the whole company', U.usd(r.mc)], ['Raised in the IPO', r.raised ? U.usd(r.raised) + (r.raisedNote ? `, ${r.raisedNote}` : '') : null], ['Exchange', r.ex || (i && i.exchange)], ['Ticker', r.t], ['Industry', g.name], ['Staff', r.staff ? L.num(r.staff) : null], ['Legal name', r.legal === r.n ? null : r.legal]];
   const src = [...(i ? L.sources(i, c) : []), ...(r.source ? [r.source] : []), { name: 'Stock Analysis', url: `https://stockanalysis.com/stocks/${r.t.toLowerCase()}/` }];
   return {
     path: `ipo/${r.slug}/`, nav: 'us', kind: 'Article', updated: us.asOf, about: [r.legal, `${(r.ex || (i && i.exchange) || '').toUpperCase()}:${r.t}`], crumb: title, trail: [['us/', 'US IPOs'], [`us/${g.slug}/`, g.name]],
@@ -65,13 +66,15 @@ module.exports = function usPage(r, c, us, data, now) {
         ['accounts', 'Accounts', acc ? `<section id="accounts"><h2>What the accounts show</h2>${acc}</section>` : ''],
         ['notice', 'Points to notice', watch && watch.length ? `<section id="notice"><h2>Points to notice</h2><dl class="points">${watch.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>` : ''],
         ['lockup', 'Lock-up', locks(r, us, now, base)],
-        ['peers', 'Same industry', `<section id="peers"><h2>Others that listed this year</h2><p><a href="${base}us/${g.slug}/">${g.name}</a>: ${g.list.length} companies.</p>${table(['Company', 'Latest', 'Against offer'], peers.map((x) => [`<a href="${base}ipo/${x.slug}/">${esc(x.n)}</a><small>${esc(x.line)}</small>`, usd(x.last), x.ret == null ? 'See page' : chg(x.ret)]))}</section>`]
+        ['peers', 'Same industry', `<section id="peers"><h2>Others that listed this year</h2><p><a href="${base}us/${g.slug}/">${g.name}</a>: ${g.list.length} companies.</p>${table(['Company', 'Latest', 'Change since offer'], peers.map((x) => [`<a href="${base}ipo/${x.slug}/">${esc(x.n)}</a><small>${esc(x.line)}</small>`, usd(x.last), x.ret == null ? 'See page' : chg(x.ret)]))}</section>`]
       ].filter((s) => s[2]);
       return `<p class="crumb"><a href="${base}us/">US IPOs</a> <span>/</span> <a href="${base}us/${g.slug}/">${g.name}</a></p>
 <h1>${esc(title)} IPO <span class="tick">${esc(r.t)}</span></h1><p class="lead">${esc(r.line)}.</p>
+<p class="short">${r.unusual ? '' : `One share cost ${usd(r.offer)} in the IPO. `}On ${fmt(r.asOf, 'year')} it traded at ${usd(r.last)}${r.unusual || Math.abs(r.ret) < 0.05 ? '' : `, which is ${L.num(Math.abs(r.ret), 1)}% ${r.ret < 0 ? 'lower' : 'higher'}`}.</p>
 <div class="doc"><aside><ol class="steps">${[['Started trading', fmt(r.date, 'year')], ...(r.unusual ? [] : [['Offer price', usd(r.offer)]]), ...(first ? [['First trade', usd(first)]] : [])].map(([k, v]) => `<li><span>${k}</span><b>${v}</b></li>`).join('')}</ol>
 <dl class="side">${facts.filter((f) => f[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></aside>
-<article><nav class="jump" aria-label="On this page">${S.map((s) => `<a href="#${s[0]}">${s[1]}</a>`).join('')}</nav>
+<article>${W.box(['Offer price', 'First trade', 'Value of the whole company', 'Ticker', 'Exchange', 'Insider', 'Lock-in or lock-up'], base)}
+<nav class="jump" aria-label="On this page">${S.map((s) => `<a href="#${s[0]}">${s[1]}</a>`).join('')}</nav>
 ${S.map((s) => s[2]).join('\n')}
 ${i && i.notes.length ? `<section><h2>Also worth knowing</h2><ul>${i.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : ''}
 ${notes(r.slug, true)}

@@ -79,3 +79,8 @@ site/               the finished website (generated)
 
 Put your Disqus short name in `disqusShortname` in `site.config.json` and run `node build.js`. Empty means no comment box.
 In Disqus, open Admin, Settings, Moderation and set pre-moderation to All, so nothing appears until you approve it.
+
+## For beginners
+
+`src/start.js` is the "Start here" page. `src/words.js` holds every plain meaning, used by the glossary, the search box and the
+"What do these words mean?" boxes. Add a new term there before using it on a page.

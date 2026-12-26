@@ -1,0 +1,56 @@
+'use strict';
+/* Plain meanings of IPO words. Used by the glossary, the "What do these words mean?" boxes and the search box. */
+const WORDS = [
+  ['Allotment', 'The step where the registrar decides who gets shares. It usually happens on the working day after bidding closes.'],
+  ['Anchor investor', 'A large institution that buys shares the day before the IPO opens. It must hold half of them for 30 days and the rest for 90.'],
+  ['ASBA', 'Applying through your bank so that the money stays in your account, blocked, until allotment. It keeps earning interest.'],
+  ['Basis of allotment', 'A document from the registrar showing how many applied in each group and how shares were shared out.'],
+  ['Bid', 'Your application for shares: how many you want and the price you will pay.'],
+  ['Blank-cheque company', 'A company with no business of its own. It raises money first and looks for a business to buy afterwards. Also called a SPAC.'],
+  ['Book building', 'Setting the final price by collecting bids within a price band.'],
+  ['Broker', 'The app or firm you buy and sell shares through.'],
+  ['Cut-off price', 'A tick-box for retail bidders that means "I will pay whatever final price is set". It keeps your bid valid.'],
+  ['Demat account', 'The account that holds your shares, much as a bank account holds your money. You need one to apply for an Indian IPO.'],
+  ['DRHP', 'Draft red herring prospectus. The first public document, filed with SEBI months before the IPO. It has no price.'],
+  ['EBITDA', 'Profit before interest, tax, and the yearly write-down of machines and buildings. It is not cash in the bank.'],
+  ['Exchange', 'The market where shares are bought and sold. NSE and BSE are in India. NYSE and Nasdaq are in the US.'],
+  ['Face value', 'A nominal value printed on the share, such as ₹2 or ₹10. It has nothing to do with what the share is worth.'],
+  ['First trade', 'The first price at which the share changed hands on the exchange. It can be far above or below the offer price.'],
+  ['Fixed price issue', 'An IPO with one price and no band. Common among SME issues.'],
+  ['Fresh issue', 'New shares. The money goes to the company.'],
+  ['Grey market premium, GMP', 'An extra price quoted by private dealers before a share lists. No exchange or regulator checks it, and we do not show it.'],
+  ['Insider', 'Someone who held shares before the IPO, such as founders, staff and early investors.'],
+  ['IPO', 'Initial public offering. The first time a company sells its shares to the public.'],
+  ['Issue size', 'The total value of the shares being sold in the IPO.'],
+  ['Listing', 'The first day the share trades on an exchange. In India it is normally three working days after bidding closes.'],
+  ['Lock-in or lock-up', 'A period when insiders have agreed not to sell. When it ends, many more shares can come up for sale.'],
+  ['Lot', 'A fixed bundle of shares in an Indian IPO. You can apply for one lot, two lots and so on, but not for part of one.'],
+  ['Mainboard', 'The main part of NSE and BSE, where larger companies list.'],
+  ['Market maker', 'A broker that must keep offering to buy and sell an SME share for a set period, so that trading does not dry up.'],
+  ['Net worth, or shareholders\' funds', 'What the company owns less what it owes.'],
+  ['NII or HNI', 'Non-institutional investor: anyone bidding for more than ₹2 lakh who is not an institution.'],
+  ['Offer for sale', 'Existing shareholders selling. The money goes to them, not to the company.'],
+  ['Offer price', 'What one share cost in the IPO itself. Most people cannot buy at this price once trading starts.'],
+  ['Order book', 'Work a company has won but not yet done.'],
+  ['Price band', 'The range you can bid in, such as ₹100 to ₹106.'],
+  ['Price-to-earnings, P/E', 'The value of the whole company divided by its yearly profit.'],
+  ['Promoter', 'In India, the people or companies who control the business, usually the founders.'],
+  ['Prospectus', 'The long official document about the company: its business, accounts and risks. Read it before you apply.'],
+  ['QIB', 'Qualified institutional buyer: mutual funds, insurers, foreign funds and banks.'],
+  ['Registrar', 'The firm that processes applications, runs the draw and sends out shares.'],
+  ['Restated accounts', 'Past accounts redone on one consistent basis for the prospectus.'],
+  ['Retail investor', 'An ordinary person buying for themselves. In an Indian IPO, someone bidding for up to ₹2 lakh.'],
+  ['RHP', 'Red herring prospectus. The near-final document, out a few days before the IPO opens. Read this one.'],
+  ['Share', 'A small part of a company. If you own one, you own that part of the business.'],
+  ['SME platform', 'Separate sections of NSE (Emerge) and BSE for smaller companies, with larger minimum bids.'],
+  ['Subscription', 'Bids received divided by shares on offer. "5 times" means five bids for every share.'],
+  ['TCS', 'Tax collected at source. Your bank takes it when you send large sums abroad, and you claim it back in your return.'],
+  ['Ticker', 'The short code for a share on an exchange, such as SPCX for SpaceX.'],
+  ['UPI mandate', 'The request in your UPI app that blocks the money. Your application does not count until you approve it.'],
+  ['Value of the whole company', 'The price of one share multiplied by all the shares there are. Also called market value or market cap.']
+];
+const slug = (t) => t.toLowerCase().replace(/[^a-z]+/g, '-').replace(/-$/, '');
+const mean = (t) => { const w = WORDS.find((x) => x[0] === t); if (!w) throw new Error(`No meaning for "${t}" in src/words.js`); return w[1]; };
+/* A closed box that explains the words used on a page */
+const box = (terms, b) => `<details class="words"><summary>What do these words mean?</summary><dl>${terms.map((t) => `<div><dt>${t}</dt><dd>${mean(t)}</dd></div>`).join('')}</dl><p><a href="${b}guides/glossary/">All IPO words</a></p></details>`;
+module.exports = { WORDS, slug, box, mean };

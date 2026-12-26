@@ -25,7 +25,7 @@ const find = [...raw.list.filter((r) => usText[r.t]).map((r) => [usText[r.t].n, 
   ...data.ipos.filter((i) => !raw.list.some((r) => r.t === i.ticker)).map((i) => [i.name, `${i.market === 'US' ? `${i.ticker}, US, waiting to list` : `India, ${i.board}`}. ${companies[i.slug].line}`, `ipo/${i.slug}/`]),
   ...wait.filed.filter((x) => !x.slug).concat(wait.talked).map((x) => [x.n, `${x.t ? x.t + ', ' : ''}US, waiting to list`, 'us/pipeline/']),
   ...pages.filter((p) => p.group).map((p) => [p.title.split(':')[0], 'US industry', p.path]),
-  ...pages.filter((p) => /^(guides|tools)\/./.test(p.path)).map((p) => [p.title.split(':')[0], p.path.startsWith('g') ? 'Guide' : 'Calculator', p.path])];
+  ...require('./src/pages.js').search];
 const src = (f) => fs.readFileSync(path.join(__dirname, 'src', f), 'utf8');
 const assets = { 'lib.js': src('lib.js'), 'app.js': src('app.js'), 'style.css': src('style.css'),
   'data.js': 'window.IPO_DATA=' + JSON.stringify({ ipos: data.ipos.map(({ sources, check, notes, ...i }) => ({ ...i, k: i.market === 'IN' ? L.keyFigures(companies[i.slug]) : null })), holidays: cfg.holidays, find }) + ';\n' };
