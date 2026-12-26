@@ -80,7 +80,7 @@ test('written text: every IPO has a profile, and advice is refused', () => {
 
 const us = require('../data/us.json'), usText = require('../data/us-text.json'), wait = require('../data/us-pipeline.json'), loadUS = require('../src/us.js');
 test('US data passes the rules, and advice is refused there too', () => {
-  assert.deepStrictEqual(V.validateUS(us, usText, wait, data, null, { ft: require('../data/us-filed-text.json'), news: require('../data/us-news.json'), industry: require('../data/us-industry.json') }), []);
+  assert.deepStrictEqual(V.validateUS(us, usText, wait, data, null, { ft: require('../data/us-filed-text.json'), news: require('../data/us-news.json'), industry: require('../data/us-industry.json'), notes: require('../data/us-notes.json') }), []);
   const t = Object.keys(usText)[5];
   assert.match(V.validateUS(us, { ...usText, [t]: { ...usText[t], what: ['You should buy this'] } }, wait, data).join(), /opinion/);
 });
@@ -106,7 +106,7 @@ test('every page has a title and description that fit in search results, and val
   const read = (f) => require('../data/' + f + '.json'), cfg = { siteName: 'US IPO Tracker', baseUrl: 'https://x.test' }, { graph, title, desc } = require('../src/seo.js');
   assert.equal(title('x'.repeat(61), 'short'), 'short');
   assert.equal(desc('One.', 'y'.repeat(158), 'Two.'), 'One. Two.');
-  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups'), ft: read('us-filed-text'), news: read('us-news'), industry: read('us-industry'), prices: read('us-prices') }, cfg, L.nowIST()).filter((p) => !p.absolute);
+  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups'), ft: read('us-filed-text'), news: read('us-news'), industry: read('us-industry'), prices: read('us-prices'), notes: read('us-notes') }, cfg, L.nowIST()).filter((p) => !p.absolute);
   const seen = new Set(), paths = new Set(pages.map((p) => p.path));
   for (const p of pages) {
     assert.ok(p.title.length <= 60, `title too long: ${p.title}`);
@@ -153,4 +153,10 @@ test('price charts: every company has closes that end at its latest price', () =
 test('sales under a million keep their detail, so growth is not lost to rounding', () => {
   const { latest, cash } = require('../src/us-extra.js'), x = latest(us.list.find((r) => r.t === 'FRVO').q);
   assert.equal(cash(0.116, 'USD'), '$116,000'); assert.ok(x.before == null || x.sales >= 1 || x.sales !== x.before);
+});
+
+test('news is told on our own pages, with no links to news sites', () => {
+  const X = require('../src/us-extra.js'), notes = require('../data/us-notes.json'), x = loadUS(us, usText, data.ipos, { notes, industry: require('../data/us-industry.json') });
+  const html = X.feed(X.headlines(x, x.list, 200, 9)) + x.industry.map(X.item).join('');
+  assert.ok(html.length > 5000); assert.doesNotMatch(html, /href="https?:/);
 });

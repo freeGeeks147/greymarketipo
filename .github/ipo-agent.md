@@ -57,7 +57,13 @@ At weekends markets are shut: steps 1, 2 and 9 are enough unless something impor
    (what it does, no full stop), `from` (country). Large or well-known ones go in `data/us-pipeline.json` instead, or get `"big": true`.
 11. The script drops companies after twelve months and names them. Remove links to them from `data/briefing.json` and other text.
    The build and the tests say if a link is left over. Year labels on the pages change by themselves.
-12. Headlines are filtered by `src/headlines.js`. If a tip, a rating or a price target gets through, tell the owner in the summary.
+12. **Company news.** The site shows news in our own words and never links to news sites. The script writes stories we have not told yet to
+   `.news-queue.txt`, with their opening lines. For each one that matters, add an entry at the top of that company's list in
+   `data/us-notes.json`: `d`, `text`, `src` (the site's name, or `Company announcement` for a press release), `url` (kept for checking, not shown).
+   One or two short plain sentences, up to 240 letters, only facts found in the story. If the opening lines are not enough, open the story or leave it out.
+   Explain medical and technical words. Skip conferences, awards, staff changes below the top and anything with a rating. Keep up to four entries
+   for each company and drop the oldest. Set `checked` to today even if nothing was added.
+13. Headlines are filtered by `src/headlines.js`. If a tip, a rating or a price target gets through, tell the owner in the summary.
 
 ## Rules
 

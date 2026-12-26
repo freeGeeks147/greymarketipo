@@ -71,6 +71,8 @@ function validateUS(us, text, wait, data, steps, more) {
     scan('us-filed-text', more.ft); scan('us-industry', more.industry); scan('us-news', more.news);
     for (const [t, x] of Object.entries(more.ft)) if (!x.n || !x.line || !(G.includes(x.g) || x.g === 'other')) errors.push(`${t}: needs n, line and a known group g in us-filed-text.json`);
     for (const x of more.industry.items) if (!DATE.test(x.d || '') || !x.title || !x.text || !x.src || !/^https:/.test(x.url || '') || !G.includes(x.g)) errors.push(`us-industry: incomplete item ${x.title}`);
+    scan('us-notes', more.notes || {});
+    for (const [t, l] of Object.entries((more.notes || { by: {} }).by)) for (const x of l) if (!DATE.test(x.d || '') || !x.text || x.text.length > 240 || !x.src) errors.push(`us-notes ${t}: needs d, src and a text of up to 240 letters: ${x.text}`);
     for (const [t, v] of Object.entries(more.news.by)) for (const x of v.news) if (!okTitle(x.title) || !DATE.test(x.d) || !/^https:/.test(x.url)) errors.push(`us-news ${t}: headline not allowed: ${x.title}`);
   }
   for (const [t, s] of Object.entries(steps || {})) if (t !== 'checked') { scan(`us-lockups ${t}`, s); if (!us.list.some((r) => r.t === t) || !text[t]) errors.push(`us-lockups: no company ${t}`); if (s.rows.some((x) => !(x.when || DATE.test(x.date || '')) || !x.who) || (s.sources || []).length < 2) errors.push(`us-lockups ${t}: incomplete`); }

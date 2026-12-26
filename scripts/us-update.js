@@ -81,12 +81,17 @@ function halves(q) {
   return out;
 }
 /* Headlines and company reports from a company's page. Titles, dates and links only. */
-function stories(p, name) {
+/* Stories that are newer than our own summaries, with their opening lines, for whoever writes data/us-notes.json. Kept out of the repository. */
+const QUEUE = [], NOTES = path.join(__dirname, '..', 'data', 'us-notes.json'), TOLD = fs.existsSync(NOTES) ? JSON.parse(fs.readFileSync(NOTES, 'utf8')) : { checked: SINCE, by: {} };
+function stories(p, name, t) {
   const at = p.indexOf('news:{exp:'), v = at < 0 ? [] : after(p, 'data:', at) || [], own = about(name), news = [], reports = [];
   for (const x of v) {
     const d = iso(x.time), title = String(x.title || '').trim(), url = /^\//.test(x.url || '') ? HOST + x.url : x.url; if (!d || !/^https:\/\//.test(url || '')) continue;
     if (x.source === 'Filings') { const [kind, period] = report(title); if (kind) reports.push({ d, kind, period, url }); continue; }
-    if (d >= SINCE && x.source !== 'Transcripts' && okTitle(title) && own(title) && !news.some((n) => Math.abs(new Date(n.d) - new Date(d)) < 3 * 864e5 && same(n.title, title))) news.push({ d, title, src: x.source, url });
+    if (d >= SINCE && x.source !== 'Transcripts' && okTitle(title) && own(title) && !news.some((n) => Math.abs(new Date(n.d) - new Date(d)) < 3 * 864e5 && same(n.title, title))) {
+      news.push({ d, title, src: x.source, url });
+      if (d >= TOLD.checked && !(TOLD.by[t] || []).some((n) => n.url === url)) QUEUE.push(`${t} | ${d} | ${x.source} | ${title} | ${String(x.text || '').slice(0, 400)} | ${url}`);
+    }
   }
   return { news: news.slice(0, 6), reports: reports.slice(0, 6) };
 }
@@ -104,7 +109,7 @@ function stories(p, name) {
   const one = async (x) => {
     const u = `${HOST}/stocks/${x.s.toLowerCase()}/`, k = x.s.toLowerCase();
     const [p, h, fin, qp, st] = await Promise.all([get(u, 's/' + k), get(`${HOST}/api/symbol/s/${x.s}/history?range=1Y&period=Daily`, 's/' + k + '-d'), get(u + 'financials/', 's/' + k + '-f'), get(u + 'financials/?p=quarterly', 's/' + k + '-q'), get(u + 'statistics/', 's/' + k + '-s')]);
-    if (p) by[x.s] = stories(p, (text[x.s] || {}).n || x.n); else if (oldNews.by[x.s]) by[x.s] = oldNews.by[x.s];
+    if (p) by[x.s] = stories(p, (text[x.s] || {}).n || x.n, x.s); else if (oldNews.by[x.s]) by[x.s] = oldNews.by[x.s];
     const due = iso(m1(p, /earningsDate:"([^"]+)"/) || '');
     const info = Object.fromEntries((after(p, 'infoTable:') || []).map((r) => [r.t, r.v]));
     let v = []; try { v = JSON.parse(h).data.filter((d) => d.t >= x.ipoDate && d.c > 0); } catch { /* keep yesterday's */ }
@@ -125,7 +130,7 @@ function stories(p, name) {
     const p = await get(`${HOST}/stocks/${x.s.toLowerCase()}/`, 'p/' + x.s.toLowerCase());
     if (!p) return pipeline.push(wasP[x.s] || { t: x.s, n: x.n, filed: x.filingDate, range: x.ipoPriceRange || null, shares: x.sharesOffered || null });
     const info = Object.fromEntries((after(p, 'infoTable:') || []).map((r) => [r.t, r.v])), c = (after(p, 'financialChart:') || []).filter((r) => r.revenue != null || r.earnings != null).pop();
-    by[x.s] = stories(p, (ft[x.s] || told[x.s] || {}).n || x.n);
+    by[x.s] = stories(p, (ft[x.s] || told[x.s] || {}).n || x.n, x.s);
     pipeline.push({ t: x.s, n: x.n, filed: x.filingDate, range: x.ipoPriceRange || null, shares: x.sharesOffered || null, paper: m1(p, /\{url:"(https:\/\/www\.sec\.gov\/Archives\/[^"]+)"[^{}]*IPO Registration Document/), industry: info.Industry || null, country: info.Country || m1(p, /country:"([^"]+)"/) || null, staff: +String(info.Employees || '').replace(/,/g, '') || null,
       cik: m1(p, /cik:"0*(\d+)"/) || null, fin: c ? { year: String(c.year), sales: mil(c.revenue), net: mil(c.earnings), cur: m1(p, /financial:"(\w+)"/) || 'USD' } : null });
   };
@@ -139,6 +144,8 @@ function stories(p, name) {
   for (const [t, v] of Object.entries(prices)) { const on = Object.fromEntries(v.map((d) => [d.t, d.c])), a = days.indexOf(v[v.length - 1].t); row[t] = { from: days[a], c: days.slice(a, days.indexOf(v[0].t) + 1).map((d) => on[d] || null) }; }
   const lines = Object.entries({ ...keepPrices, ...row }).sort(([a], [b]) => a.localeCompare(b)).map(([t, v]) => `${JSON.stringify(t)}: ${JSON.stringify(v)}`);
   fs.writeFileSync(PRICES, `{ "days": ${JSON.stringify(days)},\n"by": {\n${lines.join(',\n')}\n} }\n`);
+  fs.writeFileSync(path.join(__dirname, '..', '.news-queue.txt'), QUEUE.sort().join('\n') + '\n');
+  if (QUEUE.length) console.log(`${QUEUE.length} new stories in .news-queue.txt to sum up in data/us-notes.json.`);
   const need = out.filter((o) => !text[o.t]).map((o) => o.t);
   console.log(`${out.length} companies, ${unlocks.length} lock-up dates, ${pipeline.length} filings.` + (need.length ? ` Write an entry in data/us-text.json for: ${need.join(', ')}.` : ''));
   const nf = pipeline.filter((o) => !ft[o.t] && !told[o.t]).map((o) => o.t), gone = old.list.filter((o) => !mine.has(o.t)).map((o) => o.t);

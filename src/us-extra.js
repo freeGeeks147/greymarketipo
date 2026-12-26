@@ -20,19 +20,19 @@ const reported = (n, to) => { const r = ((n || {}).reports || []).filter((x) => 
 const gap = (q, n) => q.to.slice(0, n - 1).some((d, k) => (new Date(d) - new Date(q.to[k + 1])) / 864e5 > (/^H/.test(q.name[k]) ? 200 : 100));
 const sec = (cik) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=&dateb=&owner=include&count=40`;
 
-const feed = (items, name) => `<ul class="feed">${items.map((x) => `<li>${name ? name(x) : ''}${ext(x.url, x.title)}<small>${esc(x.src)}, ${fmt(x.d, 'year')}</small></li>`).join('')}</ul>`;
+const feed = (items, name) => `<ul class="feed">${items.map((x) => `<li>${name ? name(x) : ''}${esc(x.text)}<small>${fmt(x.d, 'year')}. ${esc(x.src)}</small></li>`).join('')}</ul>`;
 function companyNews(t, us) {
-  const n = (us.news[t] || {}).news || [];
-  return `<section id="news"><h2>Latest news</h2>${n.length ? `${feed(n.slice(0, 5))}<p><small>Headlines belong to the sites they link to. We leave out share tips and price targets.</small></p>` : '<p>No news we can show from the last twelve months.</p>'}</section>`;
+  const n = us.notes[t] || [];
+  return `<section id="news"><h2>Latest news</h2>${n.length ? `${feed(n.slice(0, 5))}` : '<p>No recent news.</p>'}</section>`;
 }
-/* Newest headlines, one for each company, so that no single company fills the list */
+/* Newest news in our own words, one item for each company, so that no single company fills the list */
 function headlines(us, rows, n, each = 1) {
-  const all = rows.flatMap((r) => ((us.news[r.t] || {}).news || []).slice(0, each).map((x) => ({ ...x, r })));
+  const all = rows.flatMap((r) => (us.notes[r.t] || []).slice(0, each).map((x) => ({ ...x, r })));
   return all.sort((a, b) => b.d.localeCompare(a.d)).slice(0, n);
 }
 const tag = (b) => (x) => `<span>${x.r.slug ? `<a href="${b}ipo/${x.r.slug}/">${esc(x.r.n)}</a>` : esc(x.r.n)}</span>`;
 const industry = (us, g) => us.industry.filter((x) => !g || x.g === g).sort((a, b) => b.d.localeCompare(a.d));
-const item = (x) => `<p><b>${esc(x.title)}.</b> ${esc(x.text)} <small>${ext(x.url, x.src)}, ${fmt(x.d, 'year')}</small></p>`;
+const item = (x) => `<p><b>${esc(x.title)}.</b> ${esc(x.text)} <small>${fmt(x.d, 'year')}. ${esc(x.src)}</small></p>`;
 
 /* Results table */
 const resultRows = (us, rows) => rows.map((r) => ({ r, x: latest(r.q), p: r.q && reported(us.news[r.t], r.q.to[0]) })).filter((o) => o.x).map((o) => ({ ...o, d: o.p ? o.p.d : null })).sort((a, b) => (b.d || b.x.to).localeCompare(a.d || a.x.to));

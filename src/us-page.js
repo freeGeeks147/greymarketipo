@@ -90,8 +90,8 @@ ${fold('More about the accounts', deep + (rep.length > 1 ? `<h3>All reports</h3>
 }
 function events(r, us, now, base) {
   const coming = [...us.unlocks.filter((u) => u.t === r.t && u.date >= now.day).slice(0, 1).map((u) => [u.date, `Insiders may sell${u.shares ? ` ${L.num(u.shares / 1e6, 1)} million shares` : ''}${u.part ? `, about ${L.num(u.part, u.part < 1 ? 1 : 0)}% of the company` : ''}`]), ...(r.due && r.due >= now.day ? [[r.due, 'Next results expected']] : [])].sort((a, b) => a[0].localeCompare(b[0]));
-  const n = (us.news[r.t] || {}).news || [];
-  return `<section class="card" id="news"><h2>News and dates</h2>${coming.length ? `<ul class="coming">${coming.map(([d, t]) => `<li><b>${fmt(d, 'year')}</b> ${t}</li>`).join('')}</ul>` : ''}${n.length ? X.feed(n.slice(0, 2)) : '<p>No recent news that we can show.</p>'}${n.length > 2 ? fold(`${n.length - 2} more ${n.length > 3 ? 'headlines' : 'headline'}`, X.feed(n.slice(2))) : ''}${fold('When insiders can sell', locks(r, us, now, base), 'lockup')}</section>`;
+  const n = us.notes[r.t] || [];
+  return `<section class="card" id="news"><h2>News and dates</h2>${coming.length ? `<ul class="coming">${coming.map(([d, t]) => `<li><b>${fmt(d, 'year')}</b> ${t}</li>`).join('')}</ul>` : ''}${n.length ? X.feed(n.slice(0, 2)) : '<p>No recent news.</p>'}${n.length > 2 ? fold('Older news', X.feed(n.slice(2))) : ''}${fold('When insiders can sell', locks(r, us, now, base), 'lockup')}</section>`;
 }
 function range(r) {
   if (!r.hi || !r.lo || r.hi <= r.lo) return '';
