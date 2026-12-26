@@ -52,7 +52,7 @@ function validate(data) {
   for (const l of data.listed) if (!DATE.test(l.date) || !(l.issue > 0) || !(l.list > 0) || !l.source) errors.push(`listed ${l.name}: incomplete`);
   return errors;
 }
-function validateUS(us, text, wait, data, steps) {
+function validateUS(us, text, wait, data, steps, more) {
   const errors = [], slugs = new Set(data.ipos.filter((i) => !us.list.some((r) => r.t === i.ticker)).map((i) => i.slug)), G = Object.keys(require('./us.js').GROUPS);
   const scan = (where, v) => { if (typeof v === 'string') { if (!/^https?:/.test(v)) for (const [re, what] of BANNED) if (re.test(v)) errors.push(`${where}: text contains ${what}`); } else if (v && typeof v === 'object') Object.values(v).forEach((x) => scan(where, x)); };
   for (const [t, x] of Object.entries(text)) {
@@ -66,6 +66,13 @@ function validateUS(us, text, wait, data, steps) {
   for (const r of us.list) if (!DATE.test(r.date) || !(r.offer > 0) || !(r.last > 0)) errors.push(`${r.t}: price or date missing in us.json`);
   for (const x of wait.filed) if (!x.what || !G.includes(x.g) || !DATE.test(x.filed)) errors.push(`${x.n}: incomplete in us-pipeline.json`);
   scan('us-pipeline', wait);
+  if (more) {
+    const { okTitle } = require('./headlines.js');
+    scan('us-filed-text', more.ft); scan('us-industry', more.industry); scan('us-news', more.news);
+    for (const [t, x] of Object.entries(more.ft)) if (!x.n || !x.line || !(G.includes(x.g) || x.g === 'other')) errors.push(`${t}: needs n, line and a known group g in us-filed-text.json`);
+    for (const x of more.industry.items) if (!DATE.test(x.d || '') || !x.title || !x.text || !x.src || !/^https:/.test(x.url || '') || !G.includes(x.g)) errors.push(`us-industry: incomplete item ${x.title}`);
+    for (const [t, v] of Object.entries(more.news.by)) for (const x of v.news) if (!okTitle(x.title) || !DATE.test(x.d) || !/^https:/.test(x.url)) errors.push(`us-news ${t}: headline not allowed: ${x.title}`);
+  }
   for (const [t, s] of Object.entries(steps || {})) if (t !== 'checked') { scan(`us-lockups ${t}`, s); if (!us.list.some((r) => r.t === t) || !text[t]) errors.push(`us-lockups: no company ${t}`); if (s.rows.some((x) => !(x.when || DATE.test(x.date || '')) || !x.who) || (s.sources || []).length < 2) errors.push(`us-lockups ${t}: incomplete`); }
   return errors;
 }

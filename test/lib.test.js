@@ -80,7 +80,7 @@ test('written text: every IPO has a profile, and advice is refused', () => {
 
 const us = require('../data/us.json'), usText = require('../data/us-text.json'), wait = require('../data/us-pipeline.json'), loadUS = require('../src/us.js');
 test('US data passes the rules, and advice is refused there too', () => {
-  assert.deepStrictEqual(V.validateUS(us, usText, wait, data), []);
+  assert.deepStrictEqual(V.validateUS(us, usText, wait, data, null, { ft: require('../data/us-filed-text.json'), news: require('../data/us-news.json'), industry: require('../data/us-industry.json') }), []);
   const t = Object.keys(usText)[5];
   assert.match(V.validateUS(us, { ...usText, [t]: { ...usText[t], what: ['You should buy this'] } }, wait, data).join(), /opinion/);
 });
@@ -106,7 +106,7 @@ test('every page has a title and description that fit in search results, and val
   const read = (f) => require('../data/' + f + '.json'), cfg = { siteName: 'US IPO Tracker', baseUrl: 'https://x.test' }, { graph, title, desc } = require('../src/seo.js');
   assert.equal(title('x'.repeat(61), 'short'), 'short');
   assert.equal(desc('One.', 'y'.repeat(158), 'Two.'), 'One. Two.');
-  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups') }, cfg, L.nowIST()).filter((p) => !p.absolute);
+  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups'), ft: read('us-filed-text'), news: read('us-news'), industry: read('us-industry') }, cfg, L.nowIST()).filter((p) => !p.absolute);
   const seen = new Set(), paths = new Set(pages.map((p) => p.path));
   for (const p of pages) {
     assert.ok(p.title.length <= 60, `title too long: ${p.title}`);
@@ -121,4 +121,21 @@ test('every explained word is unique and its search link works', () => {
   const { WORDS, slug } = require('../src/words.js'), ids = WORDS.map((w) => slug(w[0]));
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(WORDS.map((w) => w[0].toLowerCase()), WORDS.map((w) => w[0].toLowerCase()).sort((a, b) => a.localeCompare(b)));
+});
+
+test('headlines with tips, ratings, adverts or price chatter are refused', () => {
+  const { okTitle, same } = require('../src/headlines.js');
+  for (const t of ['Csquare price target raised to $30 at TD Cowen', 'Csquare initiated with a Buy at Jefferies', '3 IPO stocks to buy now', 'Rosen Law Firm reminds investors of deadline', 'Csquare rises 13.8%', 'Is Anthropic stock undervalued?']) assert.ok(!okTitle(t), t);
+  for (const t of ['Fervo Energy secures $4.8B conditional commitment from Department of Energy', 'SK Hynix says it will invest $10 billion in AI, semiconductors', 'Csquare Reports Third Quarter 2026 Results and Business Highlights']) assert.ok(okTitle(t), t);
+  assert.ok(same('SK Hynix to invest $10B in AI, semiconductor fund', 'SK Hynix says it will invest $10 billion in AI, semiconductors'));
+});
+test('a quarter is compared with the same quarter a year before', () => {
+  const { latest } = require('../src/us-extra.js');
+  const x = latest({ name: ['Q3 2026', 'Q2 2026', 'Q3 2025'], to: ['2026-09-30', '2026-06-30', '2025-09-30'], sales: [150, 120, 100], net: [-5, 1, 2], cur: 'USD' });
+  near(x.grow, 50); assert.equal(x.was, 2);
+  assert.equal(latest({ name: ['Q3 2026'], to: ['2026-09-30'], sales: [150], net: null, cur: 'USD' }).grow, null);
+});
+test('companies older than twelve months can drop out without breaking the pages', () => {
+  const keep = us.list.slice(0, 40), past = us.list.slice(40), x = loadUS({ ...us, list: keep, past }, usText, data.ipos);
+  assert.ok(x.ref.MANE && !x.by.MANE && x.ref.MANE.slug === null);
 });

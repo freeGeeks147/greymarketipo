@@ -4,13 +4,13 @@ const L = require('./lib.js');
 const { table } = require('./ipo-page.js');
 const { chg, usd } = require('./us-page.js');
 const { esc, pct } = L;
-const go = (b, r) => `<a href="${b}ipo/${r.slug}/">${esc(r.n)}</a>`;
+const go = (b, r) => !r.slug ? esc(r.n) : `<a href="${b}ipo/${r.slug}/">${esc(r.n)}</a>`;
 
 module.exports = [
   { us: true, path: 'guides/us-first-day/', name: 'Offer price, first trade, first close', blurb: 'Why the price in the news is not the price you pay.', title: 'US IPO first day: offer price, first trade, first close',
     desc: 'The difference between a US IPO\'s offer price, first trade and first close, with real examples from 2026.',
     body: (b, x) => {
-      const l = x.us.list.filter((r) => r.first && r.day1 && !r.unusual).sort((p, q) => q.first / q.offer - p.first / p.offer), up = l.filter((r) => r.first > r.offer), under = up.filter((r) => r.last < r.first), c = x.us.by.CBRS;
+      const l = x.us.list.filter((r) => r.first && r.day1 && !r.unusual).sort((p, q) => q.first / q.offer - p.first / p.offer), up = l.filter((r) => r.first > r.offer), under = up.filter((r) => r.last < r.first), c = x.us.ref.CBRS;
       return `<p class="lead">A new US share has three prices on its first day. Most headlines use the first. You can usually get only the second.</p>
 <h2>The offer price</h2><p>The night before trading, the banks set one price and hand the shares to their customers, mostly large funds. ${go(b, c)} was sold at ${usd(c.offer)}.</p>
 <h2>The first trade</h2><p>Next morning everyone else can bid. The exchange waits until buyers and sellers can be matched, often an hour or more after the market opens, and then the first trade happens. For ${c.n} it was ${usd(c.first)}, so someone buying then paid ${pct((c.first / c.offer - 1) * 100)} more than the funds had the night before.</p>
@@ -23,7 +23,7 @@ ${table(['Company', 'Offer', 'First trade', 'First close', 'Latest', 'Since firs
   { us: true, path: 'guides/us-ipo-gmp/', name: 'Do US IPOs have a GMP or a lot size?', blurb: 'Two Indian ideas that do not carry over.', title: 'US IPO GMP and lot size: do they exist?',
     desc: 'US IPOs have no GMP like Indian ones and no fixed lot size. What Americans mean by grey market, what to look at instead, and the smallest order.',
     body: (b, x) => {
-      const a = x.us.by.ANT, s = x.us.by.SPCX, f = (r) => r.first || (r.ipo && r.ipo.listPrice);
+      const a = x.us.ref.ANT, s = x.us.ref.SPCX, f = (r) => r.first || (r.ipo && r.ipo.listPrice);
       return `<p class="lead">No. A US IPO has no grey market premium of the Indian kind, and no fixed lot size either.</p>
 <h2>Why there is no GMP</h2><p>In India there are several days between bidding and listing. Private dealers use that gap to trade applications and shares that have not been allotted yet, and the extra price they quote is called GMP.</p><p>In the US the gap is about one night. Banks set the price in the evening, hand out the shares, and trading starts the next day. There is little time for a private market to form. Anyone showing you a "US IPO GMP" is not quoting an exchange, and there is no official figure to check it against.</p><p>Some websites do let people trade stakes in private companies, or bets on them, before they list. Those are separate products. They are not the IPO shares.</p>
 <h2>"Grey market" means something else in America</h2><p>There, the words usually describe shares that trade outside the exchanges with no broker publishing a price. It has nothing to do with a new listing.</p>
@@ -39,7 +39,7 @@ ${table(['Company', 'Offer', 'First trade', 'First close', 'Latest', 'Since firs
       return `<p class="lead">In most IPOs only a small part of the company is sold. The rest belongs to founders, staff and early investors, who promise to wait before selling.</p>
 <h2>Why it exists</h2><p>If everyone could sell on the first day, buyers would worry about a flood of shares. So the banks ask insiders to sign a lock-up. It is a private agreement, not a law. 180 days is the most common length.</p>
 <h2>How large it can be</h2>${table(['Company', 'Date', 'Part of the company'], u.map((q) => [go(b, q.r), L.fmt(q.date, 'year'), `about ${L.num(q.part, 0)}%`]))}<p>Compare that with the shares already trading. When most of a company is freed in one day, the number that could be sold may grow several times over.</p>
-<h2>It does not always end on day 180</h2><p>Some companies free part of the shares after results are published, or if the price stays above a level. ${go(b, x.us.by.BSP)} insiders were freed in November, before the usual 180 days. ${go(b, x.us.by.ANT)} and ${go(b, x.us.by.SPCX)} release theirs in steps.</p>
+<h2>It does not always end on day 180</h2><p>Some companies free part of the shares after results are published, or if the price stays above a level. ${go(b, x.us.ref.BSP)} insiders were freed in November, before the usual 180 days. ${go(b, x.us.ref.ANT)} and ${go(b, x.us.ref.SPCX)} release theirs in steps.</p>
 <h2>What happens on the day</h2><p>Sometimes nothing. Everyone has known the date for months, so some people sell in advance. Large owners often sell later, in one arranged sale that is announced in a filing.</p>
 <h2>Where to find the date</h2><p>Open the final prospectus on SEC EDGAR and look for "Shares Eligible for Future Sale" and "Underwriting". Both give the length and any early release. <a href="${b}us/lockups/">Our list of dates</a></p>`;
     } },
@@ -47,8 +47,8 @@ ${table(['Company', 'Offer', 'First trade', 'First close', 'Latest', 'Since firs
     desc: 'What an S-1 is, how it differs from an F-1 and a 424B4, and six sections to read first.',
     body: (b, x) => `<p class="lead">An S-1 is the document a company files before it can sell shares in the US. It is long and written by lawyers, but you can learn a lot from six parts.</p>
 <h2>Which document is which</h2>${table(['Name', 'What it is'], [['S-1', 'First filing by an American company'], ['F-1', 'The same thing for a foreign company'], ['S-1/A or F-1/A', 'A changed version. The price range usually appears in one of these'], ['424B4', 'The final version, with the real price. Read this one if it exists']]).replace(/ class="n"/g, '')}
-<h2>1. The summary box called "The Offering"</h2><p>How many shares are sold, who is selling them and how many will exist afterwards. If "selling stockholders" are most of it, most of the money goes to them. At ${go(b, x.us.by.INIO)} the company received none of it.</p>
-<h2>2. Use of proceeds</h2><p>What the company will do with its share of the money. Paying off debt is different from building something new. ${go(b, x.us.by.BOBS)} used it to repay a loan that had funded a payment to its owners.</p>
+<h2>1. The summary box called "The Offering"</h2><p>How many shares are sold, who is selling them and how many will exist afterwards. If "selling stockholders" are most of it, most of the money goes to them. At ${go(b, x.us.ref.INIO)} the company received none of it.</p>
+<h2>2. Use of proceeds</h2><p>What the company will do with its share of the money. Paying off debt is different from building something new. ${go(b, x.us.ref.BOBS)} used it to repay a loan that had funded a payment to its owners.</p>
 <h2>3. Risk factors</h2><p>Most are standard. Read the headings and stop at any with a name or number in it, such as "Two customers made up 86% of our revenue". The words "substantial doubt" and "going concern" mean the company may run out of money.</p>
 <h2>4. Management's discussion</h2><p>Known as MD&A. This is where the company explains why sales or losses changed. Look for growth that came from buying other companies.</p>
 <h2>5. Principal stockholders</h2><p>Who owns it, and how many votes they have. Some founders hold shares with ten or more votes each, so they can win any vote while owning far less than half.</p>
@@ -63,7 +63,7 @@ ${table(['Company', 'Offer', 'First trade', 'First close', 'Latest', 'Since firs
 <p>A study by the industry group BIO of trials from 2011 to 2020 found that about 8 in 100 drugs entering phase 1 were finally approved. For those entering phase 3 it was a little over half. <a href="https://www.bio.org/clinical-development-success-rates-and-contributing-factors-2011-2020" rel="nofollow noopener">BIO's report</a></p>
 <h2>How long the money lasts</h2><p>Divide the cash by what the company used up in a year. When it gets low, it sells more shares, and each old share owns a smaller part.</p>
 ${table(['Company', 'Cash', 'Used in a year', 'Lasts about'], l.map(([r, y]) => [go(b, r), `$${L.num(r.fin.cash, 0)} million`, `$${L.num(-r.fin.fcf, 0)} million`, y > 10 ? 'Over 10 years' : `${L.num(y, 1)} years`]))}<p><small>Latest accounts, for companies whose accounts include the IPO money. Spending usually rises as trials get larger.</small></p>
-<h2>When the next result is due</h2><p>One announcement can double a share or cut it to a fraction overnight. ${go(b, x.us.by.MANE)} is ${pct(x.us.by.MANE.ret)} since its offer, mostly because of trial results. The prospectus and the company's news page say when results are expected.</p>
+<h2>When the next result is due</h2><p>One announcement can double a share or cut it to a fraction overnight. ${go(b, x.us.ref.MANE)} is ${pct(x.us.ref.MANE.ret)} since its offer, mostly because of trial results. The prospectus and the company's news page say when results are expected.</p>
 <h2>Who else is making it</h2><p>Several companies often chase the same target, and the first is not always the best. The "Competition" part of the prospectus names the others.</p><p><a href="${b}us/${g.slug}/">All ${g.list.length} drug and biotech listings</a></p>`;
     } }
 ];

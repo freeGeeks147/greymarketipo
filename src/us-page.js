@@ -4,6 +4,7 @@ const L = require('./lib.js');
 const U = require('./us.js');
 const S0 = require('./seo.js');
 const W = require('./words.js');
+const X = require('./us-extra.js');
 const ipoPage = require('./ipo-page.js');
 const { bars, table, paras, notes, accounts } = ipoPage;
 const { esc, fmt, pct } = L;
@@ -56,19 +57,21 @@ module.exports = function usPage(r, c, us, data, now) {
   const facts = [['Latest price', `${usd(r.last)} (${fmt(r.asOf)})`], ['Change since the offer', r.ret == null ? null : pct(r.ret)], ['Value of the whole company', U.usd(r.mc)], ['Raised in the IPO', r.raised ? U.usd(r.raised) + (r.raisedNote ? `, ${r.raisedNote}` : '') : null], ['Exchange', r.ex || (i && i.exchange)], ['Ticker', r.t], ['Industry', g.name], ['Staff', r.staff ? L.num(r.staff) : null], ['Legal name', r.legal === r.n ? null : r.legal]];
   const src = [...(i ? L.sources(i, c) : []), ...(r.source ? [r.source] : []), { name: 'Stock Analysis', url: `https://stockanalysis.com/stocks/${r.t.toLowerCase()}/` }];
   return {
-    path: `ipo/${r.slug}/`, nav: 'us', kind: 'Article', updated: us.asOf, about: [r.legal, `${(r.ex || (i && i.exchange) || '').toUpperCase()}:${r.t}`], crumb: title, trail: [['us/', 'US IPOs'], [`us/${g.slug}/`, g.name]],
+    path: `ipo/${r.slug}/`, nav: 'us', kind: 'Article', updated: us.asOf, about: [r.legal, `${(r.ex || (i && i.exchange) || '').toUpperCase()}:${r.t}`], crumb: title, trail: [[`us/${g.slug}/`, g.name]],
     title: S0.title(...(us.unlocks.some((u) => u.t === r.t && u.date >= now.day) ? [`${title} (${r.t}) IPO: share price, lock-up date and accounts`, `${title} (${r.t}) IPO: share price and lock-up date`] : []), `${title} (${r.t}) IPO: share price, sales and business`, `${title} (${r.t}) IPO: share price`, `${title} (${r.t}) IPO`),
     description: S0.desc(`${title} IPO: ${r.unusual ? '' : `offer price ${usd(r.offer)}, `}trading since ${fmt(r.date, 'year')}, last price ${usd(r.last)}.`, `${r.line}.`, us.unlocks.some((u) => u.t === r.t) ? 'With accounts and lock-up dates.' : 'With accounts and SEC filings.'),
     body: (base) => {
       const S = [
         ['business', 'The business', `<section id="business"><h2>What it does</h2>${paras(what)}</section>`],
         ['price', 'Share price', path(r, base)],
-        ['accounts', 'Accounts', acc ? `<section id="accounts"><h2>What the accounts show</h2>${acc}</section>` : ''],
+        ['news', 'News', X.companyNews(r.t, us)],
+        ['quarters', 'Quarterly reports', X.quarterly(r, us)],
+        ['accounts', 'Yearly accounts', acc ? `<section id="accounts"><h2>What the yearly accounts show</h2>${acc}</section>` : ''],
         ['notice', 'Points to notice', watch && watch.length ? `<section id="notice"><h2>Points to notice</h2><dl class="points">${watch.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>` : ''],
         ['lockup', 'Lock-up', locks(r, us, now, base)],
         ['peers', 'Same industry', `<section id="peers"><h2>Others that listed this year</h2><p><a href="${base}us/${g.slug}/">${g.name}</a>: ${g.list.length} companies.</p>${table(['Company', 'Latest', 'Change since offer'], peers.map((x) => [`<a href="${base}ipo/${x.slug}/">${esc(x.n)}</a><small>${esc(x.line)}</small>`, usd(x.last), x.ret == null ? 'See page' : chg(x.ret)]))}</section>`]
       ].filter((s) => s[2]);
-      return `<p class="crumb"><a href="${base}us/">US IPOs</a> <span>/</span> <a href="${base}us/${g.slug}/">${g.name}</a></p>
+      return `<p class="crumb"><a href="${base}">US IPOs</a> <span>/</span> <a href="${base}us/${g.slug}/">${g.name}</a></p>
 <h1>${esc(title)} IPO <span class="tick">${esc(r.t)}</span></h1><p class="lead">${esc(r.line)}.</p>
 <p class="short">${r.unusual ? '' : `One share cost ${usd(r.offer)} in the IPO. `}On ${fmt(r.asOf, 'year')} it traded at ${usd(r.last)}${r.unusual || Math.abs(r.ret) < 0.05 ? '' : `, which is ${L.num(Math.abs(r.ret), 1)}% ${r.ret < 0 ? 'lower' : 'higher'}`}.</p>
 <div class="doc"><aside><ol class="steps">${[['Started trading', fmt(r.date, 'year')], ...(r.unusual ? [] : [['Offer price', usd(r.offer)]]), ...(first ? [['First trade', usd(first)]] : [])].map(([k, v]) => `<li><span>${k}</span><b>${v}</b></li>`).join('')}</ol>

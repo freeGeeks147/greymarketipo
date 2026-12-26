@@ -1,0 +1,666 @@
+{
+ "FORP": {
+  "n": "Forest One Network",
+  "g": "ai",
+  "line": "Runs phone apps that give shoppers rewards and loyalty points",
+  "from": "Malaysia"
+ },
+ "CNDR": {
+  "n": "ConsumerDirect",
+  "g": "bank",
+  "line": "Sells credit score and identity protection subscriptions, mainly SmartCredit",
+  "from": "US",
+  "big": true
+ },
+ "ALZZ": {
+  "n": "Algobizz",
+  "g": "ai",
+  "line": "Makes online software for working out and filing tax",
+  "from": "Malaysia"
+ },
+ "CSTS": {
+  "n": "CSTS Enterprises",
+  "g": "other",
+  "line": "Travel agency that has been running for 78 years",
+  "from": "Hong Kong"
+ },
+ "KHXS": {
+  "n": "Kalohexis",
+  "g": "bio",
+  "line": "Tests drugs that act on appetite and body weight"
+ },
+ "ZENO": {
+  "n": "Zeno42",
+  "g": "ai",
+  "line": "Looks after computer systems and software testing for other firms",
+  "from": "Germany"
+ },
+ "CDPS": {
+  "n": "CloudDepots",
+  "g": "other",
+  "line": "Arranges shipping and delivery for online sellers",
+  "from": "US"
+ },
+ "BENE": {
+  "n": "Behneh",
+  "g": "bank",
+  "line": "Licensed firm that moves payments between countries",
+  "from": "Singapore"
+ },
+ "UCAI": {
+  "n": "UC Automotive",
+  "g": "shop",
+  "line": "Sells, leases and rents used cars",
+  "from": "Canada"
+ },
+ "KATX": {
+  "n": "KAT Construction Services",
+  "g": "build",
+  "line": "Cuts and fits stone countertops around Dallas",
+  "from": "US"
+ },
+ "FMSN": {
+  "n": "Focus Media Network",
+  "g": "other",
+  "line": "Runs advertising screens in office lift lobbies",
+  "from": "Singapore"
+ },
+ "RZRA": {
+  "n": "Rezera",
+  "g": "bio",
+  "line": "Tests pills that calm a protein behind inflammation"
+ },
+ "ISTL": {
+  "n": "iStep Learning",
+  "g": "other",
+  "line": "Owns and runs children's nurseries under nine brands",
+  "from": "UK"
+ },
+ "PTRT": {
+  "n": "Patriot Mobile",
+  "g": "other",
+  "line": "Mobile phone service aimed at Christian conservatives",
+  "from": "US"
+ },
+ "FFLY": {
+  "n": "FireFly Robotics",
+  "g": "build",
+  "line": "Makes self-driving machines that mow and harvest turf",
+  "from": "US"
+ },
+ "LPCI": {
+  "n": "LPC",
+  "g": "energy",
+  "line": "Supplies and tests equipment that distributes electricity",
+  "from": "Malaysia"
+ },
+ "YHTE": {
+  "n": "Primagrove",
+  "g": "ai",
+  "line": "Designs and builds technology systems for businesses",
+  "from": "Hong Kong"
+ },
+ "SRAV": {
+  "n": "Source Agriventures",
+  "g": "prop",
+  "line": "Early-stage company that plans to own farmland",
+  "from": "US"
+ },
+ "MXRX": {
+  "n": "Med-X",
+  "g": "shop",
+  "line": "Sells plant-based pest control and wellness products",
+  "from": "US"
+ },
+ "RGNA": {
+  "n": "RegenLab USA",
+  "g": "health",
+  "line": "Makes kits that prepare a patient's own blood for treatment",
+  "from": "US"
+ },
+ "TFP": {
+  "n": "TFP Group",
+  "g": "bank",
+  "line": "Insures other insurers and special risks"
+ },
+ "FYH": {
+  "n": "Sprout Red",
+  "g": "shop",
+  "line": "Sells foods made from sprouted whole grains"
+ },
+ "STNF": {
+  "n": "Santa Ana Global Enterprises",
+  "g": "prop",
+  "line": "Plans and builds small new towns in Latin America",
+  "from": "Spain"
+ },
+ "VME": {
+  "n": "VME Companies",
+  "g": "energy",
+  "line": "Builds processing equipment for oil and gas from its base in Texas",
+  "from": "US"
+ },
+ "HFE": {
+  "n": "Hao Feng Group",
+  "g": "other",
+  "line": "Sells courses on shares and investing",
+  "from": "Hong Kong"
+ },
+ "MEEY": {
+  "n": "Meey Global",
+  "g": "prop",
+  "line": "Runs property websites and software",
+  "from": "Vietnam"
+ },
+ "RDEV": {
+  "n": "Rothe Development",
+  "g": "space",
+  "line": "Engineering contractor for NASA and the US military",
+  "from": "US"
+ },
+ "LPNE": {
+  "n": "LiPower New Energy",
+  "g": "energy",
+  "line": "Makes portable power supplies and storage batteries",
+  "from": "China"
+ },
+ "BOGD": {
+  "n": "Bogd FT",
+  "g": "bank",
+  "line": "Bank for companies and ordinary customers",
+  "from": "Mongolia"
+ },
+ "GLG": {
+  "n": "Golf Lifestyle Group",
+  "g": "other",
+  "line": "Arranges golf, travel and leisure for golfers in Asia",
+  "from": "Hong Kong"
+ },
+ "KHG": {
+  "n": "Kainan Holding",
+  "g": "other",
+  "line": "Finds and manages workers for companies"
+ },
+ "LABI": {
+  "n": "La Beaute",
+  "g": "health",
+  "line": "New company that plans beauty clinics in California",
+  "from": "US"
+ },
+ "SKUB": {
+  "n": "Skubbs",
+  "g": "ai",
+  "line": "Builds websites and apps for other firms",
+  "from": "Singapore"
+ },
+ "SPNV": {
+  "n": "Spinnova",
+  "g": "shop",
+  "line": "Turns wood pulp into textile fibre without harsh chemicals",
+  "from": "Finland"
+ },
+ "KVLT": {
+  "n": "CoVolt Power",
+  "g": "energy",
+  "line": "Builds solar farms and battery sites",
+  "from": "US",
+  "big": true
+ },
+ "HLNK": {
+  "n": "Hualink Tech",
+  "g": "ai",
+  "line": "Technology arm of a Shenzhen group, working with business data",
+  "from": "China"
+ },
+ "BMF": {
+  "n": "Bang Mai Fang",
+  "g": "prop",
+  "line": "Property agent in Singapore and China that also does up older homes",
+  "from": "Singapore"
+ },
+ "FIT": {
+  "n": "Fitness Fanatics",
+  "g": "shop",
+  "line": "Sells protein powders and other sports nutrition",
+  "from": "Hong Kong"
+ },
+ "BRBM": {
+  "n": "BirchBioMed",
+  "g": "bio",
+  "line": "Tests treatments for scars"
+ },
+ "BYOP": {
+  "n": "KiNRG",
+  "g": "energy",
+  "line": "Developing a reactor meant to make power without burning fuel",
+  "from": "US"
+ },
+ "SINI": {
+  "n": "Sierra International Network",
+  "g": "other",
+  "line": "Helps very young companies prepare for an IPO",
+  "from": "US"
+ },
+ "TRCX": {
+  "n": "Tracx Logis",
+  "g": "other",
+  "line": "Ships online orders and company goods between countries",
+  "from": "Singapore"
+ },
+ "NUOX": {
+  "n": "NuvOx Therapeutics",
+  "g": "bio",
+  "line": "Tests a treatment that carries oxygen to starved tissue",
+  "from": "US"
+ },
+ "YLUZ": {
+  "n": "YPF Electric Energy",
+  "g": "energy",
+  "line": "One of Argentina's largest power producers, part of the oil company YPF",
+  "from": "Argentina",
+  "big": true
+ },
+ "ININ": {
+  "n": "Sin Lian Seng",
+  "g": "build",
+  "line": "Supplies bolts, nuts and other fasteners",
+  "from": "Singapore"
+ },
+ "TIWD": {
+  "n": "Timwood",
+  "g": "other",
+  "line": "Supplies workers to airports and airlines",
+  "from": "Hong Kong"
+ },
+ "CHWM": {
+  "n": "Chilwa Minerals",
+  "g": "mine",
+  "line": "Looks for minerals such as niobium in Malawi. Already listed in Australia",
+  "from": "Malawi"
+ },
+ "SYTN": {
+  "n": "Syntiant",
+  "g": "ai",
+  "line": "Makes low-power chips and microphones that listen and sense on the device",
+  "from": "US",
+  "big": true
+ },
+ "CMBY": {
+  "n": "Cumberland Farms",
+  "g": "shop",
+  "line": "Runs more than 3,200 convenience shops and fuel stations in the US and Europe",
+  "from": "US",
+  "big": true
+ },
+ "GENN": {
+  "n": "Genneia",
+  "g": "energy",
+  "line": "Runs wind and solar farms, the largest such group in Argentina",
+  "from": "Argentina",
+  "big": true
+ },
+ "KFDE": {
+  "n": "Dear Industrial Gas",
+  "g": "build",
+  "line": "Sells industrial software and equipment that separates gases from air",
+  "from": "US"
+ },
+ "ASAG": {
+  "n": "Asia AI Group",
+  "g": "ai",
+  "line": "Sells AI services to businesses",
+  "from": "US"
+ },
+ "LAGH": {
+  "n": "Lagarosse",
+  "g": "shop",
+  "line": "Makes and exports red wine from Bordeaux",
+  "from": "France"
+ },
+ "KOEI": {
+  "n": "Koei Group",
+  "g": "other",
+  "line": "Recycles old computers and industrial waste",
+  "from": "Japan"
+ },
+ "SEQC": {
+  "n": "SeeQC",
+  "g": "ai",
+  "line": "Makes superconducting chips that control quantum computers",
+  "from": "US"
+ },
+ "SPGH": {
+  "n": "Smart Pointer",
+  "g": "other",
+  "line": "Delivers and stores chilled goods",
+  "from": "Hong Kong"
+ },
+ "CHON": {
+  "n": "ChainOn Group",
+  "g": "ai",
+  "line": "Provides cloud and blockchain services",
+  "from": "Hong Kong"
+ },
+ "MSH": {
+  "n": "Mao Shan Huang",
+  "g": "shop",
+  "line": "Sells Musang King durian fruit around the world",
+  "from": "Malaysia"
+ },
+ "ITIA": {
+  "n": "Star Integratia",
+  "g": "other",
+  "line": "Gives feng shui style readings and sells related goods",
+  "from": "Singapore"
+ },
+ "SIAI": {
+  "n": "Silentium",
+  "g": "ai",
+  "line": "Software that cancels noise inside cars",
+  "from": "Israel"
+ },
+ "MSAV": {
+  "n": "MSAV Holdings",
+  "g": "build",
+  "line": "Supplies and installs sound and video equipment",
+  "from": "Malaysia"
+ },
+ "CUX": {
+  "n": "CopperTech Metals",
+  "g": "mine",
+  "line": "Controls copper ground in Zambia",
+  "from": "US"
+ },
+ "GOTV": {
+  "n": "FullPAC",
+  "g": "ai",
+  "line": "Sends messages and runs outreach for political campaigns",
+  "from": "US"
+ },
+ "ENT": {
+  "n": "Entrata",
+  "g": "prop",
+  "line": "Software that landlords use to run blocks of flats",
+  "from": "US",
+  "big": true
+ },
+ "PCAI": {
+  "n": "Powercheck AI",
+  "g": "health",
+  "line": "Health checks and gene tests read with the help of AI",
+  "from": "Malaysia"
+ },
+ "NTMJ": {
+  "n": "Nintech Mould Factory",
+  "g": "build",
+  "line": "Makes moulds and plastic parts",
+  "from": "China"
+ },
+ "VAT": {
+  "n": "Varsal Tech",
+  "g": "build",
+  "line": "Supplies made-to-order chemicals",
+  "from": "US"
+ },
+ "KPL": {
+  "n": "Kepler Group",
+  "g": "bank",
+  "line": "Insurance broker",
+  "from": "Hong Kong"
+ },
+ "NEUC": {
+  "n": "Neucleus Group",
+  "g": "other",
+  "line": "Advises parents on raising children",
+  "from": "Malaysia"
+ },
+ "RUIH": {
+  "n": "RUI Holdings",
+  "g": "other",
+  "line": "Looks after buildings and moves goods",
+  "from": "China"
+ },
+ "LAWK": {
+  "n": "Lawaken Group",
+  "g": "shop",
+  "line": "Sells smart glasses"
+ },
+ "TKDG": {
+  "n": "3Knights Dynamics",
+  "g": "ai",
+  "line": "Studies large sets of data for businesses",
+  "from": "Malaysia"
+ },
+ "MDAT": {
+  "n": "Web3Labs Global",
+  "g": "ai",
+  "line": "Helps young blockchain companies get started",
+  "from": "Hong Kong"
+ },
+ "SUCH": {
+  "n": "Suchness Tech",
+  "g": "ai",
+  "line": "Supplies materials and services for making chips",
+  "from": "Singapore"
+ },
+ "ROZE": {
+  "n": "Roze AI",
+  "g": "ai",
+  "line": "Sensors and software that warn of disasters"
+ },
+ "MOT": {
+  "n": "MetaOptics",
+  "g": "ai",
+  "line": "Makes flat lenses the thickness of a chip",
+  "from": "Singapore"
+ },
+ "TARX": {
+  "n": "Tarsier Pharma",
+  "g": "bio",
+  "line": "Tests drugs for eye diseases that can cause blindness",
+  "from": "Israel"
+ },
+ "RKAM": {
+  "n": "ROKIT America",
+  "g": "shop",
+  "line": "Sells health supplements for older people",
+  "from": "US"
+ },
+ "CAPI": {
+  "n": "Capstone 72",
+  "g": "prop",
+  "line": "Buys, repairs and sells family houses",
+  "from": "US"
+ },
+ "ECR": {
+  "n": "Encore",
+  "g": "other",
+  "line": "Stages conferences and live events for companies. Blackstone backs it",
+  "from": "US",
+  "big": true
+ },
+ "IRRX": {
+  "n": "Integrated Rail & Resources",
+  "g": "energy",
+  "line": "Plans to reuse old oil sands and refining sites",
+  "from": "US"
+ },
+ "APAT": {
+  "n": "AsiaPac AdTechinno",
+  "g": "other",
+  "line": "Runs online advertising for brands",
+  "from": "Hong Kong"
+ },
+ "PNIG": {
+  "n": "Pacipic Nexus IntelliTech",
+  "g": "build",
+  "line": "Builds custom machines for car and electronics factories"
+ },
+ "POCH": {
+  "n": "Poche Technology",
+  "g": "other",
+  "line": "Places online adverts, mostly for games and apps"
+ },
+ "FFGG": {
+  "n": "FF Global",
+  "g": "other",
+  "line": "Trades hardwood logs from the Democratic Republic of the Congo",
+  "from": "DR Congo"
+ },
+ "MCL": {
+  "n": "Mclaren International",
+  "g": "other",
+  "line": "Provides staffing and business services",
+  "from": "Hong Kong"
+ },
+ "CQFT": {
+  "n": "Chungui International",
+  "g": "shop",
+  "line": "Develops health products made by fermentation"
+ },
+ "PWRU": {
+  "n": "Yesil Global Enerji",
+  "g": "energy",
+  "line": "Makes electricity from gas given off by landfills",
+  "from": "Turkey"
+ },
+ "HYRD": {
+  "n": "Hyperides",
+  "g": "ai",
+  "line": "Provides IT services to businesses",
+  "from": "Hong Kong"
+ },
+ "BGHL": {
+  "n": "Billion Group",
+  "g": "shop",
+  "line": "Supplies rare and costly foods",
+  "from": "Hong Kong"
+ },
+ "TTEI": {
+  "n": "TDE Group",
+  "g": "other",
+  "line": "Teaches science and technology to school pupils",
+  "from": "Hong Kong"
+ },
+ "UDUD": {
+  "n": "UDynamics",
+  "g": "ai",
+  "line": "Web hosting and technology firm that dates from 1998",
+  "from": "Hong Kong"
+ },
+ "CKJ": {
+  "n": "C&K Group",
+  "g": "shop",
+  "line": "Sells pearls and pearl jewellery"
+ },
+ "SOUD": {
+  "n": "Hacker Interstellar",
+  "g": "ai",
+  "line": "Voice chat app for users in South Asia, the Middle East and Southeast Asia",
+  "from": "Hong Kong"
+ },
+ "HQBB": {
+  "n": "Hong Qi Bang Bang Kai Man",
+  "g": "bank",
+  "line": "Describes itself as an asset management platform"
+ },
+ "JLZQ": {
+  "n": "JLZQ Holdings",
+  "g": "other",
+  "line": "Online marketing and digital services"
+ },
+ "CCIL": {
+  "n": "CALM Chain",
+  "g": "other",
+  "line": "Finds staff for companies under the name TalentQuest",
+  "from": "Hong Kong"
+ },
+ "HXAI": {
+  "n": "Gravity AI",
+  "g": "ai",
+  "line": "Software that tracks shipments for logistics firms",
+  "from": "Singapore"
+ },
+ "SYNO": {
+  "n": "SYNO Capital",
+  "g": "bank",
+  "line": "Mixes an investment fund with online selling"
+ },
+ "TKVA": {
+  "n": "Salspera",
+  "g": "bio",
+  "line": "Tests cancer treatments made from altered bacteria",
+  "from": "US"
+ },
+ "VCCG": {
+  "n": "V Capital Consulting",
+  "g": "other",
+  "line": "Advises companies on business and fundraising",
+  "from": "Malaysia"
+ },
+ "JOYB": {
+  "n": "JoyByte",
+  "g": "ai",
+  "line": "Publishes casual mobile games"
+ },
+ "OPTN": {
+  "n": "Option Therapeutics",
+  "g": "bio",
+  "line": "Tests a drug for serious liver disease. Being split from BioVie",
+  "from": "US"
+ },
+ "MARH": {
+  "n": "Starrygazey",
+  "g": "other",
+  "line": "Advises companies on going public",
+  "from": "Hong Kong"
+ },
+ "MDKR": {
+  "n": "Medikra",
+  "g": "bio",
+  "line": "Tests medicines made from plants, including one for obesity",
+  "from": "Malaysia"
+ },
+ "DMNT": {
+  "n": "DMINT",
+  "g": "bank",
+  "line": "Mines Bitcoin. Owned by The OLB Group",
+  "from": "US"
+ },
+ "YIFE": {
+  "n": "Yi Feng",
+  "g": "build",
+  "line": "Subcontractor for building work",
+  "from": "Hong Kong"
+ },
+ "SIBO": {
+  "n": "Sibo",
+  "g": "bank",
+  "line": "Small investment bank",
+  "from": "Hong Kong"
+ },
+ "BWGC": {
+  "n": "BW Industrial",
+  "g": "build",
+  "line": "Designs and builds process systems for factories",
+  "from": "US"
+ },
+ "LILW": {
+  "n": "Little West",
+  "g": "shop",
+  "line": "Makes cold-pressed juice",
+  "from": "US"
+ },
+ "IBL": {
+  "n": "I Bella Perfect",
+  "g": "health",
+  "line": "Runs skin and beauty clinics",
+  "from": "Malaysia"
+ },
+ "DNJF": {
+  "n": "Riverstone",
+  "g": "shop",
+  "line": "Makes clothes for fashion brands",
+  "from": "Hong Kong"
+ }
+}

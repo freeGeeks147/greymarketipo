@@ -165,7 +165,7 @@
  ],
  "withdrawn": [
   {
-   "n": "OPay",
+   "n": "OPay", "t": "OPAY",
    "what": "The African payments app filed on 9 October and withdrew on 30 October."
   }
  ],

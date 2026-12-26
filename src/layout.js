@@ -3,9 +3,9 @@ const { esc } = require('./lib.js');
 const { graph } = require('./seo.js');
 /* the logo, same drawing as static/favicon.svg */
 const MARK = require('fs').readFileSync(require('path').join(__dirname, '../static/favicon.svg'), 'utf8').trim().replace('<svg ', '<svg aria-hidden="true" width="30" height="30" ');
-const TOP = [['start', 'start/', 'Start here'], ['us', 'us/', 'US IPOs'], ['in', 'india/', 'India IPOs'], ['guides', 'guides/', 'Guides'], ['tools', 'tools/', 'Tools']];
+const TOP = [['us', '', 'US IPOs'], ['in', 'india/', 'India IPOs'], ['guides', 'guides/', 'Guides'], ['tools', 'tools/', 'Tools'], ['start', 'start/', 'Start here']];
 const SUB = {
-  us: [['us/', 'Overview'], ['us/listed/', 'All companies'], ['us/industries/', 'By industry'], ['us/pipeline/', 'Coming soon'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
+  us: [['', 'Overview'], ['us/listed/', 'Listed'], ['us/pipeline/', 'Filed for 2027'], ['us/results/', 'Quarterly'], ['us/news/', 'News'], ['us/industries/', 'By industry'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
   in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'Listing prices'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-in dates'], ['compare/', 'Compare']]
 };
 
@@ -60,7 +60,7 @@ ${SUB[sec] ? `<nav class="sub" aria-label="${sec === 'us' ? 'US IPOs' : 'India I
 <main id="main" class="wrap">
 ${page.body(base)}
 ${comments(cfg, page, url)}</main>
-<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}start/">New to IPOs? Start here</a><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}us/pipeline/">Upcoming US IPOs</a><a href="${base}india/">India IPOs</a><a href="${base}allotment/">IPO allotment</a><a href="${base}guides/glossary/">Glossary</a>${contact}</nav>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}us/pipeline/">Upcoming US IPOs</a><a href="${base}india/">India IPOs</a><a href="${base}allotment/">IPO allotment</a><a href="${base}us/results/">Quarterly reports</a><a href="${base}us/news/">IPO news</a><a href="${base}guides/glossary/">Glossary</a>${contact}<a href="${base}start/">New to IPOs? Start here</a></nav>
 <p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with any government, SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
 <script src="${base}assets/lib.js?v=${ver}"></script>
 <script src="${base}assets/data.js?v=${ver}"></script>

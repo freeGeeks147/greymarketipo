@@ -1,6 +1,6 @@
 # IPO data update
 
-Instructions for a scheduled Claude session, meant to run each weekday evening (India time).
+Instructions for a scheduled Claude session, meant to run each evening (India time).
 It updates the files in `data/` and nothing else (the US script below writes there too). The owner is **not registered with SEBI**, so the
 site carries facts only. Accuracy matters more than speed: leave out what you cannot confirm.
 
@@ -26,10 +26,12 @@ site carries facts only. Accuracy matters more than speed: leave out what you ca
 
 ## US section, each run
 
-The US is the main focus of the site. Do this as well as the steps above.
+The US is the main focus of the site, and its overview is the front page. Do this as well as the steps above.
+The site covers a rolling year: companies that listed in the last twelve months, and those that have filed to come next.
+At weekends markets are shut: steps 1, 2 and 9 are enough unless something important happened.
 
-1. Run `node scripts/us-update.js`. It refreshes `data/us.json`: prices, accounts, lock-up dates and filings.
-   Never edit that file by hand. If the script fails, keep the old file and say so.
+1. Run `node scripts/us-update.js`. It refreshes `data/us.json`: prices, accounts, quarterly results,
+   lock-up dates and filings, and `data/us-news.json`: headlines and links to company reports. Never edit those files by hand. If the script fails, keep the old file and say so.
 2. It prints the tickers that have no text yet. Write an entry for each in `data/us-text.json`, copying the shape
    of an existing one: `n` (short name), `slug`, `g` (industry key from `src/us.js`), `line` (what it does, one
    line, no full stop), `what` (one to three short sentences). A company with no entry is not shown.
@@ -44,7 +46,16 @@ The US is the main focus of the site. Do this as well as the steps above.
 8. `data/us-lockups.json` holds the step-by-step lock-up schedules (Anthropic, SpaceX). When a company announces a results date,
    or a step passes, correct the rows and `points`, and set `checked`. A step with no fixed date uses `when` and `after`.
    Add a company only if it frees shares in several steps and two sources agree.
-9. In January 2027 the year in `scripts/us-update.js` stays 2026 until there are about 20 new listings. Ask the owner before changing it.
+9. **Industry news.** For each industry in `src/us.js` (`ai, bio, health, space, energy, build, mine, bank, shop, prop`), search for news of the
+   last few days. If something matters, add it to the top of `data/us-industry.json`: `d`, `g`, `title`, `text` (one to three short sentences
+   in our own words), `src`, `url`. Open the source or find a second report, and check every figure in the text against it. Link to the article
+   itself, not to a list of articles. Drop items older than about two months, but keep at least one for each industry. Set `checked` to today.
+   No news is fine: do not add filler.
+10. The script also names new filers with no text. Write each in `data/us-filed-text.json`: `n`, `g` (an industry key, or `other`), `line`
+   (what it does, no full stop), `from` (country). Large or well-known ones go in `data/us-pipeline.json` instead, or get `"big": true`.
+11. The script drops companies after twelve months and names them. Remove links to them from `data/briefing.json` and other text.
+   The build and the tests say if a link is left over. Year labels on the pages change by themselves.
+12. Headlines are filtered by `src/headlines.js`. If a tip, a rating or a price target gets through, tell the owner in the summary.
 
 ## Rules
 

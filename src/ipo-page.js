@@ -91,7 +91,7 @@ const notes = (slug, us) => `<section data-checklist="${slug}"><h2>Your own note
 <ul class="check">${CHECKLIST.map(([q, w], k) => `<li><label><input type="checkbox" data-k="${k}"><span>${us ? q.replace('or its promoters', 'or its owners') : q}</span><small>${us && k < 5 ? ['"Business" and "Risk Factors"', 'Cash flow statement, near the end', '"Principal and Selling Stockholders" and "Dilution"', '"Competition", then those companies\' own accounts', '"Legal Proceedings"'][k] : us ? 'Your own answer. Write it down before you buy' : w}</small></label></li>`).join('')}</ul>
 <label class="field"><span>My notes</span><textarea rows="3"></textarea></label></section>`;
 
-module.exports = function ipoPage(i, c, data, now) {
+module.exports = function ipoPage(i, c, data, now, usx) {
   const us = i.market === 'US', min = L.minAmount(i);
   const facts = us
     ? [['Offer price', band(i)], ['First trade', i.listPrice ? price(i, i.listPrice) : 'Not yet'], ['Raised', size(i)], ['Exchange', i.exchange], ['Ticker', i.ticker], ['Based in', c.base], ['Founded', c.founded], ['Staff', c.people]]
@@ -99,7 +99,7 @@ module.exports = function ipoPage(i, c, data, now) {
   const steps = us ? [['Priced', i.pricedOn], ['Started trading', i.listing]]
     : [['Bidding opens', i.open], ['Bidding closes', i.close], ['Allotment', i.allotment], ['Listing', i.listing]];
   return {
-    path: `ipo/${i.slug}/`, nav: us ? 'us' : 'in', kind: 'Article', updated: i.checkedOn, about: [i.name, us ? `${i.exchange.toUpperCase()}:${i.ticker}` : null], crumb: i.name, trail: [us ? ['us/', 'US IPOs'] : i.board === 'SME' ? ['sme/', 'SME IPOs'] : ['india/', 'Mainboard IPOs']],
+    path: `ipo/${i.slug}/`, nav: us ? 'us' : 'in', kind: 'Article', updated: i.checkedOn, about: [i.name, us ? `${i.exchange.toUpperCase()}:${i.ticker}` : null], crumb: i.name, trail: us ? [] : [ i.board === 'SME' ? ['sme/', 'SME IPOs'] : ['india/', 'Mainboard IPOs']],
     title: us ? S0.title(`${i.name} (${i.ticker}) IPO: date, price and what it does`, `${i.name} (${i.ticker}) IPO: date and price`, `${i.name} (${i.ticker}) IPO`)
       : S0.title(`${i.name} IPO: date, price band, lot size and allotment`, `${i.name} IPO: date, price, lot size and allotment`, `${i.name} IPO: date, price and allotment`, `${i.name} IPO: date and price`, `${i.name} IPO`),
     description: us ? S0.desc(`${i.name} IPO${i.high ? ` at ${band(i)}` : ': no price or date set yet'}.`, `${c.line}.`, 'What has been filed, sales and losses, and sources.')
@@ -109,13 +109,14 @@ module.exports = function ipoPage(i, c, data, now) {
         ['business', 'The business', `<section id="business"><h2>What it does</h2>${paras(c.what)}</section>`],
         ['accounts', 'Accounts', c.numbers ? `<section id="accounts"><h2>What the accounts show</h2>${accounts(c, us)}</section>` : ''],
         ['notice', 'Points to notice', c.watch && c.watch.length ? `<section id="notice"><h2>Points to notice</h2><dl class="points">${c.watch.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>` : ''],
+        ['news', 'News', us && usx ? require('./us-extra.js').companyNews(i.ticker, usx) : ''],
         ['price', us ? 'First trade' : 'Price', us ? (i.listPrice ? `<section id="price"><h2>The price you could really get</h2><p>The offer price was ${price(i, i.high)}. The first trade on the exchange was at ${price(i, i.listPrice)}, which is ${L.pct((i.listPrice / i.high - 1) * 100)}. Most people buying from India pay the second price, or whatever comes after it.</p><p><a href="${base}tools/us-ipo-cost/">Work out the cost from India</a></p></section>` : '') : worth(i, c, base)],
         ['money', 'Use of money', us ? '' : money(i, c, base)],
         ['apply', 'Applying', us ? '' : apply(i, c, base)],
         ['bids', 'Bids', us ? '' : bids(i, base)],
         ['allotment', 'Allotment', us ? '' : allot(i)]
       ].filter((s) => s[2]);
-      return `<p class="crumb"><a href="${base}${us ? 'us/' : i.board === 'SME' ? 'sme/' : 'india/'}">${us ? 'US IPOs' : i.board === 'SME' ? 'SME IPOs' : 'Mainboard IPOs'}</a></p>
+      return `<p class="crumb"><a href="${base}${us ? '' : i.board === 'SME' ? 'sme/' : 'india/'}">${us ? 'US IPOs' : i.board === 'SME' ? 'SME IPOs' : 'Mainboard IPOs'}</a></p>
 <h1>${esc(i.name)} IPO</h1>
 <p class="lead">${esc(c.line)}. <span data-badge="${i.slug}">${L.badge(i, now)}</span></p>
 ${us ? '' : `<p class="short">Bidding runs from ${fmt(i.open)} to ${fmt(i.close, 'year')}.${min ? ` The smallest bid is ${inr(min)}.` : ''} Anyone who gets no shares has their money released.</p>`}

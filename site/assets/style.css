@@ -138,3 +138,8 @@ header.top .sub .wrap{flex-wrap:wrap;gap:0 1.4rem;padding-block:0}
 .words{background:var(--soft);border-radius:10px;padding:.35rem 1rem;max-width:46rem}.words dl{margin:.25rem 0}.words dl div{padding:.45rem 0}.words dt{font-weight:700}.words dd{margin:0}.short{font-size:1.12rem;margin-top:0}.toc li{margin:.3rem 0}
 @media(max-width:44rem){.tiles.mini{grid-template-columns:1fr 1fr;gap:.6rem}.tiles.mini small{display:none}}
 @media(max-width:24rem){nav.main{gap:0 .5rem}nav.main a{font-size:.94rem}}
+.feed{list-style:none;margin:.5rem 0 1rem;padding:0;max-width:46rem}.feed li{border-top:1px solid var(--line);padding:.6rem 0;line-height:1.45;overflow-wrap:anywhere}.feed li:first-child{border:0}.feed small{display:block;margin-top:.1rem}.feed span{display:block;font-weight:700;font-size:.92rem}.feed span a{color:var(--ink)}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem 2.5rem}.news section{border-top:1px solid var(--line);padding-top:.7rem}.news h3{margin:0 0 .3rem;font-size:1.05rem}.news p{margin:0}.ind{border-top:1px solid var(--line);margin-top:2rem;scroll-margin-top:1rem}.ind h2{margin-top:1rem}
+.group{border-top:1px solid var(--line);margin:0;padding:.35rem 0}.last{background:var(--soft);border-radius:10px;padding:.5rem 1.25rem 1rem;margin-top:3rem}.last h2{margin-top:.75rem}.last .btn{margin-right:1rem}
+@media(max-width:44rem){table.stack td.wide{grid-column:1/-1}}@media(min-width:44.01rem){td.wide{min-width:17rem}}
+table.stack th small{white-space:normal}td small{display:block}

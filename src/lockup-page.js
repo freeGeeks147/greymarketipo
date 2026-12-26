@@ -10,10 +10,10 @@ module.exports = function lockupPage(t, s, us, now, checked) {
   const amount = (n) => (n == null ? 'Not given' : `up to ${n >= 1000 ? `${L.num(n / 1000, 1)} billion` : `${L.num(n, Number.isInteger(n) ? 0 : 1)} million`}`);
   const nextText = next ? `The next fixed date is ${fmt(next.date, 'year')}, when ${amount(next.shares)} shares can be sold.` : '';
   return {
-    path: `us/lockups/${r.slug}/`, nav: 'us', kind: 'Article', updated: checked, about: [r.legal, `${(r.ex || 'Nasdaq').toUpperCase()}:${r.t}`], crumb: r.n, trail: [['us/', 'US IPOs'], ['us/lockups/', 'Lock-ups']],
+    path: `us/lockups/${r.slug}/`, nav: 'us', kind: 'Article', updated: checked, about: [r.legal, `${(r.ex || 'Nasdaq').toUpperCase()}:${r.t}`], crumb: r.n, trail: [['us/lockups/', 'Lock-ups']],
     title: S.title(`${r.n} lock-up schedule: every ${r.t} share release date`, `${r.n} lock-up schedule: all release dates`),
     description: S.desc(next ? `Next ${r.n} lock-up date: ${fmt(next.date, 'year')}, ${amount(next.shares)} shares.` : `${r.n} lock-up dates.`, `Every ${r.t} lock-up expiration step: who can sell, how many shares and when.`),
-    body: (b) => `<p class="crumb"><a href="${b}us/">US IPOs</a> <span>/</span> <a href="${b}us/lockups/">Lock-ups</a></p><h1>${esc(r.n)} <span class="keep">lock-up</span> schedule</h1><p class="lead">${esc(s.lead)}</p>
+    body: (b) => `<p class="crumb"><a href="${b}">US IPOs</a> <span>/</span> <a href="${b}us/lockups/">Lock-ups</a></p><h1>${esc(r.n)} <span class="keep">lock-up</span> schedule</h1><p class="lead">${esc(s.lead)}</p>
 ${nextText ? `<p><b>${nextText}</b> At the last price of $${r.last.toFixed(2)}, ${next.shares ? `those are worth ${U.usd(next.shares * r.last)}` : 'we cannot work out what they are worth'}.</p>` : ''}
 <div class="scroll"><table class="stack"><thead><tr><th>When</th><th>Who</th><th class="n">Shares</th><th class="n">Part of the company</th></tr></thead><tbody>${s.rows.map((x) => `<tr${x === next ? ' class="next"' : ''}><th scope="row">${label(x)}<small>${past(x, now) ? 'Passed' : x === next ? 'Next' : x.date ? 'Still to come' : x.after < now.day ? 'Date not announced when we checked' : 'Date not known yet'}</small></th><td data-l="Who">${esc(x.who)}</td><td class="n" data-l="Shares">${amount(x.shares)}</td><td class="n" data-l="Part of the company">${part(x) || 'Not worked out'}</td></tr>`).join('')}</tbody></table></div>
 <h2>What to know</h2><dl class="points">${s.points.map(([h, d]) => `<div><dt>${esc(h)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>
