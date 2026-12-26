@@ -54,6 +54,34 @@
     find.addEventListener('focusout', function (e) { if (e.relatedTarget && !find.contains(e.relatedTarget)) menu.hidden = true; });
   }
 
+  /* price chart */
+  var cb = document.querySelector('[data-chart]');
+  if (cb) {
+    var C = JSON.parse(cb.dataset.chart), one = function (s) { return cb.querySelector(s); }, plot = one('.plot'), out = one('.read-out'), dot = one('.dot'), tag = one('.tag'), pills = cb.querySelectorAll('.pills button');
+    var usd = function (v) { return '$' + v.toFixed(2); }, last = C.d.length - 1, cur, name = { 7: 'in 1 week', 1: 'in 1 month', 3: 'in 3 months', 6: 'in 6 months' };
+    var back = function (m) { var t = new Date(C.d[last] + 'T00:00:00Z'); if (m === 7) t.setUTCDate(t.getUTCDate() - 7); else { var day = t.getUTCDate(); t.setUTCDate(1); t.setUTCMonth(t.getUTCMonth() - m); t.setUTCDate(Math.min(day, new Date(Date.UTC(t.getUTCFullYear(), t.getUTCMonth() + 1, 0)).getUTCDate())); } var iso = t.toISOString().slice(0, 10), k = last; while (k >= 0 && C.d[k] > iso) k--; return k; };
+    var tell = function (p, text) { out.innerHTML = '<b class="' + (p < 0 ? 'dn' : 'up') + '">' + L.pct(p) + '</b> ' + text; };
+    var idle = function () { dot.hidden = true; var c = cur.c, f = cur.m ? c[0] : C.from; tell((c[c.length - 1] / f - 1) * 100, cur.m ? name[cur.m] : C.o ? 'since the IPO price' : 'since the first day'); };
+    var show = function (m) {
+      var k = m ? back(m) : 0; cur = { m: m, d: C.d.slice(k), c: C.c.slice(k) }; var s = L.spark(cur.c, C.o); cur.s = s;
+      one('.line').setAttribute('d', s.line); one('.fill').setAttribute('d', s.area);
+      var bl = one('.base'); bl.setAttribute('visibility', s.base == null ? 'hidden' : 'visible'); if (s.base != null) { bl.setAttribute('y1', s.base); bl.setAttribute('y2', s.base); tag.style.top = s.base / 2 + '%'; } tag.hidden = s.base == null;
+      one('.when').innerHTML = '<span>' + L.fmt(cur.d[0], 'year') + '</span><span>' + L.fmt(C.d[last], 'year') + '</span>';
+      pills.forEach(function (b) { b.setAttribute('aria-pressed', String(+b.dataset.m === m)); }); idle();
+    };
+    var many = 0; pills.forEach(function (b) { var m = +b.dataset.m; b.hidden = !!m && back(m) < 0; if (!b.hidden) many++; b.addEventListener('click', function () { show(m); }); });
+    one('.pills').hidden = many < 2; show(0);
+    var point = function (e) {
+      var r = plot.getBoundingClientRect(), n = cur.c.length - 1, k = Math.max(0, Math.min(n, Math.round((e.clientX - r.left) / r.width * n)));
+      dot.hidden = false; dot.style.left = (n ? k / n * 100 : 0) + '%'; dot.style.top = cur.s.y(cur.c[k]) / 2 + '%';
+      out.innerHTML = '<b>' + usd(cur.c[k]) + '</b> on ' + L.fmt(cur.d[k], 'year');
+    };
+    plot.addEventListener('pointermove', point); plot.addEventListener('pointerdown', point); plot.addEventListener('pointerleave', idle); plot.addEventListener('pointercancel', idle);
+  }
+  /* open a folded part when a link points at it */
+  var unfold = function () { var t = location.hash.length > 1 && $(location.hash.slice(1)); if (t && t.tagName === 'DETAILS') { t.open = true; t.scrollIntoView(); } };
+  unfold(); addEventListener('hashchange', unfold);
+
   /* list of US companies: filter and sort */
   var tool = document.querySelector('[data-filter]');
   if (tool) {

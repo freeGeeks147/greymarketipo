@@ -7,7 +7,7 @@ const L = require('./src/lib.js');
 const layout = require('./src/layout.js');
 const companies = require('./data/companies.json'), brief = require('./data/briefing.json'), filings = require('./data/filings.json'), stats = require('./data/listing-stats.json');
 const raw = require('./data/us.json'), steps = require('./data/us-lockups.json'), usText = require('./data/us-text.json'), wait = require('./data/us-pipeline.json');
-const ft = require('./data/us-filed-text.json'), news = require('./data/us-news.json'), industry = require('./data/us-industry.json');
+const ft = require('./data/us-filed-text.json'), news = require('./data/us-news.json'), industry = require('./data/us-industry.json'), prices = require('./data/us-prices.json');
 const { validate, validateText, validateUS } = require('./src/validate.js');
 
 const errors = [...validate(data), ...validateText(companies, brief, data), ...validateUS(raw, usText, wait, data, steps, { ft, news, industry })];
@@ -20,7 +20,7 @@ const write = (p, s) => { const f = path.join(OUT, p); fs.mkdirSync(path.dirname
 for (const f of fs.readdirSync(OUT)) if (f !== 'assets') fs.rmSync(path.join(OUT, f), { recursive: true });
 
 const now = L.nowIST();
-const pages = require('./src/pages.js')({ ipos: data, companies, brief, filings, stats, us: raw, usText, wait, steps, ft, news, industry }, cfg, now);
+const pages = require('./src/pages.js')({ ipos: data, companies, brief, filings, stats, us: raw, usText, wait, steps, ft, news, industry, prices }, cfg, now);
 /* what the search box looks through: name, note, path */
 const find = [...raw.list.filter((r) => usText[r.t]).map((r) => [usText[r.t].n, `${r.t}, US. ${usText[r.t].line}`, `ipo/${usText[r.t].slug}/`]),
   ...data.ipos.filter((i) => !raw.list.some((r) => r.t === i.ticker)).map((i) => [i.name, `${i.market === 'US' ? `${i.ticker}, US, waiting to list` : `India, ${i.board}`}. ${companies[i.slug].line}`, `ipo/${i.slug}/`]),

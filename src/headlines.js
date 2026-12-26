@@ -7,7 +7,8 @@ const NOISE = /\b(rises?|falls?|jumps?|slips?|sinks?|gains?|drops?|climbs?|slide
 const MORE = /\b(falls?|rises?|jumps?|sinks?) -?[\d.]+%|trading resumes|\bstocks?\b(?! (exchange|split|offering))|soars|, says [A-Z]|says (Citi|Jefferies|Morgan|Goldman|H\.C\.|DF)|research says|research issues|to publish report|starts \S+ with|Positive on|inducement grants?|annual general meeting|named to|recognized (for|as|by)|awards?\b|C O R R E C T I O N|chart of the day|ETF|added to .*list|premium and a|IPO Registration Document|leaves room|picture unchanged|reports q\d eps|sees fy|consensus/i;
 /* two outlets telling the same story within three days */
 const words = (t) => new Set(t.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 3));
-const same = (a, b) => { const x = words(a), y = words(b), n = [...x].filter((w) => y.has(w)).length; return n / Math.min(x.size, y.size) >= 0.5; };
+const sum = (t) => (t.replace(/ billion/i, 'B').replace(/ million/i, 'M').match(/\$[\d.]+[BM]/i) || [])[0];
+const same = (a, b) => { if (sum(a) && sum(a) === sum(b)) return true; const x = words(a), y = words(b), n = [...x].filter((w) => y.has(w)).length; return n / Math.min(x.size, y.size) >= 0.5; };
 const okTitle = (t) => t.length > 12 && !MORE.test(t.replace(/common stock/ig, 'shares')) && !TIPS.test(t) && !ADS.test(t) && !NOISE.test(t);
 /* company reports, kept apart from news */
 const report = (t) => (t.match(/(Quarterly report|Annual report|Half-year report|Semi-annual report|Interim report|Earnings release): (.+)$/) || []).slice(1);

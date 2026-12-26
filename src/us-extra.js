@@ -3,7 +3,8 @@
 const L = require('./lib.js'), U = require('./us.js');
 const { esc, fmt } = L;
 const OTHER = 'Other services';
-const cash = (v, cur) => (v == null ? null : v === 0 ? 'Close to zero' : (v < 0 ? '−' : '') + (cur === 'USD' || !cur ? U.usd(Math.abs(v)) : `${L.num(Math.abs(v) / U.unit(Math.abs(v))[0], 1)} ${U.unit(Math.abs(v))[1]} ${U.CUR[cur] || cur}`));
+const cash = (v, cur) => (v && Math.abs(v) < 1 && cur && cur !== 'USD' ? `${v < 0 ? '−' : ''}${Math.round(Math.abs(v) * 1e6).toLocaleString('en-US')} ${U.CUR[cur] || cur}` : cash0(v, cur));
+const cash0 = (v, cur) => (v == null ? null : v === 0 ? 'Close to zero' : (v < 0 ? '−' : '') + (cur === 'USD' || !cur ? U.usd(Math.abs(v)) : `${L.num(Math.abs(v) / U.unit(Math.abs(v))[0], 1)} ${U.unit(Math.abs(v))[1]} ${U.CUR[cur] || cur}`));
 const mon = (d) => fmt(d, 'year').replace(/^\d+ /, '');
 const ext = (url, t) => `<a href="${esc(url)}" rel="nofollow noopener">${esc(t)}</a>`;
 
@@ -16,14 +17,6 @@ function latest(q) {
 const growth = (x) => (x.grow == null ? '' : x.grow > 500 ? `up from ${cash(x.before, x.cur)}` : L.pct(x.grow));
 const reported = (n, to) => { const r = ((n || {}).reports || []).filter((x) => x.d >= to); return r.find((x) => x.kind !== 'Earnings release') || r[0] || null; };
 
-function quarterly(r, us) {
-  const q = r.q, x = latest(q), reports = (us.news[r.t] || {}).reports || [];
-  if (!x && !reports.length) return `<section id="quarters"><h2>Quarterly reports</h2><p>None that we can show yet. A company usually sends its first one to the regulator within a few months of listing.</p>${r.cik ? `<p>${ext(sec(r.cik), 'Check its filings on SEC EDGAR')}</p>` : ''}</section>`;
-  const n = x ? Math.min(5, q.to.length) : 0, cells = (v) => Array.from({ length: n }, (_, k) => (v && v[k] != null ? cash(v[k], q.cur) : ''));
-  const say = !x ? '' : `<p>In the ${x.half ? 'six' : 'three'} months to ${mon(x.to)}, ${x.sales ? `sales were <b>${cash(x.sales, x.cur)}</b>${x.grow == null ? '' : x.grow > 500 ? `, up from ${cash(x.before, x.cur)} a year earlier` : `, ${Math.abs(x.grow).toFixed(0)}% ${x.grow < 0 ? 'less' : 'more'} than a year earlier`}` : 'it reported no sales'}.${x.net == null ? '' : ` It ${x.net < 0 ? 'lost' : 'made a profit of'} <b>${cash(Math.abs(x.net), x.cur)}</b>.`}</p>`;
-  return `<section id="quarters"><h2>Quarterly reports</h2>${say}${x ? `<div class="scroll"><table class="stack"><thead><tr><th>Period</th><th class="n">Sales</th><th class="n">Net profit or loss</th></tr></thead><tbody>${Array.from({ length: n }, (_, k) => `<tr><th scope="row">${/^H/.test(q.name[k]) ? 'Six' : 'Three'} months to ${mon(q.to[k])}</th><td class="n" data-l="Sales">${cells(q.sales)[k] || 'None'}</td><td class="n" data-l="Net profit or loss">${cells(q.net)[k] || 'Not given'}</td></tr>`).join('')}</tbody></table></div>${gap(q, n) ? '<p><small>A period is missing where our source does not list it.</small></p>' : ''}` : ''}
-${reports.length ? `<h3>Read the reports</h3><ul class="feed">${reports.map((p) => `<li>${ext(p.url, `${p.kind}, ${p.period}`)}<small>${fmt(p.d, 'year')}</small></li>`).join('')}</ul>` : ''}${r.due ? `<p>Next results are expected about ${fmt(r.due, 'year')}. The company can change that date.</p>` : ''}${r.cik ? `<p>${ext(sec(r.cik), 'All its filings on SEC EDGAR')}, the US regulator's website.</p>` : ''}</section>`;
-}
 const gap = (q, n) => q.to.slice(0, n - 1).some((d, k) => (new Date(d) - new Date(q.to[k + 1])) / 864e5 > (/^H/.test(q.name[k]) ? 200 : 100));
 const sec = (cik) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=&dateb=&owner=include&count=40`;
 
@@ -49,4 +42,4 @@ const results = (l, b) => `<div class="scroll"><table class="stack"><thead><tr><
 const range = (x) => (x.range ? esc(x.range.replace(/\.00/g, '').replace(/ - /, ' to ')) : 'Not set');
 const gname = (us, g) => (us.group[g] ? us.group[g].name : OTHER);
 const filed = (us, l, b) => `<div class="scroll"><table class="stack"><thead><tr><th>Company</th><th>What it does</th><th>Filed</th><th>Price range</th><th class="n">Sales, last year</th><th class="n">Net profit or loss</th></tr></thead><tbody>${l.map((x) => `<tr id="f-${x.t.toLowerCase()}"><th scope="row">${x.slug ? `<a href="${b}ipo/${x.slug}/">${esc(x.n)}</a>` : esc(x.n)}<small>${esc(x.t)}${x.from ? `, ${esc(x.from)}` : ''}</small></th><td class="wide" data-l="What it does">${esc(x.what || x.line + '.')}${x.state ? ` ${esc(x.state)}.` : ''}${x.paper ? ` ${ext(x.paper, 'Read the filing')}` : ''}</td><td class="nw" data-l="Filed">${fmt(x.filed, 'year')}</td><td class="nw" data-l="Price range">${range(x)}</td><td class="n" data-l="Sales, last year">${x.fin && x.fin.sales ? cash(x.fin.sales, x.fin.cur) : 'None given'}</td><td class="n" data-l="Net profit or loss">${x.fin && x.fin.net != null ? cash(x.fin.net, x.fin.cur) : 'Not given'}</td></tr>`).join('')}</tbody></table></div>`;
-module.exports = { cash, latest, quarterly, companyNews, headlines, feed, tag, industry, item, resultRows, results, filed, gname, OTHER, ext };
+module.exports = { sec, gap, cash, latest, companyNews, headlines, feed, tag, industry, item, resultRows, results, filed, gname, OTHER, ext };

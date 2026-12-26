@@ -106,7 +106,7 @@ test('every page has a title and description that fit in search results, and val
   const read = (f) => require('../data/' + f + '.json'), cfg = { siteName: 'US IPO Tracker', baseUrl: 'https://x.test' }, { graph, title, desc } = require('../src/seo.js');
   assert.equal(title('x'.repeat(61), 'short'), 'short');
   assert.equal(desc('One.', 'y'.repeat(158), 'Two.'), 'One. Two.');
-  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups'), ft: read('us-filed-text'), news: read('us-news'), industry: read('us-industry') }, cfg, L.nowIST()).filter((p) => !p.absolute);
+  const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups'), ft: read('us-filed-text'), news: read('us-news'), industry: read('us-industry'), prices: read('us-prices') }, cfg, L.nowIST()).filter((p) => !p.absolute);
   const seen = new Set(), paths = new Set(pages.map((p) => p.path));
   for (const p of pages) {
     assert.ok(p.title.length <= 60, `title too long: ${p.title}`);
@@ -138,4 +138,19 @@ test('a quarter is compared with the same quarter a year before', () => {
 test('companies older than twelve months can drop out without breaking the pages', () => {
   const keep = us.list.slice(0, 40), past = us.list.slice(40), x = loadUS({ ...us, list: keep, past }, usText, data.ipos);
   assert.ok(x.ref.MANE && !x.by.MANE && x.ref.MANE.slug === null);
+});
+
+test('price charts: every company has closes that end at its latest price', () => {
+  const p = require('../data/us-prices.json');
+  for (const r of us.list) {
+    const x = p.by[r.t]; assert.ok(x && x.c.length, r.t);
+    near(x.c[x.c.length - 1], r.last); assert.equal(p.days[p.days.indexOf(x.from) + x.c.length - 1], r.asOf, r.t);
+  }
+  const s = L.spark([10, 20, 15], 12);
+  assert.equal(s.lo, 10); assert.equal(s.hi, 20); assert.ok(s.base > 0 && s.base < 200);
+  assert.equal(L.spark([10, 20], 90).base, null);
+});
+test('sales under a million keep their detail, so growth is not lost to rounding', () => {
+  const { latest, cash } = require('../src/us-extra.js'), x = latest(us.list.find((r) => r.t === 'FRVO').q);
+  assert.equal(cash(0.116, 'USD'), '$116,000'); assert.ok(x.before == null || x.sales >= 1 || x.sales !== x.before);
 });

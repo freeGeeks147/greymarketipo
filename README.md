@@ -65,6 +65,7 @@ site/               the finished website (generated)
 - `data/briefing.json`: the written piece on the home page.
 - `data/us.json`: US prices, accounts, quarterly results, lock-ups and filings of the last twelve months. Written by `node scripts/us-update.js`; do not edit by hand.
 - `data/us-text.json`: what each US company does, in our words. A company with no entry here is not shown.
+- `data/us-prices.json`: closing prices for the charts on the company pages. Written by the same script.
 - `data/us-news.json`: headlines and report links for each US company. Written by the same script.
 - `data/us-industry.json`: news for each industry, in our words.
 - `data/us-filed-text.json`: what each company that has filed does.

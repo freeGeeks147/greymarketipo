@@ -1,10 +1,12 @@
 'use strict';
 /* Refreshes data/us.json (every company that listed in the US in the last twelve months, with prices, accounts, quarterly
-   results and lock-ups, and every company that has filed and not listed) and data/us-news.json (headlines and report links).
+   results and lock-ups, and every company that has filed and not listed), data/us-news.json (headlines and report links)
+   and data/us-prices.json (closing prices for the charts).
    Run: node scripts/us-update.js [folder of saved pages]     Words are kept apart, in data/us-text.json and data/us-filed-text.json. */
 const fs = require('fs'), path = require('path'), { execFile } = require('child_process');
 const OUT = path.join(__dirname, '..', 'data', 'us.json'), HOST = 'https://stockanalysis.com';
 const NEWS = path.join(__dirname, '..', 'data', 'us-news.json'), { okTitle, report, same, about } = require('../src/headlines.js');
+const PRICES = path.join(__dirname, '..', 'data', 'us-prices.json');
 /* companies the guides use as examples: their figures are kept after the twelve months */
 const GUIDE = ['ANT', 'BOBS', 'BSP', 'CBRS', 'CSQR', 'INIO', 'MANE', 'SPCX'];
 const TODAY = new Date().toISOString().slice(0, 10), YEAR = +TODAY.slice(0, 4), SINCE = `${YEAR - 1}${TODAY.slice(4)}`, dir = process.argv[2];
@@ -38,7 +40,7 @@ function read(s, i) {
 const after = (s, key, from = 0) => { const i = s.indexOf(key, from); return i < 0 ? null : read(s, i + key.length); };
 const lists = (s, re) => [...s.matchAll(re)].flatMap((m) => read(s, m.index + m[0].length));
 const m1 = (s, re) => (s.match(re) || [])[1];
-const mil = (v) => (v == null ? null : Math.abs(v) >= 1e8 ? Math.round(v / 1e6) : Math.round(v / 1e5) / 10);
+const mil = (v) => (v == null ? null : Math.abs(v) >= 1e8 ? Math.round(v / 1e6) : Math.abs(v) >= 1e7 ? Math.round(v / 1e5) / 10 : Math.abs(v) >= 1e6 ? Math.round(v / 1e4) / 100 : Math.round(v / 1e3) / 1e3);
 
 function money(s) {
   const at = s.indexOf('{id:"revenue-income"'), cb = s.indexOf('{id:"cash-debt"');
@@ -73,7 +75,7 @@ function halves(q) {
     const two = twin(i), [p, y] = q.name[i].split(' ');
     if (!two && /^Q[24]/.test(p) && q.name[i + 1] !== `Q${p[1] - 1} ${y}`) continue; /* half of a half year whose other part is missing */
     out.to.push(q.to[i]); out.name.push(two ? `H${p[1] / 2} ${y}` : q.name[i]);
-    for (const k of ['sales', 'op', 'net']) if (out[k]) out[k].push(q[k][i] == null ? null : two ? Math.round(q[k][i] * 20) / 10 : q[k][i]);
+    for (const k of ['sales', 'op', 'net']) if (out[k]) out[k].push(q[k][i] == null ? null : two ? Math.round(q[k][i] * 2000) / 1000 : q[k][i]);
     if (two) i++;
   }
   return out;
@@ -92,7 +94,8 @@ function stories(p, name) {
 (async () => {
   const file = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', f + '.json'), 'utf8')), text = file('us-text'), ft = file('us-filed-text'), wp = file('us-pipeline'), told = Object.fromEntries([...wp.filed, ...wp.withdrawn].map((o) => [o.t, o]));
   const old = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { list: [] }, was = Object.fromEntries(old.list.map((o) => [o.t, o]));
-  const oldNews = fs.existsSync(NEWS) ? JSON.parse(fs.readFileSync(NEWS, 'utf8')) : { by: {} }, by = {};
+  const oldNews = fs.existsSync(NEWS) ? JSON.parse(fs.readFileSync(NEWS, 'utf8')) : { by: {} }, by = {}, prices = {}, keepPrices = {};
+  const oldPrices = fs.existsSync(PRICES) ? JSON.parse(fs.readFileSync(PRICES, 'utf8')) : { by: {} };
   const [y, y0, l, f] = await Promise.all([get(`${HOST}/ipos/${YEAR}/`, 'y1'), get(`${HOST}/ipos/${YEAR - 1}/`, 'y0'), get(HOST + '/ipos/lockups/', 'lock'), get(HOST + '/ipos/filings/', 'fil')]);
   const all = [...lists(y, /\bdata:(?=\[\{s:)/g), ...lists(y0, /\bdata:(?=\[\{s:)/g)].filter((x) => x.ipoDate >= SINCE), locks = lists(l, /\b\w+Data:(?=\[\{s:)/g), filed = lists(f, /initialData:(?=\[\{s:)/g);
   if (all.length < 50) throw new Error('The list of IPOs could not be read. Nothing was changed.');
@@ -100,16 +103,19 @@ function stories(p, name) {
   const want = all.filter((x) => x.ipoPrice && x.ipoPrice !== 10 && !x.s.includes('=')), out = [];
   const one = async (x) => {
     const u = `${HOST}/stocks/${x.s.toLowerCase()}/`, k = x.s.toLowerCase();
-    const [p, h, fin, qp] = await Promise.all([get(u, 's/' + k), get(u + 'history/', 's/' + k + '-h'), get(u + 'financials/', 's/' + k + '-f'), get(u + 'financials/?p=quarterly', 's/' + k + '-q')]);
+    const [p, h, fin, qp, st] = await Promise.all([get(u, 's/' + k), get(`${HOST}/api/symbol/s/${x.s}/history?range=1Y&period=Daily`, 's/' + k + '-d'), get(u + 'financials/', 's/' + k + '-f'), get(u + 'financials/?p=quarterly', 's/' + k + '-q'), get(u + 'statistics/', 's/' + k + '-s')]);
     if (p) by[x.s] = stories(p, (text[x.s] || {}).n || x.n); else if (oldNews.by[x.s]) by[x.s] = oldNews.by[x.s];
     const due = iso(m1(p, /earningsDate:"([^"]+)"/) || '');
-    const info = Object.fromEntries((after(p, 'infoTable:') || []).map((r) => [r.t, r.v])), at = h.indexOf('data:{cols:'), v = at < 0 ? null : after(h, 'data:', at).v;
-    const r = v || [[], [], [], [], []], z = r[0].length - 1, whole = r[0][z] === x.ipoDate;
-    if (!v && was[x.s]) return out.push(was[x.s]); /* page did not load: keep what we had */
-    out.push({ t: x.s, n: x.n, date: x.ipoDate, offer: x.ipoPrice, last: r[4][0] || x.ippc, asOf: r[0][0], day1: whole ? r[4][z] : null, hi: +m1(h, /h52:([\d.]+)/) || (whole ? Math.max(...r[2]) : null), lo: +m1(h, /l52:([\d.]+)/) || (whole ? Math.min(...r[3]) : null),
+    const info = Object.fromEntries((after(p, 'infoTable:') || []).map((r) => [r.t, r.v]));
+    let v = []; try { v = JSON.parse(h).data.filter((d) => d.t >= x.ipoDate && d.c > 0); } catch { /* keep yesterday's */ }
+    const top = v[0] || {}, first = v[v.length - 1] || {}, whole = first.t === x.ipoDate, own = (id) => +m1(st, new RegExp(`id:"${id}"[^}]*?value:"([\\d.]+)%"`)) || null;
+    if (v.length) prices[x.s] = v; else if (oldPrices.by[x.s]) keepPrices[x.s] = oldPrices.by[x.s];
+    if (!v.length && was[x.s]) return out.push(was[x.s]); /* page did not load: keep what we had */
+    out.push({ t: x.s, n: x.n, date: x.ipoDate, offer: x.ipoPrice, last: top.c || x.ippc, asOf: top.t, chg: v.length > 1 ? top.ch : null, prev: v.length > 1 ? v[1].c : null, vol: Math.round(top.v) || null, day1: whole ? first.c : null, hi: whole ? Math.max(...v.map((d) => d.h || d.c)) : null, lo: whole ? Math.min(...v.map((d) => d.l || d.c)) : null,
+      own: st ? { inst: own('sharesInstitutions'), insider: own('sharesInsiders') } : (was[x.s] || {}).own || null,
       mc: mil(+m1(p, /marketCap:(\d+)/)), staff: +(info.Employees || '').replace(/,/g, '') || null, ex: info['Stock Exchange'] || null, industry: info.Industry || null, cik: m1(p, /cik:"0*(\d+)"/) || null, fin: fin ? money(fin) : (was[x.s] || {}).fin || null, q: qp ? quarters(qp) : (was[x.s] || {}).q || null, due: due && due >= TODAY ? due : null });
   };
-  for (let i = 0; i < want.length; i += 6) { await Promise.all(want.slice(i, i + 6).map(one)); if (!dir) await wait(700); }
+  for (let i = 0; i < want.length; i += 5) { await Promise.all(want.slice(i, i + 5).map(one)); if (!dir) await wait(700); }
   out.sort((a, b) => b.date.localeCompare(a.date) || a.t.localeCompare(b.t));
   const mine = new Set(out.map((o) => o.t));
   const unlocks = locks.filter((x) => x.lockupDate && mine.has(x.s)).map((x) => ({ t: x.s, date: x.lockupDate, shares: x.lockupShares, url: /^https:\/\/www\.sec\.gov\//.test(x.lockupFilingUrl || '') ? x.lockupFilingUrl : null }));
@@ -128,6 +134,11 @@ function stories(p, name) {
   if (out.length < old.list.filter((o) => o.date >= SINCE).length * 0.9) throw new Error('Far fewer companies than last time. Nothing was changed.');
   fs.writeFileSync(OUT, JSON.stringify({ since: SINCE, past: [...(old.past || []), ...old.list].filter((o) => GUIDE.includes(o.t) && !mine.has(o.t)), asOf: out.map((o) => o.asOf || '').sort().pop(), source: { name: 'Stock Analysis', url: `${HOST}/ipos/${YEAR}/` }, count: { all: all.length, filed: filed.length }, list: out, unlocks, pipeline }, null, 1).replace(/\n\s+(-?[\d.]+|null|"\d{4}")(?=,?\n)/g, ' $1').replace(/([\d"l]) *\n\s+\]/g, '$1 ]') + '\n');
   fs.writeFileSync(NEWS, JSON.stringify({ checked: TODAY, by: Object.fromEntries(Object.entries(by).filter(([, v]) => v.news.length || v.reports.length).sort(([a], [b]) => a.localeCompare(b))) }, null, 1) + '\n');
+  /* closing prices, oldest first, against one list of trading days */
+  const days = [...new Set([...oldPrices.days || [], ...Object.values(prices).flatMap((v) => v.map((d) => d.t))])].filter((d) => d >= SINCE).sort(), row = {};
+  for (const [t, v] of Object.entries(prices)) { const on = Object.fromEntries(v.map((d) => [d.t, d.c])), a = days.indexOf(v[v.length - 1].t); row[t] = { from: days[a], c: days.slice(a, days.indexOf(v[0].t) + 1).map((d) => on[d] || null) }; }
+  const lines = Object.entries({ ...keepPrices, ...row }).sort(([a], [b]) => a.localeCompare(b)).map(([t, v]) => `${JSON.stringify(t)}: ${JSON.stringify(v)}`);
+  fs.writeFileSync(PRICES, `{ "days": ${JSON.stringify(days)},\n"by": {\n${lines.join(',\n')}\n} }\n`);
   const need = out.filter((o) => !text[o.t]).map((o) => o.t);
   console.log(`${out.length} companies, ${unlocks.length} lock-up dates, ${pipeline.length} filings.` + (need.length ? ` Write an entry in data/us-text.json for: ${need.join(', ')}.` : ''));
   const nf = pipeline.filter((o) => !ft[o.t] && !told[o.t]).map((o) => o.t), gone = old.list.filter((o) => !mine.has(o.t)).map((o) => o.t);

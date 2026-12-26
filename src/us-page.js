@@ -35,57 +35,100 @@ function money(r) {
 ${paras(r.numbers)}${paras(out)}<details><summary>All the figures</summary>${table([cur, ...lab], rows)}</details>`;
 }
 
-function path(r, base) {
-  const first = r.first || (r.ipo && r.ipo.listPrice), pts = [!r.unusual && ['Offer', r.offer], first && ['First trade', first], r.day1 && ['Day 1 close', r.day1], r.hi && ['Highest', r.hi], r.lo && ['Lowest', r.lo], ['Latest', r.last]].filter(Boolean);
-  const start = r.unusual ? first : r.offer, s = `<b>${a100(1000 * r.last / start)}</b>`;
-  return `<section id="price"><h2>What the share has done</h2>${r.unusual ? `<p>${esc(r.unusual)}</p>` : ''}
-<div class="path">${pts.map(([n, v]) => `<div class="${n === 'Latest' ? 'last' : n === 'Offer' ? 'off' : ''}"><span>${n}</span><i style="width:${(v / Math.max(...pts.map((p) => p[1])) * 100).toFixed(1)}%"></i><b>${usd(v)}</b></div>`).join('')}</div>
-<p>$1,000 put in at the ${r.unusual ? 'first trade' : 'offer price'} was worth ${s} on ${fmt(r.asOf)}.${r.day1 ? ` Bought at the first day's close, it would be <b>${a100(1000 * r.last / r.day1)}</b>.` : ''} ${!r.unusual && (first || r.day1) ? `Few people in India can buy at the offer price. <a href="${base}guides/us-first-day/">Why that matters</a>` : ''}</p>
-<p><small>${r.hi ? 'Highest and lowest are the extremes since listing. ' : ''}Prices are closing prices for ${fmt(r.asOf, 'year')}, not live.</small></p></section>`;
-}
-
 function locks(r, us, now, base) {
   const l = us.unlocks.filter((u) => u.t === r.t);
   if (!l.length) return '';
-  return `<section id="lockup"><h2>When insiders can sell</h2><p>Staff and early investors agreed not to sell for a while. That promise ends on the dates below.</p>${table(['Date', 'Shares', 'Part of the company'], l.map((u) => [`${fmt(u.date, 'year')}<small>${u.date < now.day ? 'Passed' : 'Still to come'}${u.url ? `, <a href="${esc(u.url)}" rel="nofollow noopener">SEC filing</a>` : ''}</small>`, u.shares ? L.num(u.shares / 1e6, 1) + ' million' : esc(u.text), u.part ? `about ${L.num(u.part, u.part < 1 ? 1 : 0)}%` : 'Not worked out']), 'stack')}
-<p>They may sell from then. It does not mean they will. ${us.steps[r.t] ? `<a href="${base}us/lockups/${r.slug}/">The full ${esc(r.n)} lock-up schedule</a>. ` : ''}<a href="${base}guides/us-lock-ups/">How lock-ups work</a></p></section>`;
+  return `<p>Staff and early investors agreed not to sell for a while. That promise ends on the dates below.</p>${table(['Date', 'Shares', 'Part of the company'], l.map((u) => [`${fmt(u.date, 'year')}<small>${u.date < now.day ? 'Passed' : 'Still to come'}${u.url ? `, <a href="${esc(u.url)}" rel="nofollow noopener">SEC filing</a>` : ''}</small>`, u.shares ? L.num(u.shares / 1e6, 1) + ' million' : esc(u.text), u.part ? `about ${L.num(u.part, u.part < 1 ? 1 : 0)}%` : 'Not worked out']), 'stack')}
+<p>They may sell from then. It does not mean they will. ${us.steps[r.t] ? `<a href="${base}us/lockups/${r.slug}/">The full ${esc(r.n)} lock-up schedule</a>. ` : ''}<a href="${base}guides/us-lock-ups/">How lock-ups work</a></p>`;
+}
+
+/* ---- the page: a price header and a column of small cards; anything longer is folded away ---- */
+const big = (v, cur) => X.cash(v, cur);
+const fold = (t, body, id) => (body ? `<details class="fold"${id ? ` id="${id}"` : ''}><summary>${t}</summary>${body}</details>` : '');
+const count = (n) => (n >= 1e9 ? L.num(n / 1e9, 1) + ' billion' : n >= 1e6 ? L.num(n / 1e6, 1) + ' million' : n >= 1e3 ? L.num(n / 1e3, 0) + ',000' : String(n));
+
+function chart(r, us) {
+  const p = us.prices.by[r.t]; if (!p || p.c.length < 2) return '';
+  const a = us.prices.days.indexOf(p.from), d = [], c = [];
+  p.c.forEach((v, k) => { if (v) { d.push(us.prices.days[a + k]); c.push(v); } });
+  const from = r.unusual ? c[0] : r.offer, s = L.spark(c, r.unusual ? null : r.offer), move = (c[c.length - 1] / from - 1) * 100;
+  const tabs = [['1W', 7], ['1M', 1], ['3M', 3], ['6M', 6], ['Since IPO', 0]];
+  return `<section class="card chartbox" id="price" data-chart='${JSON.stringify({ d, c, o: r.unusual ? null : r.offer, from })}'>
+<p class="read-out" aria-live="polite"><b class="${move < 0 ? 'dn' : 'up'}">${pct(move)}</b> since ${r.unusual ? 'the first day' : 'the IPO price'}</p>
+<div class="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="Closing price from ${fmt(d[0], 'year')} to ${fmt(d[d.length - 1], 'year')}: lowest close ${usd(s.lo)}, highest close ${usd(s.hi)}, latest ${usd(c[c.length - 1])}"><path class="fill" d="${s.area}"/><path class="line" d="${s.line}"/><line class="base" x1="0" x2="600" y1="${s.base || 0}" y2="${s.base || 0}"${s.base == null ? ' visibility="hidden"' : ''}/></svg>${s.base == null ? '<span class="tag" hidden></span>' : `<span class="tag" style="top:${s.base / 2}%">IPO ${usd(r.offer)}</span>`}<i class="dot" hidden></i></div>
+<div class="when"><span>${fmt(d[0], 'year')}</span><span>${fmt(d[d.length - 1], 'year')}</span></div>
+<div class="pills" role="group" aria-label="Period" hidden>${tabs.map(([n, m]) => `<button type="button" data-m="${m}" aria-pressed="${!m}">${n}</button>`).join('')}</div></section>`;
+}
+
+/* sales and profit side by side, four or five periods */
+function pair(lab, sales, net, cur) {
+  const W0 = 340, H = 150, T = 14, all = [...sales, ...net].map((x) => x || 0), hi = Math.max(0, ...all), lo = Math.min(0, ...all), span = hi - lo || 1, y = (v) => T + (hi - v) / span * (H - T * 2), w = W0 / lab.length, b = Math.min(26, w * 0.3);
+  const bar = (v, x, c) => (v ? `<rect class="${c}" x="${x.toFixed(1)}" y="${Math.min(y(v), y(0)).toFixed(1)}" width="${b.toFixed(1)}" height="${Math.max(1.5, Math.abs(y(v) - y(0))).toFixed(1)}" rx="2"/>` : '');
+  return `<svg class="pair" viewBox="0 0 ${W0} ${H + 16}" role="img" aria-label="${lab.map((l, k) => `${l}: sales ${big(sales[k], cur) || 'none'}, ${big(net[k], cur) ? `profit or loss ${big(net[k], cur)}` : 'profit not given'}`).join('. ')}"><line class="axis" x1="0" x2="${W0}" y1="${y(0).toFixed(1)}" y2="${y(0).toFixed(1)}"/>${lab.map((l, k) => bar(sales[k], w * k + w / 2 - b - 1, 'c1') + bar(net[k], w * k + w / 2 + 1, 'c2') + `<text x="${(w * k + w / 2).toFixed(1)}" y="${H + 11}">${l}</text>`).join('')}</svg>`;
+}
+function pane(lab, sales, net, cur, note) {
+  const n = lab.length - 1, row = (v) => [...v].reverse();
+  return `${pair(lab, sales, net, cur)}<p class="key"><span><i class="k-bid"></i>Sales</span><span><i class="k-list"></i>Profit or loss</span></p>
+<table class="mini"><thead><tr><th>${note[0]}</th><th class="n">Sales</th><th class="n">Profit or loss</th></tr></thead><tbody>${row(lab).map((l, k) => `<tr><th scope="row">${l}</th><td class="n">${big(sales[n - k], cur) || 'None'}</td><td class="n">${big(net[n - k], cur) || 'Not given'}</td></tr>`).join('')}</tbody></table>${note[1] ? `<p><small>${note[1]}</small></p>` : ''}`;
+}
+function financials(r, us, deep) {
+  const q = r.q, f = r.fin, x = X.latest(q), rep = (us.news[r.t] || {}).reports || [], P = [];
+  if (x && (q.sales || q.net)) {
+    const n = Math.min(4, q.to.length), at = (v) => Array.from({ length: n }, (_, k) => (v ? v[k] : null)).reverse(), half = /^H/.test(q.name[0]);
+    const say = x.sales && x.grow != null ? `Sales were ${x.grow > 500 ? `up from ${big(x.before, x.cur)}` : `${Math.abs(x.grow).toFixed(0)}% ${x.grow < 0 ? 'lower' : 'higher'} than`} a year before.` : '';
+    P.push(['Quarterly', pane(q.to.slice(0, n).map(mon).reverse(), at(q.sales), at(q.net), q.cur, [half ? 'Six months to' : q.name.slice(0, n).some((t) => /^H/.test(t)) ? 'Period to' : 'Three months to', [say, X.gap(q, n) ? 'Our source leaves out a period here.' : ''].filter(Boolean).join(' ')])]);
+  }
+  if (f && (f.sales || f.net)) {
+    const lt = f.latest && f.latest.net != null && f.latest.to.slice(0, 7) > `${f.years[f.years.length - 1]}-12` ? f.latest : null, nul = f.years.map(() => null);
+    P.push(['Yearly', pane([...f.years, ...(lt ? ['12 months'] : [])], [...(f.sales || nul), ...(lt ? [lt.sales] : [])], [...(f.net || nul), ...(lt ? [lt.net] : [])], f.cur, ['Year', lt ? `"12 months" is the year to ${mon(lt.to)}. It overlaps ${f.years[f.years.length - 1]}.` : ''])]);
+  }
+  if (!P.length && !deep && !rep.length) return '';
+  const id = r.t.toLowerCase(), latest = rep.find((k) => k.kind !== 'Earnings release') || rep[0];
+  return `<section class="card fin" id="quarters"><h2>Sales and profit</h2>${P.map(([n], k) => `<input type="radio" name="fin-${id}" id="fin-${id}-${k}"${k ? '' : ' checked'}><label for="fin-${id}-${k}">${n}</label>`).join('')}${P.map((v, k) => `<div class="pane p${k}">${v[1]}</div>`).join('')}
+${latest ? `<p>${X.ext(latest.url, `Read the latest report (${latest.period})`)}</p>` : P.length ? '' : '<p>No quarterly report that we can show yet.</p>'}
+${fold('More about the accounts', deep + (rep.length > 1 ? `<h3>All reports</h3><ul class="feed">${rep.map((k) => `<li>${X.ext(k.url, `${k.kind}, ${k.period}`)}<small>${fmt(k.d, 'year')}</small></li>`).join('')}</ul>` : ''))}</section>`;
+}
+function events(r, us, now, base) {
+  const coming = [...us.unlocks.filter((u) => u.t === r.t && u.date >= now.day).slice(0, 1).map((u) => [u.date, `Insiders may sell${u.shares ? ` ${L.num(u.shares / 1e6, 1)} million shares` : ''}${u.part ? `, about ${L.num(u.part, u.part < 1 ? 1 : 0)}% of the company` : ''}`]), ...(r.due && r.due >= now.day ? [[r.due, 'Next results expected']] : [])].sort((a, b) => a[0].localeCompare(b[0]));
+  const n = (us.news[r.t] || {}).news || [];
+  return `<section class="card" id="news"><h2>News and dates</h2>${coming.length ? `<ul class="coming">${coming.map(([d, t]) => `<li><b>${fmt(d, 'year')}</b> ${t}</li>`).join('')}</ul>` : ''}${n.length ? X.feed(n.slice(0, 2)) : '<p>No recent news that we can show.</p>'}${n.length > 2 ? fold(`${n.length - 2} more ${n.length > 3 ? 'headlines' : 'headline'}`, X.feed(n.slice(2))) : ''}${fold('When insiders can sell', locks(r, us, now, base), 'lockup')}</section>`;
+}
+function range(r) {
+  if (!r.hi || !r.lo || r.hi <= r.lo) return '';
+  const at = (v) => Math.max(0, Math.min(100, (v - r.lo) / (r.hi - r.lo) * 100)).toFixed(1);
+  return `<section class="card"><h2>Price range since listing</h2><div class="rng"><i style="left:${at(r.last)}%"></i></div><div class="ends"><span>Lowest<b>${usd(r.lo)}</b></span><span>Highest<b>${usd(r.hi)}</b></span></div>
+<p>${r.unusual ? esc(r.unusual) : `$1,000 of shares at the IPO price would now be worth <b>${a100(1000 * r.last / r.offer)}</b>.${r.day1 ? ` Bought at the end of the first day, <b>${a100(1000 * r.last / r.day1)}</b>.` : ''}`}</p></section>`;
+}
+function owners(r) {
+  const o = r.own; if (!o || !o.inst || o.insider == null || o.inst + o.insider > 100) return '';
+  const l = [['Funds and institutions', o.inst, 'k-bid'], ['Insiders', o.insider, 'k-list'], ['Everyone else', 100 - o.inst - o.insider, 'k-hold']];
+  return `<section class="card"><h2>Who owns it</h2><div class="split">${l.map(([, v, k]) => `<i class="${k}" style="flex:${v.toFixed(2)}"></i>`).join('')}</div><ul class="own">${l.map(([n, v, k]) => `<li><i class="${k}"></i>${n}<b>${v.toFixed(1)}%</b></li>`).join('')}</ul><p><small>Insiders are directors, managers and some large owners. Everyone else is small investors, staff and early backers. Sites count these differently, so other apps may show other figures.</small></p></section>`;
 }
 
 module.exports = function usPage(r, c, us, data, now) {
-  const g = us.group[r.g], i = r.ipo, title = r.n, peers = g.list.filter((x) => x !== r).sort((a, b) => (b.mc || 0) - (a.mc || 0)).slice(0, 6);
-  const first = r.first || (i && i.listPrice), acc = c && c.accounts ? accounts(c, true) : c && c.numbers ? paras(c.numbers) : money(r), watch = (c && c.watch) || r.watch, what = (c && c.what) || r.what;
-  const facts = [['Latest price', `${usd(r.last)} (${fmt(r.asOf)})`], ['Change since the offer', r.ret == null ? null : pct(r.ret)], ['Value of the whole company', U.usd(r.mc)], ['Raised in the IPO', r.raised ? U.usd(r.raised) + (r.raisedNote ? `, ${r.raisedNote}` : '') : null], ['Exchange', r.ex || (i && i.exchange)], ['Ticker', r.t], ['Industry', g.name], ['Staff', r.staff ? L.num(r.staff) : null], ['Legal name', r.legal === r.n ? null : r.legal]];
-  const src = [...(i ? L.sources(i, c) : []), ...(r.source ? [r.source] : []), { name: 'Stock Analysis', url: `https://stockanalysis.com/stocks/${r.t.toLowerCase()}/` }];
+  const g = us.group[r.g], i = r.ipo, title = r.n, peers = g.list.filter((x) => x !== r).sort((a, b) => (b.mc || 0) - (a.mc || 0)).slice(0, 4);
+  const first = r.first || (i && i.listPrice), deep = c && c.accounts ? accounts(c, true) : c && c.numbers ? paras(c.numbers) : money(r), watch = (c && c.watch) || r.watch, what = (c && c.what) || r.what, ex = r.ex || (i && i.exchange);
+  const facts = [['Started trading', fmt(r.date, 'year')], ['IPO price', r.unusual ? null : usd(r.offer)], ['First trade', first ? usd(first) : null], ['First day close', r.day1 ? usd(r.day1) : null], ['Raised in the IPO', r.raised ? U.usd(r.raised) + (r.raisedNote ? `, ${r.raisedNote}` : '') : null], ['Industry', g.name], ['Staff', r.staff ? L.num(r.staff) : null], ['Legal name', r.legal === r.n ? null : r.legal]];
+  const src = [...(i ? L.sources(i, c) : []), ...(r.source ? [r.source] : []), { name: 'Stock Analysis', url: `https://stockanalysis.com/stocks/${r.t.toLowerCase()}/` }], day = r.chg == null || r.prev == null ? null : r.last - r.prev;
+  const stats = [['Company value', U.usd(r.mc)], ['IPO price', r.unusual ? null : usd(r.offer)], ['Shares traded', r.vol ? count(r.vol) : null], ['Listed', fmt(r.date, 'year')]];
   return {
-    path: `ipo/${r.slug}/`, nav: 'us', kind: 'Article', updated: us.asOf, about: [r.legal, `${(r.ex || (i && i.exchange) || '').toUpperCase()}:${r.t}`], crumb: title, trail: [[`us/${g.slug}/`, g.name]],
+    path: `ipo/${r.slug}/`, nav: 'us', kind: 'Article', updated: us.asOf, about: [r.legal, `${(ex || '').toUpperCase()}:${r.t}`], crumb: title, trail: [[`us/${g.slug}/`, g.name]],
     title: S0.title(...(us.unlocks.some((u) => u.t === r.t && u.date >= now.day) ? [`${title} (${r.t}) IPO: share price, lock-up date and accounts`, `${title} (${r.t}) IPO: share price and lock-up date`] : []), `${title} (${r.t}) IPO: share price, sales and business`, `${title} (${r.t}) IPO: share price`, `${title} (${r.t}) IPO`),
     description: S0.desc(`${title} IPO: ${r.unusual ? '' : `offer price ${usd(r.offer)}, `}trading since ${fmt(r.date, 'year')}, last price ${usd(r.last)}.`, `${r.line}.`, us.unlocks.some((u) => u.t === r.t) ? 'With accounts and lock-up dates.' : 'With accounts and SEC filings.'),
-    body: (base) => {
-      const S = [
-        ['business', 'The business', `<section id="business"><h2>What it does</h2>${paras(what)}</section>`],
-        ['price', 'Share price', path(r, base)],
-        ['news', 'News', X.companyNews(r.t, us)],
-        ['quarters', 'Quarterly reports', X.quarterly(r, us)],
-        ['accounts', 'Yearly accounts', acc ? `<section id="accounts"><h2>What the yearly accounts show</h2>${acc}</section>` : ''],
-        ['notice', 'Points to notice', watch && watch.length ? `<section id="notice"><h2>Points to notice</h2><dl class="points">${watch.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>` : ''],
-        ['lockup', 'Lock-up', locks(r, us, now, base)],
-        ['peers', 'Same industry', `<section id="peers"><h2>Others that listed this year</h2><p><a href="${base}us/${g.slug}/">${g.name}</a>: ${g.list.length} companies.</p>${table(['Company', 'Latest', 'Change since offer'], peers.map((x) => [`<a href="${base}ipo/${x.slug}/">${esc(x.n)}</a><small>${esc(x.line)}</small>`, usd(x.last), x.ret == null ? 'See page' : chg(x.ret)]))}</section>`]
-      ].filter((s) => s[2]);
-      return `<p class="crumb"><a href="${base}">US IPOs</a> <span>/</span> <a href="${base}us/${g.slug}/">${g.name}</a></p>
-<h1>${esc(title)} IPO <span class="tick">${esc(r.t)}</span></h1><p class="lead">${esc(r.line)}.</p>
-<p class="short">${r.unusual ? '' : `One share cost ${usd(r.offer)} in the IPO. `}On ${fmt(r.asOf, 'year')} it traded at ${usd(r.last)}${r.unusual || Math.abs(r.ret) < 0.05 ? '' : `, which is ${L.num(Math.abs(r.ret), 1)}% ${r.ret < 0 ? 'lower' : 'higher'}`}.</p>
-<div class="doc"><aside><ol class="steps">${[['Started trading', fmt(r.date, 'year')], ...(r.unusual ? [] : [['Offer price', usd(r.offer)]]), ...(first ? [['First trade', usd(first)]] : [])].map(([k, v]) => `<li><span>${k}</span><b>${v}</b></li>`).join('')}</ol>
-<dl class="side">${facts.filter((f) => f[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></aside>
-<article>${W.box(['Offer price', 'First trade', 'Value of the whole company', 'Ticker', 'Exchange', 'Insider', 'Lock-in or lock-up'], base)}
-<nav class="jump" aria-label="On this page">${S.map((s) => `<a href="#${s[0]}">${s[1]}</a>`).join('')}</nav>
-${S.map((s) => s[2]).join('\n')}
-${i && i.notes.length ? `<section><h2>Also worth knowing</h2><ul>${i.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : ''}
-${notes(r.slug, true)}
-<section><h2>Check it yourself</h2>${r.cik ? `<p><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=${r.cik}&amp;type=424B4" rel="nofollow noopener">The final prospectus on SEC EDGAR</a> has the price, the risks and three years of accounts. <a href="${base}guides/reading-an-s-1/">How to read one</a></p>` : ''}
-${i && i.check.length ? `<h3>Where sources disagree or fall short</h3><ul>${i.check.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
-<p>Sources: ${src.map((x) => `<a href="${esc(x.url)}" rel="nofollow noopener">${esc(x.name)}</a>`).join(', ')}</p><p><small>${i ? '' : 'Prices and accounts come from one data site, so check them in the filing. '}Updated ${fmt(us.asOf, 'year')}.</small></p></section>
-</article></div>`;
-    }
+    body: (base) => `<div class="co"><p class="crumb"><a href="${base}us/listed/">US IPOs</a> <span>/</span> <a href="${base}us/${g.slug}/">${g.name}</a></p>
+<header class="quote"><div><h1>${esc(title)}</h1><p>${esc(r.t)}${ex ? `, ${esc(ex)}` : ''}</p></div><div class="now-price"><b>${usd(r.last)}</b>${day == null ? '' : `<span class="${day < 0 ? 'dn' : 'up'}">${day < 0 ? '▼' : day > 0 ? '▲' : ''} ${usd(Math.abs(day))} (${Math.abs(r.chg).toFixed(2)}%)</span>`}<small>Close, ${fmt(r.asOf)}</small></div></header>
+<p class="oneline">${esc(r.line)}.</p>
+${chart(r, us)}
+<dl class="stats">${stats.filter((s) => s[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+${events(r, us, now, base)}
+${financials(r, us, deep || '')}
+${range(r)}
+${watch && watch.length ? `<section class="card" id="notice"><h2>Points to notice</h2>${watch.map(([t, d]) => fold(esc(t), `<p>${esc(d)}</p>`)).join('')}</section>` : ''}
+<section class="card" id="peers"><h2>Similar companies</h2><ul class="peers">${peers.map((x) => `<li><a href="${base}ipo/${x.slug}/">${esc(x.n)}<small>${esc(x.line)}</small></a><span>${usd(x.last)}<small>${x.ret == null ? '' : chg(x.ret)}</small></span></li>`).join('')}</ul><p><small>Change is since each one's IPO price.</small> <a href="${base}us/${g.slug}/">All ${g.list.length} in ${g.name}</a></p></section>
+${owners(r)}
+<section class="card" id="business"><h2>About ${esc(title)}</h2><p>${esc(what[0])}</p>${fold('Read more', `${paras(what.slice(1))}<dl class="facts">${facts.filter((f) => f[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${i && i.notes.length ? `<h3>Also worth knowing</h3><ul>${i.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}`)}</section>
+<section class="card">${fold('Official filings and sources', `${r.cik ? `<p>${X.ext(X.sec(r.cik), 'All filings on SEC EDGAR')}, the US regulator's website. The prospectus is the one marked 424B4. <a href="${base}guides/reading-an-s-1/">How to read one</a></p>` : ''}${i && i.check.length ? `<h3>Where sources disagree or fall short</h3><ul>${i.check.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p>Sources: ${src.map((x) => X.ext(x.url, x.name)).join(', ')}</p>`)}${fold('My notes and checklist', notes(r.slug, true))}${W.box(['Offer price', 'First trade', 'Value of the whole company', 'Ticker', 'Exchange', 'Insider', 'Lock-in or lock-up'], base).replace('class="words"', 'class="fold"')}</section>
+<p><small>Closing prices for ${fmt(r.asOf, 'year')}, not live. Facts only, not advice to buy or sell.</small></p></div>`
   };
 };
 const chg = (v) => `<b class="${v < 0 ? 'dn' : 'up'}">${pct(v)}</b>`;

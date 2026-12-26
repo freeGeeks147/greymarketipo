@@ -243,7 +243,15 @@
       atOffer: o.offer ? usd / o.offer : 0, atOpen: o.opening ? usd / o.opening : 0 };
   }
 
+  /* line for a price chart in a 600 by 200 box; ref is a price to mark, dropped when it is far outside the range */
+  function spark(c, ref) {
+    var lo = Math.min.apply(null, c), hi = Math.max.apply(null, c), show = ref != null && ref >= lo - (hi - lo) * 0.6 && ref <= hi + (hi - lo) * 0.6;
+    var a = show ? Math.min(lo, ref) : lo, b = show ? Math.max(hi, ref) : hi, y = function (v) { return +(b === a ? 100 : 10 + (b - v) / (b - a) * 180).toFixed(1); };
+    var pts = c.map(function (v, k) { return +(c.length > 1 ? k / (c.length - 1) * 600 : 0).toFixed(1) + ' ' + y(v); });
+    return { lo: lo, hi: hi, y: y, base: show ? y(ref) : null, line: 'M' + pts.join('L'), area: 'M0 200L' + pts.join('L') + 'L600 200Z' };
+  }
+
   return { esc: esc, addDays: addDays, addWorking: addWorking, diff: diff, nowIST: nowIST, fmt: fmt, num: num, inr: inr, price: price,
     band: band, size: size, minAmount: minAmount, pct: pct, status: status, badge: badge, timeline: timeline, table: table, groups: groups,
-    agenda: agenda, lots: lots, valuation: valuation, keyFigures: keyFigures, sources: sources, unlocks: unlocks, unlockTable: unlockTable, odds: odds, plan: plan, blockDates: blockDates, profit: profit, usCost: usCost };
+    agenda: agenda, lots: lots, valuation: valuation, keyFigures: keyFigures, sources: sources, unlocks: unlocks, unlockTable: unlockTable, odds: odds, plan: plan, blockDates: blockDates, profit: profit, usCost: usCost, spark: spark };
 });

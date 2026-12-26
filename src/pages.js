@@ -29,10 +29,10 @@ function spread(s, label) {
   return `<div class="spread" role="img" aria-label="${label}: ${s.buckets.map(([n, c]) => `${n}, ${c}`).join('; ')}">${s.buckets.map(([n, c]) => `<div><span>${n}</span><i class="${/Down/.test(n) ? 'c2' : /Flat/.test(n) ? 'c0' : 'c1'}" style="width:${(c / max * 100).toFixed(1)}%"></i><b>${c}</b></div>`).join('')}</div>`;
 }
 
-module.exports = function pages({ ipos: data, companies: co, brief, filings, stats, us: raw, usText, wait, steps, ft, news, industry }, cfg, now) {
+module.exports = function pages({ ipos: data, companies: co, brief, filings, stats, us: raw, usText, wait, steps, ft, news, industry, prices }, cfg, now) {
   const inAll = data.ipos.filter((i) => i.market === 'IN');
   const main = inAll.filter((i) => i.board === 'Mainboard'), sme = inAll.filter((i) => i.board === 'SME');
-  const us = U(raw, usText, data.ipos, { ft, wait, news, industry }), { checked: stepsChecked, ...stepRows } = steps;
+  const us = U(raw, usText, data.ipos, { ft, wait, news, industry, prices }), { checked: stepsChecked, ...stepRows } = steps;
   Object.assign(us, { steps: stepRows, stepsChecked });
   stats = { ...stats, us: us.stats };
   const fill = (t) => t.replace(/\{(\w+)\}/g, (_, k) => (k in us.stats ? Math.abs(Math.round(us.stats[k])) : _));
