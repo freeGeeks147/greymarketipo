@@ -1,0 +1,43 @@
+name: Update US prices and results
+
+# Runs on GitHub's own machines, so prices and charts stay fresh with no computer or chat open.
+# Writing for new companies and industry news is done separately, see .github/ipo-agent.md
+on:
+  schedule:
+    - cron: "23 22 * * 1-5" # after the US market has closed: 3:53 am in India, Tuesday to Saturday
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/prices.yml]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: prices
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/us-update.js
+      - run: node build.js
+      - run: node --test
+      - name: Save the new numbers and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data site
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "US prices $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main

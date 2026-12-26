@@ -30,7 +30,8 @@ The US is the main focus of the site, and its overview is the front page. Do thi
 The site covers a rolling year: companies that listed in the last twelve months, and those that have filed to come next.
 At weekends markets are shut: steps 1, 2 and 9 are enough unless something important happened.
 
-1. Run `node scripts/us-update.js`. It refreshes `data/us.json`: prices, accounts, quarterly results,
+1. GitHub runs the script below by itself after each US close (`.github/workflows/prices.yml`), so pull first. If that run has failed, find out why and fix it.
+   Then run `node scripts/us-update.js`. It refreshes `data/us.json`: prices, accounts, quarterly results,
    lock-up dates and filings, `data/us-news.json`: headlines and links to company reports,
    and `data/us-prices.json`: closing prices for the charts. Never edit those files by hand. If the script fails, keep the old file and say so.
 2. It prints the tickers that have no text yet. Write an entry for each in `data/us-text.json`, copying the shape
