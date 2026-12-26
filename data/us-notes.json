@@ -17,6 +17,12 @@
   ],
   "ANT": [
    {
+    "d": "2026-12-26",
+    "text": "A cryptography researcher says a security method in notes written by its AI, Claude, copies one she helped to design. The notes do credit that design, but she finds the credit unclear.",
+    "src": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/cryptographer-says-claude-rime-copies-mithril/"
+   },
+   {
     "d": "2026-12-23",
     "text": "The share rose 10% in a day and took the company's value back above $2 trillion. It had just had its worst two-day fall since listing.",
     "src": "Stock Analysis",
@@ -1457,6 +1463,14 @@
     "text": "Todd Smith, a director since July, took over as chief executive from Nima Farzan.",
     "src": "The Fly",
     "url": "https://www.tipranks.com/news/the-fly/latigo-biotherapeutics-says-todd-smith-to-succeed-nima-farzan-as-ceo-thefly-news"
+   }
+  ],
+  "CHWM": [
+   {
+    "d": "2026-12-17",
+    "text": "One drill hole found its longest stretch of niobium so far, 161 metres. It hopes to publish a first estimate of the whole deposit by June 2027.",
+    "src": "Company announcement",
+    "url": "https://stockanalysis.com/news/pr/372382-chilwa-minerals-reports-161-meters-at-0-36-nb-o-at-nakombe-representing-its-best-niobium-intercept-to-date/"
    }
   ]
  }

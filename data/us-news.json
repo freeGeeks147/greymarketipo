@@ -438,6 +438,12 @@
   "ANT": {
    "news": [
     {
+     "d": "2026-12-26",
+     "title": "Cryptographer says Claude's Rime scheme is mostly a copy of a design she co-wrote",
+     "src": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/cryptographer-says-claude-rime-copies-mithril/"
+    },
+    {
      "d": "2026-12-23",
      "title": "Anthropic rebounds 10% to retake $2T market cap after worst two-day drop since IPO",
      "src": "StockAnalysis",
@@ -466,12 +472,6 @@
      "title": "OpenAI opens unreleased GPT-Ada model to select partners as it and Anthropic float nine-figure access deals",
      "src": "StockAnalysis",
      "url": "https://stockanalysis.com/news/openai-voyager-gpt-ada-select-partners/"
-    },
-    {
-     "d": "2026-12-21",
-     "title": "Site behind Anthropic's $45B Nscale deal had steel frame collapse in high winds: FT",
-     "src": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/nscale-monarch-steel-frame-collapse/"
     }
    ],
    "reports": []
@@ -1598,15 +1598,46 @@
      "title": "Opening Day: Chilwa Minerals, Accelevation debut with new offerings",
      "src": "TheFly",
      "url": "https://www.tipranks.com/news/the-fly/opening-day-chilwa-minerals-accelevation-debut-with-new-offerings-thefly-news"
-    },
-    {
-     "d": "2026-07-09",
-     "title": "Africa-focused mineral exploration company Chilwa Minerals files for a $6 million US IPO",
-     "src": "Renaissance Capital",
-     "url": "https://www.renaissancecapital.com/IPO-Center/News/120382/Africa-focused-mineral-exploration-company-Chilwa-Minerals-files-for-a-$6-m"
     }
    ],
-   "reports": []
+   "reports": [
+    {
+     "d": "2026-10-28",
+     "kind": "Earnings release",
+     "period": "Q1 2027",
+     "url": "https://stockanalysis.com/quote/asx/CHW/filings/3898848/"
+    },
+    {
+     "d": "2026-09-29",
+     "kind": "Annual report",
+     "period": "H2 2026",
+     "url": "https://stockanalysis.com/quote/asx/CHW/filings/3854638/"
+    },
+    {
+     "d": "2026-09-29",
+     "kind": "Annual report",
+     "period": "H2 2026",
+     "url": "https://stockanalysis.com/quote/asx/CHW/filings/4284324/"
+    },
+    {
+     "d": "2026-07-30",
+     "kind": "Earnings release",
+     "period": "Q4 2026",
+     "url": "https://stockanalysis.com/quote/asx/CHW/filings/3854636/"
+    },
+    {
+     "d": "2026-04-27",
+     "kind": "Earnings release",
+     "period": "Q3 2026",
+     "url": "https://stockanalysis.com/quote/asx/CHW/filings/3854634/"
+    },
+    {
+     "d": "2026-03-15",
+     "kind": "Quarterly report",
+     "period": "H1 2026",
+     "url": "https://stockanalysis.com/quote/asx/CHW/filings/3854632/"
+    }
+   ]
   },
   "CNDR": {
    "news": [
@@ -1907,23 +1938,6 @@
      "title": "DMINT, Bitcoin Mining Company, Files for NASDAQ IPO",
      "src": "TradingView News",
      "url": "https://www.tradingview.com/news/tradingview:babec538187b8:0-dmint-bitcoin-mining-company-files-for-nasdaq-ipo/"
-    }
-   ],
-   "reports": []
-  },
-  "DNJF": {
-   "news": [
-    {
-     "d": "2025-12-29",
-     "title": "Riverstone, Fast-Fashion Supply Chain Services, Files for Nasdaq Capital Market IPO",
-     "src": "TradingView News",
-     "url": "https://www.tradingview.com/news/tradingview:bca5a65d8dd0b:0-riverstone-fast-fashion-supply-chain-services-files-for-nasdaq-capital-market-ipo/"
-    },
-    {
-     "d": "2025-12-29",
-     "title": "Hong Kong-based apparel producer Riverstone files and sets terms for a $15 million US IPO",
-     "src": "Renaissance Capital",
-     "url": "https://www.renaissancecapital.com/IPO-Center/News/115840/Hong-Kong-based-apparel-producer-Riverstone-files-and-sets-terms-for-a-$15-"
     }
    ],
    "reports": []
@@ -4697,41 +4711,6 @@
     }
    ]
   },
-  "OPAY": {
-   "news": [
-    {
-     "d": "2026-11-01",
-     "title": "SoftBank-backed OPay halted its IPO on NYSE, Bloomberg says",
-     "src": "TheFly",
-     "url": "https://www.tipranks.com/news/the-fly/softbank-backed-opay-halted-its-ipo-on-nyse-bloomberg-says-thefly-news-2"
-    },
-    {
-     "d": "2026-10-30",
-     "title": "Fintech OPay Raises $304 Million Ahead of NYSE Debut: NYSE Content Update",
-     "src": "PRNewsWire",
-     "url": "https://www.prnewswire.com/news-releases/fintech-opay-raises-304-million-ahead-of-nyse-debut-nyse-content-update-302924917.html"
-    },
-    {
-     "d": "2026-10-30",
-     "title": "OPay Announces Pricing of Initial Public Offering",
-     "src": "PR Newswire",
-     "url": "https://stockanalysis.com/news/pr/266686-opay-announces-pricing-of-initial-public-offering/"
-    },
-    {
-     "d": "2026-10-09",
-     "title": "Emerging markets fintech OPay files for an estimated $500 million US IPO",
-     "src": "Renaissance Capital",
-     "url": "https://www.renaissancecapital.com/IPO-Center/News/122155/emerging-markets-fintech-opay-files-for-an-estimated-500-million-us-ipo"
-    },
-    {
-     "d": "2026-10-09",
-     "title": "SoftBank-backed OPay reveals revenue rise in US IPO filing",
-     "src": "Reuters",
-     "url": "https://www.reuters.com/world/asia-pacific/softbank-backed-opay-reveals-revenue-rise-us-ipo-filing-2026-10-09/"
-    }
-   ],
-   "reports": []
-  },
   "OPTN": {
    "news": [
     {
@@ -5327,47 +5306,6 @@
      "url": "https://stockanalysis.com/stocks/roc/filings/3541376/"
     }
    ]
-  },
-  "ROZE": {
-   "news": [
-    {
-     "d": "2026-11-02",
-     "title": "Roze AI and BKB Energy Sign MOA to Evaluate AI Fire Forecasting System for AI Data Centers",
-     "src": "GlobeNewswire",
-     "url": "https://stockanalysis.com/news/pr/123138-roze-ai-and-bkb-energy-sign-moa-to-evaluate-ai-fire-forecasting-system-for-ai-data-centers/"
-    },
-    {
-     "d": "2026-10-26",
-     "title": "Roze AI Receives U.S. Patent Notice of Allowance for Shortest Evacuation Route Technology",
-     "src": "GlobeNewswire",
-     "url": "https://stockanalysis.com/news/pr/123139-roze-ai-receives-u-s-patent-notice-of-allowance-for-shortest-evacuation-route-technology/"
-    },
-    {
-     "d": "2026-10-19",
-     "title": "Roze AI Signs MOA Targeting Approximately US$111.8 Million in AI Fire Safety and Related Project Work",
-     "src": "GlobeNewswire",
-     "url": "https://stockanalysis.com/news/pr/123140-roze-ai-signs-moa-targeting-approximately-us-111-8-million-in-ai-fire-safety-and-related-project-work/"
-    },
-    {
-     "d": "2026-10-13",
-     "title": "Roze AI Announces Approximately US$14.8 Million (KRW 19.88 Billion) in New Contracts for AI-Powered Fire Risk Forecasting",
-     "src": "GlobeNewswire",
-     "url": "https://stockanalysis.com/news/pr/123141-roze-ai-announces-approximately-us-14-8-million-krw-19-88-billion-in-new-contracts-for-ai-powered-fire-risk-forecasting/"
-    },
-    {
-     "d": "2026-10-06",
-     "title": "Roze AI Expands Disaster Prevention and Physical AI Business with Approximately US$12.2 Million (KRW 16.4 Billion, Excluding VAT) in New Contracts in South Korea",
-     "src": "GlobeNewswire",
-     "url": "https://stockanalysis.com/news/pr/123142-roze-ai-expands-disaster-prevention-and-physical-ai-business-with-approximately-us-12-2-million-krw-16-4-billion-excludi/"
-    },
-    {
-     "d": "2026-09-29",
-     "title": "Roze AI Inc. Common Shares Expected to Begin Trading on Nasdaq on September 29, 2026",
-     "src": "GlobeNewswire",
-     "url": "https://stockanalysis.com/news/pr/123143-roze-ai-inc-common-shares-expected-to-begin-trading-on-nasdaq-on-september-29-2026/"
-    }
-   ],
-   "reports": []
   },
   "RTSN": {
    "news": [

@@ -1,8 +1,8 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "title": "Five IPOs open on Monday. In one of them, the company gets nothing",
  "paras": [
-  "Markets are shut today for Christmas and no Indian IPO is taking bids. That changes on Monday 28 December, when three mainboard and two SME issues open together. All five close on Wednesday, so money put into one cannot be used for another.",
+  "No Indian IPO is taking bids this weekend. On Monday 28 December three mainboard and two SME issues open together. All five close on Wednesday, so money put into one cannot be used for another.",
   "[Transline Technologies](transline-technologies) is the odd one out. Its ₹429 crore issue is entirely old shares, nearly all sold by the promoters, so the business itself receives nothing. It also lost ₹2.3 crore in its latest quarter, after three years of rising profit.",
   "[Oswal Cables](oswal-cables) earned more in the six months to September than in the whole year before. That is why some sites show it at 26 times earnings and others at about 80. [We explain how both can be right](guides/pe-ratio/).",
   "[Shriram Food Industry](shriram-food-industry) sells rice to more than 37 countries, but China suspended its registration in March. At least 70% of its issue is kept for retail investors, twice the usual share.",
@@ -10,7 +10,11 @@
  ],
  "more": [
   [
-   "How this week's issues closed",
+   "Lists on Monday",
+   "[Anjali Labtech](anjali-labtech), which makes lab-grown diamonds, starts trading on 28 December. It drew bids for 109 times its shares at ₹539 each."
+  ],
+  [
+   "How last week's issues closed",
    "[Supreet Chemicals](supreet-chemicals) drew bids for 45 times its shares. [Sagar Defence](sagar-defence-engineering), at ₹3,409 crore the largest of the week, managed 1.84 times. At [Neptune Holidays](neptune-holidays), individual investors took up only a quarter of their portion."
   ],
   [
@@ -23,12 +27,12 @@
   ]
  ],
  "us": {
-  "title": "No US IPOs are due until January, and one large one has slipped",
+  "title": "ITG insiders can sell from Monday, and no US IPO is due until January",
   "paras": [
-   "US markets are shut for Christmas and nothing is scheduled to list next week. [Nscale](nscale), a British company that builds data centres for AI, had been expected this year. Bloomberg reports it now aims for early 2027.",
-   "The reason is money. Nscale needs at least $30 billion to finish a site for its largest customer, [Anthropic](anthropic). The [queue for 2027](us/pipeline/) also has Barrick's American gold mines and SB Energy, a data centre builder backed by SoftBank.",
-   "They follow a record year that was hard on buyers. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more.",
-   "On Monday, insiders of [ITG](itg), which lays fibre cables, can sell for the first time. Those shares are most of the company, and the price has already halved."
+   "Trading resumes on Monday after Christmas. That is also the first day insiders of [ITG](itg), which lays fibre cables, may sell. Their shares are most of the company, and the price has already halved since the IPO.",
+   "The next big date is 5 January, when about 303 million more [Anthropic](anthropic) shares are freed. [All lock-up dates](us/lockups/)",
+   "Nothing is scheduled to list next week. [Nscale](nscale), a British company that builds data centres for AI, had been expected this year. Bloomberg reports it now aims for early 2027. The [queue for 2027](us/pipeline/) also has Barrick's American gold mines and SB Energy, a data centre builder backed by SoftBank.",
+   "They follow a record year that was hard on buyers. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more."
   ]
  }
 }
