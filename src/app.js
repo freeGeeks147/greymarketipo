@@ -103,7 +103,7 @@
     run();
   }
 
-  /* comments: load only when asked */
+  /* comments: loaded by the button, which the scroll watcher below presses */
   var talk = document.querySelector('[data-disqus]');
   if (talk) talk.addEventListener('click', function () {
     var d = talk.dataset, s = document.createElement('script');
@@ -115,6 +115,11 @@
     s.onload = function () { talk.hidden = true; };
     document.body.appendChild(s);
   });
+  /* comments open by themselves when the reader gets close to them */
+  if (talk && 'IntersectionObserver' in window) {
+    var near = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { near.disconnect(); talk.click(); } }, { rootMargin: '300px' });
+    near.observe(talk);
+  }
 
   /* checklist */
   var cl = document.querySelector('[data-checklist]');

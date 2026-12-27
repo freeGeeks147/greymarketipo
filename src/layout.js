@@ -9,7 +9,7 @@ const SUB = {
   in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'Listing prices'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-in dates'], ['compare/', 'Compare']]
 };
 
-/* Comment section. Nothing loads from Disqus until the reader presses the button. */
+/* Comment section. Nothing loads from Disqus until the reader scrolls near it. */
 const comments = (cfg, page, url) => (!cfg.disqusShortname || !/^(ipo|guides)\/./.test(page.path) || /glossary/.test(page.path) ? '' : `<section class="talk"><h2>Questions and comments</h2>
 <p>Ask about the business, the dates or the accounts, or tell us about a mistake. Every comment is read before it appears.</p>
 <p><b>No account needed.</b> Write your comment, enter a name and email, then tick "I'd rather post as a guest".</p>
