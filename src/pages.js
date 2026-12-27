@@ -24,6 +24,8 @@ const field = (id, label, value, help, attrs = '') => `<label class="field"><spa
 const md = (t, b) => esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, x, p) => `<a href="${b}${p.includes('/') ? p : `ipo/${p}/`}">${x}</a>`);
 
 /* Horizontal bars: how many shares opened in each range */
+/* A story opens with its first paragraph; the rest is one tap away */
+const story = (l) => `<p>${l[0]}</p>${l.length > 1 ? `<details class="more"><summary>Read the rest</summary>${l.slice(1).map((p) => `<p>${p}</p>`).join('')}</details>` : ''}`;
 function spread(s, label) {
   const max = Math.max(...s.buckets.map((x) => x[1]));
   return `<div class="spread" role="img" aria-label="${label}: ${s.buckets.map(([n, c]) => `${n}, ${c}`).join('; ')}">${s.buckets.map(([n, c]) => `<div><span>${n}</span><i class="${/Down/.test(n) ? 'c2' : /Flat/.test(n) ? 'c0' : 'c1'}" style="width:${(c / max * 100).toFixed(1)}%"></i><b>${c}</b></div>`).join('')}</div>`;
@@ -46,7 +48,7 @@ module.exports = function pages({ ipos: data, companies: co, brief, filings, sta
   P.push(require('./start.js')(us));
   P.push({ path: 'india/', updated: data.lastChecked, title: 'Mainboard IPOs in India: open, upcoming and recent', description: 'Open and upcoming mainboard IPOs on NSE and BSE: dates, price band, lot size, smallest bid, issue size and listing date.',
     body: (b) => `<h1>Mainboard IPOs in India</h1><p class="lead">Larger companies listing on NSE and BSE, the two Indian exchanges. One person can bid up to ₹2 lakh as a retail investor.</p>
-<div class="front"><article class="brief"><p class="date">Latest news, ${fmt(brief.date, 'year')}</p><h2>${esc(brief.title)}</h2>${brief.paras.map((p) => `<p>${md(p, b)}</p>`).join('')}</article><aside><h2>Next dates</h2>${view('agenda', L.agenda(inAll, now, b))}</aside></div>${W.box(['Bid', 'Price band', 'Lot', 'Issue size', 'Allotment', 'Listing', 'Subscription', 'Retail investor'], b)}${view('main', L.groups(main, now, b))}
+<div class="front"><article class="brief"><p class="date">Latest news, ${fmt(brief.date, 'year')}</p><h2>${esc(brief.title)}</h2>${story(brief.paras.map((p) => md(p, b)))}</article><aside><h2>Next dates</h2>${view('agenda', L.agenda(inAll, now, b))}</aside></div>${W.box(['Bid', 'Price band', 'Lot', 'Issue size', 'Allotment', 'Listing', 'Subscription', 'Retail investor'], b)}${view('main', L.groups(main, now, b))}
 <h2>When your money is tied up</h2><p>Each row runs from the first day of bidding to listing.</p><div class="panel">${view('timeline', L.timeline(inAll, now, b))}${KEY}</div>
 <div class="trio">${brief.more.map(([t, p]) => `<section><h2>${esc(t)}</h2><p>${md(p, b)}</p></section>`).join('')}</div>${updated}<p><a href="${b}compare/">Compare IPOs side by side</a></p>
 <h2>The accounts at a glance</h2>${glance(main, b)}` });
@@ -54,7 +56,7 @@ module.exports = function pages({ ipos: data, companies: co, brief, filings, sta
     body: (b) => `<h1>SME IPOs in India</h1><p class="lead">Smaller companies on NSE Emerge and BSE SME. The smallest bid is more than ₹2 lakh, and after listing you can usually trade only in whole lots.</p>${W.box(['Bid', 'Price band', 'Lot', 'Issue size', 'Allotment', 'Listing', 'Subscription', 'SME platform', 'Market maker'], b)}${view('sme', L.groups(sme, now, b))}${updated}
 <h2>The accounts at a glance</h2>${glance(sme, b)}
 <p><b>A change is coming.</b> SEBI's board approved a lower minimum bid of ₹1 lakh on 22 December 2026. The present rules apply until the new ones are notified. <a href="${b}guides/sme-ipos/">What is different about SME IPOs</a></p>` });
-  P.push(...UP.pages(us, wait, data, co, cfg, now, { spread, links, table, guides: GUIDES, md, fill, brief: brief.us, date: brief.date, tools: TOOLS }));
+  P.push(...UP.pages(us, wait, data, co, cfg, now, { spread, story, links, table, guides: GUIDES, md, fill, brief: brief.us, date: brief.date, tools: TOOLS }));
   P.push({ path: 'unlocks/', updated: data.lastChecked, title: 'IPO lock-in period expiry list: anchor dates in India', description: 'IPO lock-in period expiry list for recent NSE and BSE listings: the dates when anchor investors are first allowed to sell their shares.',
     body: (b) => `<h1>IPO lock-in expiry: when anchor investors can sell</h1><p class="lead">For a time after an IPO, some shareholders may not sell. When that ends, many more shares can reach the market. For American shares, see <a href="${b}us/lockups/">US lock-up dates</a>.</p>${view('unlocks', L.unlockTable(inAll, now, b))}${updated}
 <h2>How the dates work</h2><p>Anchor investors must hold half their shares for 30 days from allotment and the other half for 90 days. We count from the planned allotment date, so our dates move if allotment moves.</p><p>An unlock date means shares can be sold, not that they will be.</p>` });
@@ -122,4 +124,4 @@ module.exports = function pages({ ipos: data, companies: co, brief, filings, sta
   return P;
 };
 
-module.exports.search = [['US IPOs', 'All US companies and their prices now', ''], ['Quarterly reports', 'Latest sales and profit or loss of US companies', 'us/results/'], ['IPO news', 'Latest news by industry', 'us/news/'], ['Upcoming IPOs 2027', 'Companies that have filed to list in the US', 'us/pipeline/'], ['India IPOs', 'Dates and how much you need', 'india/'], ['Allotment status', 'Where to check if you got shares', 'allotment/'], ['Start here: what is an IPO?', 'For complete beginners', 'start/'], ...W.WORDS.map(([t, d]) => [t, `Meaning. ${d}`, `guides/glossary/#${W.slug(t)}`]), ...GUIDES.map((g) => [g.name, `Guide. ${g.blurb}`, g.path]), ...TOOLS.map(([p, t, d]) => [t, `Tool. ${d}`, p])];
+module.exports.search = [['US IPOs', 'All US companies and their prices now', ''], ['Quarterly reports', 'Latest sales and profit or loss of US companies', 'us/results/'], ['IPO news', 'Latest news by industry', 'us/news/'], ['US IPOs of 2026', 'Best, worst and the year in numbers', 'guides/us-ipos-2026/'], ['Upcoming IPOs 2027', 'Companies that have filed to list in the US', 'us/pipeline/'], ['India IPOs', 'Dates and how much you need', 'india/'], ['Allotment status', 'Where to check if you got shares', 'allotment/'], ['Start here: what is an IPO?', 'For complete beginners', 'start/'], ...W.WORDS.map(([t, d]) => [t, `Meaning. ${d}`, `guides/glossary/#${W.slug(t)}`]), ...GUIDES.map((g) => [g.name, `Guide. ${g.blurb}`, g.path]), ...TOOLS.map(([p, t, d]) => [t, `Tool. ${d}`, p])];

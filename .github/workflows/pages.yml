@@ -35,3 +35,15 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Tell Bing and other IndexNow search engines which pages changed. The key is public by design. A failure here never stops a deploy.
+      - name: Tell search engines
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        run: |
+          curl -sI http://usipotracker.com/ | grep -iE "^(HTTP|location)" || true
+          node -e '
+            const key = "7c1f0a9be35d4c62a8f4d2906be17e53", host = "usipotracker.com", today = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+            const map = require("fs").readFileSync("site/sitemap.xml", "utf8");
+            const urlList = [...map.matchAll(/<loc>([^<]+)<\/loc>(?:<lastmod>([^<]+))?/g)].filter((m) => !m[2] || m[2] >= today).map((m) => m[1]);
+            if (urlList.length) fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8" }, body: JSON.stringify({ host, key, keyLocation: `https://${host}/${key}.txt`, urlList }) }).then((r) => console.log(urlList.length, "pages sent, answer", r.status));
+          '
