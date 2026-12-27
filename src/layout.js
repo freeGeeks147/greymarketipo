@@ -12,6 +12,7 @@ const SUB = {
 /* Comment section. Nothing loads from Disqus until the reader presses the button. */
 const comments = (cfg, page, url) => (!cfg.disqusShortname || !/^(ipo|guides)\/./.test(page.path) || /glossary/.test(page.path) ? '' : `<section class="talk"><h2>Questions and comments</h2>
 <p>Ask about the business, the dates or the accounts, or tell us about a mistake. Every comment is read before it appears.</p>
+<p><b>No account needed.</b> Write your comment, enter a name and email, then tick "I'd rather post as a guest".</p>
 <p><small>Not allowed: tips to buy or sell, price targets, phone numbers, and Telegram or WhatsApp links. Never post your PAN, demat or bank details. Comments are readers' own views, not ours.</small></p>
 <button class="btn" type="button" data-disqus="${esc(cfg.disqusShortname)}" data-id="${esc(page.path)}" data-url="${esc(url)}" data-title="${esc(page.title)}">Read or write comments</button>
 <p><small>Comments run on Disqus, which may set cookies and show ads.</small></p><div id="disqus_thread" aria-live="polite"></div><noscript><p>Comments need JavaScript.</p></noscript></section>
