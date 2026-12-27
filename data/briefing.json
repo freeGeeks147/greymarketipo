@@ -1,9 +1,9 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "title": "Five IPOs open on Monday. In one of them, the company gets nothing",
  "paras": [
-  "No Indian IPO is taking bids this weekend. On Monday 28 December three mainboard and two SME issues open together. All five close on Wednesday, so money put into one cannot be used for another.",
-  "[Transline Technologies](transline-technologies) is the odd one out. Its ₹429 crore issue is entirely old shares, nearly all sold by the promoters, so the business itself receives nothing. It also lost ₹2.3 crore in its latest quarter, after three years of rising profit.",
+  "Three mainboard and two SME issues open on Monday 28 December. All five close on Wednesday, so money put into one cannot be used for another.",
+  "[Transline Technologies](transline-technologies) is the odd one out. Its ₹429 crore issue is entirely old shares, nearly all sold by the promoters, so the business itself receives nothing. It also lost ₹2.3 crore in its latest quarter, after three years of rising profit. Before opening it sold ₹128.7 crore of shares to 10 large investors, at the top price of ₹265.",
   "[Oswal Cables](oswal-cables) earned more in the six months to September than in the whole year before. That is why some sites show it at 26 times earnings and others at about 80. [We explain how both can be right](guides/pe-ratio/).",
   "[Shriram Food Industry](shriram-food-industry) sells rice to more than 37 countries, but China suspended its registration in March. At least 70% of its issue is kept for retail investors, twice the usual share.",
   "The two SME issues are [Conceptia Technologies](conceptia-technologies), which designs ships, and [Utazzo Services](utazzo-services), a travel agency with 32 staff."
@@ -29,8 +29,9 @@
  "us": {
   "title": "ITG insiders can sell from Monday, and no US IPO is due until January",
   "paras": [
-   "Trading resumes on Monday after Christmas. That is also the first day insiders of [ITG](itg), which lays fibre cables, may sell. Their shares are most of the company, and the price has already halved since the IPO.",
+   "US markets reopen on Monday 28 December. It is also the first day insiders of [ITG](itg), which lays fibre cables, may sell. Their shares are most of the company, and the price has already halved since the IPO.",
    "The next big date is 5 January, when about 303 million more [Anthropic](anthropic) shares are freed. [All lock-up dates](us/lockups/)",
+   "[SK hynix](sk-hynix) said on Sunday that it has started making its next memory chip for AI ahead of schedule. Customers still have to test it.",
    "Nothing is scheduled to list next week. [Nscale](nscale), a British company that builds data centres for AI, had been expected this year. Bloomberg reports it now aims for early 2027. The [queue for 2027](us/pipeline/) also has Barrick's American gold mines and SB Energy, a data centre builder backed by SoftBank.",
    "They follow a record year that was hard on buyers. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more."
   ]

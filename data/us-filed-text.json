@@ -662,5 +662,17 @@
   "g": "shop",
   "line": "Makes clothes for fashion brands",
   "from": "Hong Kong"
+ },
+ "GINT": {
+  "n": "Gifts International",
+  "g": "shop",
+  "line": "Sells gifts online, mostly to companies",
+  "from": "Hong Kong"
+ },
+ "GST": {
+  "n": "Ga Sai Tong",
+  "g": "shop",
+  "line": "Runs three Japanese restaurants",
+  "from": "Hong Kong"
  }
 }

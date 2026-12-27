@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "by": {
   "LIS": [
    {
@@ -399,6 +399,12 @@
   ],
   "SKHY": [
    {
+    "d": "2026-12-27",
+    "text": "It has started making its next memory chip for AI, called HBM4E, ahead of schedule. Customers will test the first ones. It gave no date for large deliveries.",
+    "src": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/sk-hynix-hbm4e-mass-production/"
+   },
+   {
     "d": "2026-12-24",
     "text": "It plans to put $10 billion of spare cash into AI and chip investments outside its main business.",
     "src": "TipRanks",
@@ -520,6 +526,12 @@
    }
   ],
   "SPCX": [
+   {
+    "d": "2026-12-26",
+    "text": "Elon Musk says more American children will get two SpaceX shares each, once their parents claim the child's Trump Account, a US savings account. About 9 million children got theirs on 21 December.",
+    "src": "Reuters",
+    "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/"
+   },
    {
     "d": "2026-12-24",
     "text": "Astronomers warn that its planned network of a million data centre satellites would brighten the sky and add radio noise. The US regulator approved it anyway.",

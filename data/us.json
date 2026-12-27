@@ -1,5 +1,5 @@
 {
- "since": "2025-12-26",
+ "since": "2025-12-27",
  "past": [],
  "asOf": "2026-12-24",
  "source": {
@@ -8,7 +8,7 @@
  },
  "count": {
   "all": 275,
-  "filed": 313
+  "filed": 314
  },
  "list": [
   {
@@ -205,7 +205,7 @@
     "net": [ -27.8, -32 ],
     "cur": "USD"
    },
-   "due": "2027-01-08"
+   "due": null
   },
   {
    "t": "WWB",
@@ -257,7 +257,7 @@
     "net": [ -42.6, -22.8 ],
     "cur": "USD"
    },
-   "due": "2027-01-08"
+   "due": null
   },
   {
    "t": "ASPE",
@@ -731,7 +731,7 @@
    "lo": 1.72,
    "own": {
     "inst": 5.96,
-    "insider": 16.1
+    "insider": 17.08
    },
    "mc": 31.4,
    "staff": null,
@@ -769,7 +769,7 @@
     "net": [ -4.2, -2.68, -2.01, -1.35, -0.796, -0.947 ],
     "cur": "AUD"
    },
-   "due": null
+   "due": "2027-03-12"
   },
   {
    "t": "ACCV",
@@ -1178,7 +1178,7 @@
     "net": [ -1.61 ],
     "cur": "USD"
    },
-   "due": "2027-01-08"
+   "due": null
   },
   {
    "t": "VOGX",
@@ -1960,7 +1960,7 @@
    "hi": 199.865,
    "lo": 101.91,
    "own": {
-    "inst": 37.02,
+    "inst": 37.03,
     "insider": 0.01
    },
    "mc": 633843,
@@ -2296,7 +2296,7 @@
     "net": [ 31.8, -131, -47 ],
     "cur": "USD"
    },
-   "due": null
+   "due": "2027-02-15"
   },
   {
    "t": "DSC",
@@ -4871,7 +4871,7 @@
    "hi": 83.3,
    "lo": 5.51,
    "own": {
-    "inst": 17.62,
+    "inst": 17.61,
     "insider": 34.67
    },
    "mc": 132,
@@ -5937,7 +5937,7 @@
    "hi": 44.54,
    "lo": 2.75,
    "own": {
-    "inst": 53.81,
+    "inst": 53.82,
     "insider": 9.78
    },
    "mc": 561,
@@ -7769,6 +7769,24 @@
    }
   },
   {
+   "t": "GINT",
+   "n": "Gifts International Holdings Limited",
+   "filed": "2026-06-26",
+   "range": "$5.00 - $6.00",
+   "shares": 5000000,
+   "paper": "https://www.sec.gov/Archives/edgar/data/2032274/000121390025052213/ea0211857-12.htm",
+   "industry": "Specialty Retail",
+   "country": "Hong Kong",
+   "staff": null,
+   "cik": "2032274",
+   "fin": {
+    "year": "2023",
+    "sales": 81.6,
+    "net": 6.3,
+    "cur": "HKD"
+   }
+  },
+  {
    "t": "CHON",
    "n": "ChainOn Group Limited",
    "filed": "2026-06-25",
@@ -8539,6 +8557,24 @@
     "year": "2025",
     "sales": null,
     "net": -1.22,
+    "cur": "USD"
+   }
+  },
+  {
+   "t": "GST",
+   "n": "Ga Sai Tong Enterprise Limited",
+   "filed": "2026-01-23",
+   "range": "$4.00 - $6.00",
+   "shares": 6250000,
+   "paper": "https://www.sec.gov/Archives/edgar/data/2064551/000121390025089410/ea0233220-04.htm",
+   "industry": "Restaurants",
+   "country": null,
+   "staff": 14,
+   "cik": "2064551",
+   "fin": {
+    "year": "2024",
+    "sales": 2.28,
+    "net": 0.794,
     "cur": "USD"
    }
   },

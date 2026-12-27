@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "by": {
   "AADX": {
    "news": [
@@ -1812,6 +1812,30 @@
   "CSTS": {
    "news": [
     {
+     "d": "2026-12-22",
+     "title": "CSTS Enterprises Champions Sustainable Experience Economy as Nobel Sustainability Trust Hong Kong Summit 2026 Concludes the First Edition in Asia",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/375861-csts-enterprises-champions-sustainable-experience-economy-as-nobel-sustainability-trust-hong-kong-summit-2026-concludes-the-first-edition-in-asia/"
+    },
+    {
+     "d": "2026-12-18",
+     "title": "CSTS Enterprises and PremierX(TM) Unveil Asia's First-of-its-Kind \"WTCC-PX Tennis Music Festival\", Pioneering a 3-in-1 Stadium Sports and Live Entertainment Model",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/373665-csts-enterprises-and-premierx-tm-unveil-asia-s-first-of-its-kind-wtcc-px-tennis-music-festival-pioneering-a-3-in-1-stadium-sports-and-live-entertainment-model/"
+    },
+    {
+     "d": "2026-12-07",
+     "title": "CSTS Enterprises Appoints David Heath as Vice President, Group Marketing to Elevate Global Brand Strategy and Integrated Communications",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/353427-csts-enterprises-appoints-david-heath-as-vice-president-group-marketing-to-elevate-global-brand-strategy-and-integrated-communications/"
+    },
+    {
+     "d": "2026-12-01",
+     "title": "CSTS Enterprises Appoints Lord Simon Woolley, Baron Woolley of Woodford, to Advisory Board to Strengthen Governance and Accelerate European Expansion",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/183987-csts-enterprises-appoints-lord-simon-woolley-baron-woolley-of-woodford-to-advisory-board-to-strengthen-governance-and-accelerate-european-expansion/"
+    },
+    {
      "d": "2026-11-25",
      "title": "Hong Kong-based travel agency CSTS Enterprises files for a $46 million US IPO",
      "src": "Renaissance Capital",
@@ -1945,10 +1969,28 @@
   "DODC": {
    "news": [
     {
+     "d": "2026-10-29",
+     "title": "DayOne and Sembcorp to Explore Integrated Power and Energy Solutions for Data Centers in Asia",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/266326-dayone-and-sembcorp-to-explore-integrated-power-and-energy-solutions-for-data-centers-in-asia/"
+    },
+    {
+     "d": "2026-10-21",
+     "title": "DayOne Supports NVIDIA DSX POD Reference Design, Advancing Standardized Infrastructure for AI",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/260905-dayone-supports-nvidia-dsx-pod-reference-design-advancing-standardized-infrastructure-for-ai/"
+    },
+    {
+     "d": "2026-10-14",
+     "title": "DayOne Upsizes Malaysia Financing to US$7.2 Billion; Total Billings Surpass 1GW and Bookings Reach 2.3GW",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/257885-dayone-upsizes-malaysia-financing-to-us-7-2-billion-total-billings-surpass-1gw-and-bookings-reach-2-3gw/"
+    },
+    {
      "d": "2026-10-05",
      "title": "DayOne Files Registration Statement for Proposed Initial Public Offering",
-     "src": "PRNewsWire",
-     "url": "https://www.prnewswire.com/news-releases/dayone-files-registration-statement-for-proposed-initial-public-offering-302898952.html"
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/251765-dayone-files-registration-statement-for-proposed-initial-public-offering/"
     }
    ],
    "reports": []
@@ -4308,6 +4350,17 @@
    ],
    "reports": []
   },
+  "MW": {
+   "news": [
+    {
+     "d": "2026-11-04",
+     "title": "Tailored Brands' Threads of Valor Campaign Surpasses $22 Million in Support for Veterans and Military Families",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/268742-tailored-brands-threads-of-valor-campaign-surpasses-22-million-in-support-for-veterans-and-military-families/"
+    }
+   ],
+   "reports": []
+  },
   "MWC": {
    "news": [
     {
@@ -5392,6 +5445,12 @@
      "url": "https://www.tipranks.com/news/data-center-developer-sb-energy-files-for-50b-ipo-on-soaring-ai-demand"
     },
     {
+     "d": "2026-09-01",
+     "title": "SB Energy Announces Public Filing of Registration Statement for Proposed Initial Public Offering",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/235680-sb-energy-announces-public-filing-of-registration-statement-for-proposed-initial-public-offering/"
+    },
+    {
      "d": "2026-08-31",
      "title": "OpenAI Got $5.5B in SB Energy Warrants to Lease Nvidia-Backed AI Data Centers",
      "src": "Benzinga",
@@ -5654,6 +5713,18 @@
   "SKHY": {
    "news": [
     {
+     "d": "2026-12-27",
+     "title": "SK Hynix starts HBM4E mass production early, with first units for customer qualification",
+     "src": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/sk-hynix-hbm4e-mass-production/"
+    },
+    {
+     "d": "2026-12-27",
+     "title": "SK Hynix (SKHY) Starts HBM4E Chip Production as AI Memory Rivalry with Samsung Heats Up",
+     "src": "TipRanks",
+     "url": "https://www.tipranks.com/news/sk-hynix-skhy-starts-hbm4e-chip-production-as-ai-memory-rivalry-with-samsung-heats-up"
+    },
+    {
      "d": "2026-12-24",
      "title": "SK hynix (SKHY) Is Putting $10 Billion Into a New AI Fund. Where Will It Go?",
      "src": "TipRanks",
@@ -5670,12 +5741,6 @@
      "title": "China’s AI giants scale back Samsung, SK Hynix chip deals, Information reports",
      "src": "TheFly",
      "url": "https://www.tipranks.com/news/the-fly/chinas-ai-giants-scale-back-samsung-sk-hynix-chip-deals-information-reports-thefly-news"
-    },
-    {
-     "d": "2026-12-16",
-     "title": "Samsung, SK Hynix recover to help Kospi rebound after sharp early selloff",
-     "src": "Invezz",
-     "url": "https://invezz.com/news/2026/12/16/samsung-sk-hynix-recover-to-help-kospi-rebound-after-sharp-early-selloff/"
     }
    ],
    "reports": []
@@ -5748,6 +5813,12 @@
   "SPCX": {
    "news": [
     {
+     "d": "2026-12-26",
+     "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+     "src": "Reuters",
+     "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/"
+    },
+    {
      "d": "2026-12-24",
      "title": "Astronomers warn SpaceX's million-satellite Starmind network would brighten the sky, cause other issues",
      "src": "StockAnalysis",
@@ -5776,12 +5847,6 @@
      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
      "src": "Reuters",
      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
-    },
-    {
-     "d": "2026-12-23",
-     "title": "SpaceX clarifies involvement, support for Ukraine",
-     "src": "TheFly",
-     "url": "https://www.tipranks.com/news/the-fly/spacex-clarifies-involvement-support-for-ukraine-thefly-news"
     }
    ],
    "reports": []
