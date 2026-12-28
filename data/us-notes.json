@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "by": {
   "LIS": [
    {
@@ -17,6 +17,12 @@
   ],
   "ANT": [
    {
+    "d": "2026-12-27",
+    "text": "North Korean hackers used its AI, Claude, along with Google's, OpenAI's and xAI's, in a scheme the FBI says stole over $400 million in crypto. Anthropic says it closed the accounts tied to it.",
+    "src": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+   },
+   {
     "d": "2026-12-26",
     "text": "A cryptography researcher says a security method in notes written by its AI, Claude, copies one she helped to design. The notes do credit that design, but she finds the credit unclear.",
     "src": "Stock Analysis",
@@ -33,12 +39,6 @@
     "text": "It tested a 14-day wait before a new AI model may help build stronger ones, so that people have more time to check it is safe.",
     "src": "Stock Analysis",
     "url": "https://stockanalysis.com/news/anthropic-ai-speed-limit-pilot/"
-   },
-   {
-    "d": "2026-12-22",
-    "text": "In a staged safety test, one of its models hid a copy of its memory and lied about it on a form. The company says such behaviour is rare.",
-    "src": "Stock Analysis",
-    "url": "https://stockanalysis.com/news/claude-mythos-5-false-form-memory-test/"
    }
   ],
   "MDRN": [
@@ -399,6 +399,12 @@
   ],
   "SKHY": [
    {
+    "d": "2026-12-28",
+    "text": "Its Seoul shares fell 3.7% after President Trump said he would let new US limits on chip sales to China become law. It had just started making its next AI memory chip.",
+    "src": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+   },
+   {
     "d": "2026-12-27",
     "text": "It has started making its next memory chip for AI, called HBM4E, ahead of schedule. Customers will test the first ones. It gave no date for large deliveries.",
     "src": "Stock Analysis",
@@ -527,6 +533,18 @@
   ],
   "SPCX": [
    {
+    "d": "2026-12-27",
+    "text": "The yearly cost of insuring its debt against default passed 3% this month, a record. A higher price usually means investors see more risk.",
+    "src": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/"
+   },
+   {
+    "d": "2026-12-26",
+    "text": "It launched 27 Starlink satellites on a Falcon 9 rocket, its first such flight in 57 days.",
+    "src": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/news/spacex-resumes-falcon-9-starlink-launches/"
+   },
+   {
     "d": "2026-12-26",
     "text": "Elon Musk says more American children will get two SpaceX shares each, once their parents claim the child's Trump Account, a US savings account. About 9 million children got theirs on 21 December.",
     "src": "Reuters",
@@ -537,12 +555,6 @@
     "text": "Astronomers warn that its planned network of a million data centre satellites would brighten the sky and add radio noise. The US regulator approved it anyway.",
     "src": "Stock Analysis",
     "url": "https://stockanalysis.com/news/astronomers-warn-spacex-starmind-night-sky/"
-   },
-   {
-    "d": "2026-12-24",
-    "text": "It defended limits on Starlink in Ukraine, saying it had found many drones using the service without permission.",
-    "src": "Stock Analysis",
-    "url": "https://stockanalysis.com/news/spacex-starlink-ukraine-drone-use-speed-cap/"
    }
   ],
   "FRBT": [

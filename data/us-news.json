@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "by": {
   "AADX": {
    "news": [
@@ -438,6 +438,12 @@
   "ANT": {
    "news": [
     {
+     "d": "2026-12-27",
+     "title": "North Korean hackers used Gemini, ChatGPT, Claude and Grok in $400M crypto theft scheme that breached Binance staff",
+     "src": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+    },
+    {
      "d": "2026-12-26",
      "title": "Cryptographer says Claude's Rime scheme is mostly a copy of a design she co-wrote",
      "src": "StockAnalysis",
@@ -466,12 +472,6 @@
      "title": "Anthropic keeps prices flat on new Claude Opus 5.6 and Sonnet 5.6, tightens biology and cryptography limits",
      "src": "StockAnalysis",
      "url": "https://stockanalysis.com/news/anthropic-launches-claude-opus-sonnet-5-6/"
-    },
-    {
-     "d": "2026-12-21",
-     "title": "OpenAI opens unreleased GPT-Ada model to select partners as it and Anthropic float nine-figure access deals",
-     "src": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/openai-voyager-gpt-ada-select-partners/"
     }
    ],
    "reports": []
@@ -1840,6 +1840,12 @@
      "title": "Hong Kong-based travel agency CSTS Enterprises files for a $46 million US IPO",
      "src": "Renaissance Capital",
      "url": "https://www.renaissancecapital.com/IPO-Center/News/122869/hong-kong-based-travel-agency-csts-enterprises-files-for-a-46-million-us"
+    },
+    {
+     "d": "2026-11-13",
+     "title": "CSTS Enterprises Champions Sustainability through its Support of the Nobel Sustainability Trust Hong Kong Summit 2026",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/274212-csts-enterprises-champions-sustainability-through-its-support-of-the-nobel-sustainability-trust-hong-kong-summit-2026/"
     }
    ],
    "reports": []
@@ -4357,6 +4363,12 @@
      "title": "Tailored Brands' Threads of Valor Campaign Surpasses $22 Million in Support for Veterans and Military Families",
      "src": "PR Newswire",
      "url": "https://stockanalysis.com/news/pr/268742-tailored-brands-threads-of-valor-campaign-surpasses-22-million-in-support-for-veterans-and-military-families/"
+    },
+    {
+     "d": "2026-04-21",
+     "title": "Tailored Brands Announces Confidential Submission of Draft Registration Statement for Proposed Initial Public Offering",
+     "src": "PR Newswire",
+     "url": "https://stockanalysis.com/news/pr/186141-tailored-brands-announces-confidential-submission-of-draft-registration-statement-for-proposed-initial-public-offering/"
     }
    ],
    "reports": []
@@ -5713,10 +5725,22 @@
   "SKHY": {
    "news": [
     {
+     "d": "2026-12-28",
+     "title": "SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027",
+     "src": "International Business Times (Australia)",
+     "url": "https://www.ibtimes.com.au/sk-hynix-hbm4e-production-ai-memory-race-1882087"
+    },
+    {
+     "d": "2026-12-28",
+     "title": "Is KOSPI Open Today? KOSPI Sank 2% as Samsung and SK Hynix Slid on Fears Over US Chip Export Curbs",
+     "src": "International Business Times (Australia)",
+     "url": "https://www.ibtimes.com.au/kospi-falls-us-chip-export-curbs-samsung-skhynix-1882085"
+    },
+    {
      "d": "2026-12-27",
-     "title": "SK Hynix starts HBM4E mass production early, with first units for customer qualification",
-     "src": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/sk-hynix-hbm4e-mass-production/"
+     "title": "SK Hynix completes development, begins mass production of HBM4E",
+     "src": "TheFly",
+     "url": "https://www.tipranks.com/news/the-fly/sk-hynix-completes-development-begins-mass-production-of-hbm4e-thefly-news"
     },
     {
      "d": "2026-12-27",
@@ -5735,12 +5759,6 @@
      "title": "Congress Sends China AI Chip Crackdown to Trump After 331-0 Vote, Raising Stakes for Samsung and SK Hynix",
      "src": "International Business Times (Australia)",
      "url": "https://www.ibtimes.com.au/us-congress-china-ai-chip-export-controls-trump-1881491"
-    },
-    {
-     "d": "2026-12-17",
-     "title": "China’s AI giants scale back Samsung, SK Hynix chip deals, Information reports",
-     "src": "TheFly",
-     "url": "https://www.tipranks.com/news/the-fly/chinas-ai-giants-scale-back-samsung-sk-hynix-chip-deals-information-reports-thefly-news"
     }
    ],
    "reports": []
@@ -5813,40 +5831,40 @@
   "SPCX": {
    "news": [
     {
-     "d": "2026-12-26",
-     "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-     "src": "Reuters",
-     "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/"
+     "d": "2026-12-28",
+     "title": "Ericsson CEO calls for consolidation amid threat from Starlink, FT reports",
+     "src": "TheFly",
+     "url": "https://www.tipranks.com/news/the-fly/ericsson-ceo-calls-for-consolidation-amid-threat-from-starlink-ft-reports-thefly-news-2"
     },
     {
-     "d": "2026-12-24",
-     "title": "Astronomers warn SpaceX's million-satellite Starmind network would brighten the sky, cause other issues",
+     "d": "2026-12-28",
+     "title": "Elon Musk’s SpaceX (SPCX) Widens Its Lead over Amazon (AMZN) as Rocket Delays Bite",
+     "src": "TipRanks",
+     "url": "https://www.tipranks.com/news/elon-musks-spacex-spcx-widens-its-lead-over-amazon-amzn-as-rocket-delays-bite"
+    },
+    {
+     "d": "2026-12-27",
+     "title": "Cost to insure Oracle and SpaceX debt hits records, SoftBank's at highest since 2009",
      "src": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/astronomers-warn-spacex-starmind-night-sky/"
+     "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/"
     },
     {
-     "d": "2026-12-24",
-     "title": "SpaceX defends Starlink restrictions in Ukraine, alleges widespread unauthorized drone use",
-     "src": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/spacex-starlink-ukraine-drone-use-speed-cap/"
-    },
-    {
-     "d": "2026-12-24",
-     "title": "The toughest part of SpaceX's AI data center push? Winning over humans.",
+     "d": "2026-12-27",
+     "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible'",
      "src": "Business Insider",
-     "url": "https://www.businessinsider.com/spacex-ai-data-center-backlash-arizona-resident-support-elon-musk-2026-12"
+     "url": "https://www.businessinsider.com/trump-accounts-elon-musk-spacex-shares-2026-12"
     },
     {
-     "d": "2026-12-23",
-     "title": "SpaceX acknowledged it throttled some Ukrainian drone forces, and Anthropic's staff is struggling to keep up with AI agents. Read more in today's What's News newsletter:",
-     "src": "WSJ",
-     "url": "https://www.wsj.com/politics/policy/spacex-confirms-it-was-behind-starlink-slowdowns-in-ukraine-117d41a0"
+     "d": "2026-12-27",
+     "title": "Musk says SpaceX to transfer two shares to each claimed US child account",
+     "src": "TheFly",
+     "url": "https://www.tipranks.com/news/the-fly/musk-says-spacex-to-transfer-two-shares-to-each-claimed-us-child-account-thefly-news"
     },
     {
-     "d": "2026-12-23",
-     "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-     "src": "Reuters",
-     "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
+     "d": "2026-12-27",
+     "title": "Amazon loses more ground to Musk’s Starlink, FT says",
+     "src": "TheFly",
+     "url": "https://www.tipranks.com/news/the-fly/amazon-loses-more-ground-to-musks-starlink-ft-says-thefly-news"
     }
    ],
    "reports": []

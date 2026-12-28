@@ -1,25 +1,24 @@
 {
- "date": "2026-12-27",
- "title": "Five IPOs open on Monday. In one of them, the company gets nothing",
+ "date": "2026-12-28",
+ "title": "Anjali Labtech opens 50% above its price, and new issues start unevenly",
  "paras": [
-  "Three mainboard and two SME issues open on Monday 28 December. All five close on Wednesday, so money put into one cannot be used for another.",
-  "[Transline Technologies](transline-technologies) is the odd one out. Its ₹429 crore issue is entirely old shares, nearly all sold by the promoters, so the business itself receives nothing. It also lost ₹2.3 crore in its latest quarter, after three years of rising profit. Before opening it sold ₹128.7 crore of shares to 10 large investors, at the top price of ₹265.",
-  "[Oswal Cables](oswal-cables) earned more in the six months to September than in the whole year before. That is why some sites show it at 26 times earnings and others at about 80. [We explain how both can be right](guides/pe-ratio/).",
-  "[Shriram Food Industry](shriram-food-industry) sells rice to more than 37 countries, but China suspended its registration in March. At least 70% of its issue is kept for retail investors, twice the usual share.",
-  "The two SME issues are [Conceptia Technologies](conceptia-technologies), which designs ships, and [Utazzo Services](utazzo-services), a travel agency with 32 staff."
+  "[Anjali Labtech](anjali-labtech), which makes lab-grown diamonds, began trading at ₹807.40 on Monday. Buyers in the IPO paid ₹539. Bids had come in for 109 times the shares on offer, so most people who applied got none.",
+  "Five issues opened the same day and close on Wednesday 30 December. [Shriram Food Industry](shriram-food-industry), a rice exporter, had bids for 2.7 times its shares by evening. Most came from wealthy investors, who bid for nearly eight times their part. Retail investors, who get at least 70% of this issue, had asked for less than half of their part.",
+  "[Transline Technologies](transline-technologies) had bids for 1.55 times its shares. All of them are old shares, nearly all sold by the promoters, so the business receives nothing. [Oswal Cables](oswal-cables), the largest of the five, reached only a third.",
+  "The SME issue [Conceptia Technologies](conceptia-technologies), which designs ships, drew 37 times in a day. It is a small issue of ₹21 crore. We found no figures yet for [Utazzo Services](utazzo-services), a travel agency."
  ],
  "more": [
   [
-   "Lists on Monday",
-   "[Anjali Labtech](anjali-labtech), which makes lab-grown diamonds, starts trading on 28 December. It drew bids for 109 times its shares at ₹539 each."
+   "Lists on Tuesday and Wednesday",
+   "[Neptune Holidays](neptune-holidays) and [Ecofuel Systems](ecofuel-systems-india) are due on Tuesday 29 December. [Supreet Chemicals](supreet-chemicals), [Sagar Defence](sagar-defence-engineering), [Krishna Buildspace](krishna-buildspace) and [Maharaja Polyfab](maharaja-polyfab) follow on Wednesday."
   ],
   [
-   "How last week's issues closed",
-   "[Supreet Chemicals](supreet-chemicals) drew bids for 45 times its shares. [Sagar Defence](sagar-defence-engineering), at ₹3,409 crore the largest of the week, managed 1.84 times. At [Neptune Holidays](neptune-holidays), individual investors took up only a quarter of their portion."
+   "Two large companies have filed",
+   "Quest Global, which does engineering work for other companies, wants up to ₹10,766 crore. Straive, an AI services firm, plans a ₹3,000 crore issue made up only of old shares. Both filed draft papers on 24 December. SEBI must review them first. [Others in the queue](filings/)"
   ],
   [
-   "What opened on the exchange",
-   "Four companies made their mainboard debut on Thursday 24 December. Carlsberg India opened 20% above its issue price and Hotel Polo Towers 10% below. Since July, [about one mainboard IPO in five has opened lower](listed/)."
+   "Also listed on Monday",
+   "Apar Advertisers, an SME, opened at ₹80 against an issue price of ₹75. Since July, [about one mainboard IPO in five has opened lower](listed/)."
   ],
   [
    "SME bids may get smaller",
@@ -27,12 +26,11 @@
   ]
  ],
  "us": {
-  "title": "ITG insiders can sell from Monday, and no US IPO is due until January",
+  "title": "Limits on selling AI chips to China become law on 1 January",
   "paras": [
-   "US markets reopen on Monday 28 December. It is also the first day insiders of [ITG](itg), which lays fibre cables, may sell. Their shares are most of the company, and the price has already halved since the IPO.",
-   "The next big date is 5 January, when about 303 million more [Anthropic](anthropic) shares are freed. [All lock-up dates](us/lockups/)",
-   "[SK hynix](sk-hynix) said on Sunday that it has started making its next memory chip for AI ahead of schedule. Customers still have to test it.",
-   "Nothing is scheduled to list next week. [Nscale](nscale), a British company that builds data centres for AI, had been expected this year. Bloomberg reports it now aims for early 2027. The [queue for 2027](us/pipeline/) also has Barrick's American gold mines and SB Energy, a data centre builder backed by SoftBank.",
+   "President Trump said on Sunday that he will not sign the bill but will let it become law. It stops the most advanced American AI chips from going to China. In Seoul on Monday, shares of the memory maker [SK hynix](sk-hynix) fell 3.7%.",
+   "From 28 December, insiders of [ITG](itg), which lays fibre cables, may sell. Their shares are most of the company, and the price has already halved since the IPO. The next big date is 5 January, when about 303 million more [Anthropic](anthropic) shares are freed. [All lock-up dates](us/lockups/)",
+   "No US IPO has a date yet. [Nscale](nscale), a British company that builds data centres for AI, had been expected this year. Bloomberg reports it now aims for early 2027. The [queue for 2027](us/pipeline/) also has Barrick's American gold mines and SB Energy, a data centre builder backed by SoftBank.",
    "They follow a record year that was hard on buyers. Of {count} companies we follow, {below} now trade below the price they were sold at, and {halved} have lost half or more."
   ]
  }

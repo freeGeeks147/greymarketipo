@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "ipos": [
     {
       "slug": "supreet-chemicals",
@@ -309,6 +309,13 @@
       "listing": "2027-01-04",
       "registrar": "MUFG Intime India",
       "leads": "Pantomath Capital Advisors",
+      "subscription": {
+        "retail": 0.55,
+        "nii": 0.41,
+        "qib": 0.04,
+        "total": 0.33,
+        "asOf": "28 December 2026, the end of the first day"
+      },
       "notes": [
         "The offer for sale is by the promoters."
       ],
@@ -349,6 +356,13 @@
       "listing": "2027-01-04",
       "registrar": "MUFG Intime India",
       "leads": "Choice Capital Advisors",
+      "subscription": {
+        "retail": 0.43,
+        "nii": 7.78,
+        "qib": 15.27,
+        "total": 2.71,
+        "asOf": "28 December 2026, the end of the first day"
+      },
       "notes": [
         "Staff get ₹5 off each share."
       ],
@@ -389,6 +403,13 @@
       "listing": "2027-01-04",
       "registrar": "Bigshare Services",
       "leads": "Motilal Oswal Investment Advisors",
+      "subscription": {
+        "retail": 0.59,
+        "nii": 4.99,
+        "qib": 0.66,
+        "total": 1.55,
+        "asOf": "28 December 2026, the end of the first day"
+      },
       "notes": [
         "The whole issue is an offer for sale, so the company itself receives nothing.",
         "₹128.7 crore was placed with 10 anchor investors at ₹265 before the issue opened."
@@ -429,6 +450,13 @@
       "listing": "2027-01-04",
       "registrar": "Integrated Registry Management Services",
       "leads": "GYR Capital Advisors",
+      "subscription": {
+        "retail": 49.35,
+        "nii": 56.83,
+        "qib": 0.01,
+        "total": 36.95,
+        "asOf": "28 December 2026, the end of the first day"
+      },
       "notes": [
         "₹5.96 crore was placed with anchor investors before the issue opens."
       ],
@@ -510,6 +538,7 @@
       "close": "2026-12-22",
       "allotment": "2026-12-23",
       "listing": "2026-12-28",
+      "listPrice": 807.4,
       "registrar": "MUFG Intime India",
       "leads": "IIFL Capital Services, Axis Capital",
       "subscription": {
@@ -520,7 +549,9 @@
         "asOf": "22 December 2026, 5:46 pm",
         "apps": 6028858
       },
-      "notes": [],
+      "notes": [
+        "The first price was ₹807.40 on NSE and ₹805.40 on BSE."
+      ],
       "check": [
         "One site lists allotment on 24 December."
       ],
@@ -819,6 +850,29 @@
     }
   ],
   "listed": [
+    {
+      "name": "Anjali Labtech",
+      "date": "2026-12-28",
+      "issue": 539,
+      "list": 807.4,
+      "other": 805.4,
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/ipos/anjali-labtech-share-price-stock-lists-at-807-40-with-a-49-80-premium-on-nse"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Apar Advertisers",
+      "date": "2026-12-28",
+      "issue": 75,
+      "list": 80,
+      "source": {
+        "name": "IPO Track",
+        "url": "https://ipotrack.in/listed-ipo"
+      },
+      "board": "SME"
+    },
     {
       "name": "Carlsberg India",
       "date": "2026-12-24",
