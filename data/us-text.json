@@ -1268,9 +1268,29 @@
   "g": "bio",
   "line": "Is testing pills for lung and blood cancers",
   "what": [
-   "Lung tumours often change so that existing drugs stop working. BlossomHill's main drug is built to keep working on many versions of the same faulty protein."
+   "Lung tumours often change so that existing drugs stop working. BlossomHill's main drug is built to keep working on many versions of the same faulty protein.",
+   "That drug, BH-30643, is in early and middle-stage trials in people. A second, BH-30236, is in a first trial for blood cancers. A third has not been tested in people yet."
   ],
-  "slug": "blossomhill"
+  "slug": "blossomhill",
+  "raised": 150,
+  "watch": [
+   [
+    "The next trial matters most",
+    "A larger lung cancer trial is planned for early 2027. The company hopes its results could support an early approval. Until a drug is approved it has nothing to sell."
+   ],
+   [
+    "Shares free to sell on 3 February 2027",
+    "About 21 million shares held by insiders and early investors may be sold from that day."
+   ],
+   [
+    "It sold more shares than first planned",
+    "The IPO raised $150 million at $16, the middle of its $15 to $17 range."
+   ]
+  ],
+  "source": {
+   "name": "Renaissance Capital",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/120968/BlossomHill-Therapeutics-prices-upsized-IPO-at-$16-the-midpoint-of-the-rang"
+  }
  },
  "LTGO": {
   "n": "Latigo",
