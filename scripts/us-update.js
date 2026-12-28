@@ -1,4 +1,9 @@
 'use strict';
+/* Paused on 28 Dec 2026. Stock Analysis does not allow bots or scripts to collect its data (stockanalysis.com/terms-of-use).
+   Do not remove this stop to keep using that site: move the script to a source that permits automated use first. */
+console.error('Paused: the price source does not allow automated collection. See the note at the top of scripts/us-update.js.');
+process.exit(1);
+
 /* Refreshes data/us.json (every company that listed in the US in the last twelve months, with prices, accounts, quarterly
    results and lock-ups, and every company that has filed and not listed), data/us-news.json (headlines and report links)
    and data/us-prices.json (closing prices for the charts).

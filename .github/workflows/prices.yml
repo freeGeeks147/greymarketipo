@@ -3,12 +3,9 @@ name: Update US prices and results
 # Runs on GitHub's own machines, so prices and charts stay fresh with no computer or chat open.
 # Writing for new companies and industry news is done separately, see .github/ipo-agent.md
 on:
-  schedule:
-    - cron: "23 22 * * 1-5" # after the US market has closed: 3:53 am in India, Tuesday to Saturday
+  # The nightly schedule was removed on 28 Dec 2026: the terms of our price source (Stock Analysis) do not allow
+  # automated collection. Put a schedule back only with a source that permits it.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [.github/workflows/prices.yml]
 
 permissions:
   contents: write

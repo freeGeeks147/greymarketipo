@@ -33,7 +33,7 @@ module.exports = function layout(cfg, page, ver) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
-${page.absolute ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">`}
+${page.absolute || page.thin ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">`}
 <meta property="og:type" content="${page.kind === 'Article' ? 'article' : 'website'}">
 <meta property="og:title" content="${esc(page.title)}">
 <meta property="og:description" content="${esc(page.description)}">

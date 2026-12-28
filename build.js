@@ -47,7 +47,7 @@ for (const i of data.ipos.filter((x) => x.market === 'IN')) {
 
 const host = new URL(cfg.baseUrl).hostname;
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  pages.filter((p) => !p.absolute).map((p) => `<url><loc>${cfg.baseUrl}/${p.path}</loc>${p.updated ? `<lastmod>${p.updated}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
+  pages.filter((p) => !p.absolute && !p.thin).map((p) => `<url><loc>${cfg.baseUrl}/${p.path}</loc>${p.updated ? `<lastmod>${p.updated}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.baseUrl}/sitemap.xml\n`);
 for (const f of fs.readdirSync(path.join(__dirname, 'static'))) fs.copyFileSync(path.join(__dirname, 'static', f), path.join(OUT, f));
 /* the US overview used to live at /us/ */

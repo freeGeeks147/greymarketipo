@@ -1,5 +1,10 @@
 # IPO data update
 
+> **Paused, 28 Dec 2026.** Stock Analysis, IPO Market and IPO Track do not allow bots or scripts to collect their data.
+> Do not run `scripts/us-update.js`, and do not fetch those three sites with curl or any script. Until a permitted source is in place,
+> skip the US steps that need the script and leave the prices at their last date. Use web search, news reports, SEC, NSE, BSE and SEBI instead.
+> Before using any new site with a script, read its terms.
+
 Instructions for a scheduled Claude session, meant to run each evening (India time).
 It updates the files in `data/` and nothing else (the US script below writes there too). The owner is **not registered with SEBI**, so the
 site carries facts only. Accuracy matters more than speed: leave out what you cannot confirm.
