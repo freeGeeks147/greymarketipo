@@ -105,6 +105,12 @@ function owners(r) {
   return `<section class="card"><h2>Who owns it</h2><div class="split">${l.map(([, v, k]) => `<i class="${k}" style="flex:${v.toFixed(2)}"></i>`).join('')}</div><ul class="own">${l.map(([n, v, k]) => `<li><i class="${k}"></i>${n}<b>${v.toFixed(1)}%</b></li>`).join('')}</ul><p><small>Insiders are directors, managers and some large owners. Everyone else is small investors, staff and early backers. Sites count these differently, so other apps may show other figures.</small></p></section>`;
 }
 
+/* the question people type into a search engine, answered in a few plain sentences */
+function answer(r, ex, first) {
+  const up = r.ret, legal = r.legal && r.legal !== r.n ? ` Its legal name is ${esc(r.legal).replace(/\.$/, '')}.` : '';
+  return `<section class="card" id="ipo-date"><h2>When was the ${esc(r.n)} IPO?</h2><p>${esc(r.n)} began trading${ex ? ` on ${esc(ex)}` : ''} on <b>${fmt(r.date, 'year')}</b> under the ticker ${esc(r.t)}.${r.unusual ? '' : ` Buyers in the IPO paid <b>${usd(r.offer)}</b> a share.${first ? ` The first trade was at ${usd(first)}.` : ''}${r.day1 ? ` The first day ended at ${usd(r.day1)}.` : ''} The latest close, ${usd(r.last)} on ${fmt(r.asOf, 'year')}, is ${Math.abs(up) < 0.05 ? 'the same as' : `${Math.abs(up).toFixed(1)}% ${up < 0 ? 'below' : 'above'}`} the IPO price.`}${legal}</p></section>`;
+}
+
 module.exports = function usPage(r, c, us, data, now) {
   const g = us.group[r.g], i = r.ipo, title = r.n, peers = g.list.filter((x) => x !== r).sort((a, b) => (b.mc || 0) - (a.mc || 0)).slice(0, 4);
   const first = r.first || (i && i.listPrice), deep = c && c.accounts ? accounts(c, true) : c && c.numbers ? paras(c.numbers) : money(r), watch = (c && c.watch) || r.watch, what = (c && c.what) || r.what, ex = r.ex || (i && i.exchange);
@@ -113,13 +119,14 @@ module.exports = function usPage(r, c, us, data, now) {
   const stats = [['Company value', U.usd(r.mc)], ['IPO price', r.unusual ? null : usd(r.offer)], ['Shares traded', r.vol ? count(r.vol) : null], ['Listed', fmt(r.date, 'year')]];
   return {
     path: `ipo/${r.slug}/`, nav: 'us', kind: 'Article', updated: us.asOf, about: [r.legal, `${(ex || '').toUpperCase()}:${r.t}`], crumb: title, trail: [[`us/${g.slug}/`, g.name]],
-    title: S0.title(...(us.unlocks.some((u) => u.t === r.t && u.date >= now.day) ? [`${title} (${r.t}) IPO: share price, lock-up date and accounts`, `${title} (${r.t}) IPO: share price and lock-up date`] : []), `${title} (${r.t}) IPO: share price, sales and business`, `${title} (${r.t}) IPO: share price`, `${title} (${r.t}) IPO`),
+    title: S0.title(...(us.unlocks.some((u) => u.t === r.t && u.date >= now.day) ? [`${title} (${r.t}) IPO date, price and lock-up date`, `${title} (${r.t}) IPO date, price and lock-up`] : []), `${title} (${r.t}) IPO date, share price and accounts`, `${title} (${r.t}) IPO date and share price`, `${title} (${r.t}) IPO date and price`, `${title} (${r.t}) IPO`),
     description: S0.desc(`${title} IPO: ${r.unusual ? '' : `offer price ${usd(r.offer)}, `}trading since ${fmt(r.date, 'year')}, last price ${usd(r.last)}.`, `${r.line}.`, us.unlocks.some((u) => u.t === r.t) ? 'With accounts and lock-up dates.' : 'With accounts and SEC filings.'),
     body: (base) => `<div class="co"><p class="crumb"><a href="${base}us/listed/">US IPOs</a> <span>/</span> <a href="${base}us/${g.slug}/">${g.name}</a></p>
-<header class="quote"><div><h1>${esc(title)}</h1><p>${esc(r.t)}${ex ? `, ${esc(ex)}` : ''}</p></div><div class="now-price"><b>${usd(r.last)}</b>${day == null ? '' : `<span class="${day < 0 ? 'dn' : 'up'}">${day < 0 ? '▼' : day > 0 ? '▲' : ''} ${usd(Math.abs(day))} (${Math.abs(r.chg).toFixed(2)}%)</span>`}<small>Close, ${fmt(r.asOf)}</small></div></header>
+<header class="quote"><div><h1>${esc(title)} IPO</h1><p>${esc(r.t)}${ex ? `, ${esc(ex)}` : ''}</p></div><div class="now-price"><b>${usd(r.last)}</b>${day == null ? '' : `<span class="${day < 0 ? 'dn' : 'up'}">${day < 0 ? '▼' : day > 0 ? '▲' : ''} ${usd(Math.abs(day))} (${Math.abs(r.chg).toFixed(2)}%)</span>`}<small>Close, ${fmt(r.asOf)}</small></div></header>
 <p class="oneline">${esc(r.line)}.</p>
 ${chart(r, us)}
 <dl class="stats">${stats.filter((s) => s[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+${answer(r, ex, first)}
 ${events(r, us, now, base)}
 ${financials(r, us, deep || '')}
 ${range(r)}
