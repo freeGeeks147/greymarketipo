@@ -5,6 +5,6 @@
   "adsenseClient": "",
   "googleSiteVerification": "",
   "disqusShortname": "usipo",
-  "tradingview": false,
+  "tradingview": true,
   "holidays": ["2026-12-25", "2027-01-26"]
 }
