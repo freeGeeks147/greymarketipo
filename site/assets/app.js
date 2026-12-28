@@ -78,6 +78,18 @@
     };
     plot.addEventListener('pointermove', point); plot.addEventListener('pointerdown', point); plot.addEventListener('pointerleave', idle); plot.addEventListener('pointercancel', idle);
   }
+  /* TradingView's price box: their script, loaded when the reader gets close to it */
+  var tv = document.querySelector('[data-tv]');
+  if (tv) {
+    var fillTv = function () {
+      var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches, slot = tv.querySelector('.tradingview-widget-container__widget'), t = document.createElement('script');
+      t.src = 'https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js'; t.async = true;
+      t.text = JSON.stringify({ symbols: [[tv.dataset.name, tv.dataset.tv + '|3M']], chartOnly: false, width: '100%', height: '100%', locale: 'en', colorTheme: dark ? 'dark' : 'light', autosize: true, showVolume: false, showMA: false, hideDateRanges: false, hideMarketStatus: false, hideSymbolLogo: false, scalePosition: 'right', scaleMode: 'Normal', fontSize: '12', noTimeScale: false, valuesTracking: '1', changeMode: 'price-and-percent', chartType: 'area', dateRanges: ['1w|60', '1m|1D', '3m|1D', '12m|1D'] });
+      t.onerror = function () { slot.innerHTML = '<p>The price did not load. An ad blocker may be stopping it. The link below opens it on TradingView.</p>'; };
+      slot.textContent = ''; tv.appendChild(t);
+    };
+    if ('IntersectionObserver' in window) { var seeTv = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { seeTv.disconnect(); fillTv(); } }, { rootMargin: '200px' }); seeTv.observe(tv); } else fillTv();
+  }
   /* open a folded part when a link points at it */
   var unfold = function () { var t = location.hash.length > 1 && $(location.hash.slice(1)); if (t && t.tagName === 'DETAILS') { t.open = true; t.scrollIntoView(); } };
   unfold(); addEventListener('hashchange', unfold);
@@ -88,10 +100,10 @@
     tool.hidden = false;
     var tb = document.querySelector('[data-sortable] tbody'), trs = [].slice.call(tb.rows);
     var run = function () {
-      var q = $('q').value.trim().toLowerCase(), g = $('g').value, w = $('w').value, k = $('s').value, n = 0, key = k.charAt(0), dir = k.charAt(1) === '-' ? -1 : 1;
+      var q = $('q').value.trim().toLowerCase(), g = $('g').value, w = $('w') ? $('w').value : '', k = $('s').value, n = 0, key = k.charAt(0), dir = k.charAt(1) === '-' ? -1 : 1;
       trs.sort(function (a, b) {
         var x = a.dataset[key], y = b.dataset[key];
-        if (key === 'n' || key === 'd') return (x < y ? -1 : x > y ? 1 : 0) * dir;
+        if (key === 'n' || key === 'd' || key === 'l') return (x < y ? -1 : x > y ? 1 : 0) * dir;
         return x === '' ? 1 : y === '' ? -1 : (x - y) * dir;
       }).forEach(function (r) {
         var d = r.dataset, ok = (!q || d.s.indexOf(q) >= 0) && (!g || d.g === g) && (!w || (d.c !== '' && (w === 'up' ? d.c > 0 : d.c < 0)));

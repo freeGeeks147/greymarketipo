@@ -102,11 +102,20 @@ test('comment box shows only with a Disqus name, on company and guide pages', ()
   assert.doesNotMatch(layout(on, page('us/listed/'), '1'), /data-disqus/);
 });
 
-test('every page has a title and description that fit in search results, and valid structured data', () => {
-  const read = (f) => require('../data/' + f + '.json'), cfg = { siteName: 'US IPO Tracker', baseUrl: 'https://x.test' }, { graph, title, desc } = require('../src/seo.js');
+for (const tradingview of [false, true]) test(`TradingView ${tradingview ? 'on' : 'off'}: every page has a title and description that fit in search results, and valid structured data`, () => {
+  const read = (f) => require('../data/' + f + '.json'), cfg = { siteName: 'US IPO Tracker', baseUrl: 'https://x.test', tradingview }, { graph, title, desc } = require('../src/seo.js');
   assert.equal(title('x'.repeat(61), 'short'), 'short');
   assert.equal(desc('One.', 'y'.repeat(158), 'Two.'), 'One. Two.');
   const pages = require('../src/pages.js')({ ipos: read('ipos'), companies: read('companies'), brief: read('briefing'), filings: read('filings'), stats: read('listing-stats'), us: read('us'), usText: read('us-text'), wait: read('us-pipeline'), steps: read('us-lockups'), ft: read('us-filed-text'), news: read('us-news'), industry: read('us-industry'), prices: read('us-prices'), notes: read('us-notes') }, cfg, L.nowIST()).filter((p) => !p.absolute);
+  if (tradingview) {
+    const html = Object.fromEntries(pages.map((p) => [p.path, p.body('/')])), V = require('../src/live.js');
+    for (const r of us.list) {
+      const h = html[`ipo/${usText[r.t].slug}/`], s = V.symbol(r);
+      assert.equal((h.match(/data-tv="([^"]+)"/) || [])[1], s || undefined, r.t);
+      if (s) assert.match(h, /by TradingView/); else assert.match(h, /We cannot show a price/);
+    }
+    for (const [k, h] of Object.entries(html)) if (!k.startsWith('listed')) assert.doesNotMatch(h, /\bundefined\b|\bNaN\b|[Nn]ow trades?\b|Latest close|data-chart|Company value/, k);
+  }
   const seen = new Set(), paths = new Set(pages.map((p) => p.path));
   for (const p of pages) {
     assert.ok(p.title.length <= 60, `title too long: ${p.title}`);

@@ -1,5 +1,7 @@
 # IPO data update
 
+**US price box.** `"tradingview"` in `site.config.json` switches the US pages to TradingView's free price box (`src/live.js`). It is `false` until TradingView confirms to the owner that this site may use it. Do not switch it on without the owner's word. Never copy prices out of the box. In our own text, give every US price or return its date; never write "now trades at".
+
 > **Paused, 28 Dec 2026.** Stock Analysis, IPO Market and IPO Track do not allow bots or scripts to collect their data.
 > Do not run `scripts/us-update.js`, and do not fetch those three sites with curl or any script. Until a permitted source is in place,
 > skip the US steps that need the script and leave the prices at their last date. Use web search, news reports, SEC, NSE, BSE and SEBI instead.
