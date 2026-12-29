@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "items": [
+  {
+   "d": "2026-12-28",
+   "g": "ai",
+   "title": "OpenAI is reported to have missed its targets",
+   "text": "The Financial Times says OpenAI fell short of its own goals for the quarter and used up $13.5 billion of cash. Shares of companies that sell it chips and computing power fell.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html"
+  },
   {
    "d": "2026-12-27",
    "g": "ai",

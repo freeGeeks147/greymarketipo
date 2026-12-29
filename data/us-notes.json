@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "by": {
   "LIS": [
    {
@@ -704,6 +704,12 @@
    }
   ],
   "CBRS": [
+   {
+    "d": "2026-12-28",
+    "text": "Its share fell as much as 9% during the day after a report that OpenAI, one of its largest customers, missed its own targets for the quarter. OpenAI brought in about 34% of its sales in the third quarter.",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html"
+   },
    {
     "d": "2026-12-01",
     "text": "It will work with Nvidia for several years to make AI assistants answer faster.",

@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "ipos": [
     {
       "slug": "supreet-chemicals",
@@ -219,13 +219,18 @@
       "close": "2026-12-23",
       "allotment": "2026-12-24",
       "listing": "2026-12-29",
+      "listPrice": 72,
       "registrar": "Bigshare Services",
       "leads": "Smart Horizon Capital Advisors",
       "notes": [],
       "check": [
-        "The listing date comes from one source."
+        "The opening price comes from news and tracker sites, not from the exchange."
       ],
       "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/neptune-holidays-shares-make-flat-debut"
+        },
         {
           "name": "IPO Ji",
           "url": "https://www.ipoji.com/"
@@ -263,6 +268,7 @@
       "close": "2026-12-23",
       "allotment": "2026-12-24",
       "listing": "2026-12-29",
+      "listPrice": 90,
       "registrar": "Skyline Financial Services",
       "leads": "Arihant Capital Markets",
       "notes": [
@@ -270,6 +276,10 @@
       ],
       "check": [],
       "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/ecofuel-systems-india-falls-16-7percent-on-nse-sme-debut"
+        },
         {
           "name": "IPO Market",
           "url": "https://www.ipomarket.in/ipo/ecofuel-systems-india-sme-ipo"
@@ -310,11 +320,11 @@
       "registrar": "MUFG Intime India",
       "leads": "Pantomath Capital Advisors",
       "subscription": {
-        "retail": 0.55,
-        "nii": 0.41,
-        "qib": 0.04,
-        "total": 0.33,
-        "asOf": "28 December 2026, the end of the first day"
+        "retail": 1.75,
+        "nii": 1.83,
+        "qib": 0.46,
+        "total": 1.4,
+        "asOf": "29 December 2026, 5:04 pm"
       },
       "notes": [
         "The offer for sale is by the promoters."
@@ -357,11 +367,11 @@
       "registrar": "MUFG Intime India",
       "leads": "Choice Capital Advisors",
       "subscription": {
-        "retail": 0.43,
-        "nii": 7.78,
-        "qib": 15.27,
-        "total": 2.71,
-        "asOf": "28 December 2026, the end of the first day"
+        "retail": 2.23,
+        "nii": 13.84,
+        "qib": 15.81,
+        "total": 5.72,
+        "asOf": "29 December 2026, 5:04 pm"
       },
       "notes": [
         "Staff get ₹5 off each share."
@@ -404,11 +414,11 @@
       "registrar": "Bigshare Services",
       "leads": "Motilal Oswal Investment Advisors",
       "subscription": {
-        "retail": 0.59,
-        "nii": 4.99,
-        "qib": 0.66,
-        "total": 1.55,
-        "asOf": "28 December 2026, the end of the first day"
+        "retail": 2.24,
+        "nii": 9.12,
+        "qib": 0.79,
+        "total": 3.3,
+        "asOf": "29 December 2026, 5:05 pm"
       },
       "notes": [
         "The whole issue is an offer for sale, so the company itself receives nothing.",
@@ -451,11 +461,11 @@
       "registrar": "Integrated Registry Management Services",
       "leads": "GYR Capital Advisors",
       "subscription": {
-        "retail": 49.35,
-        "nii": 56.83,
+        "retail": 249.34,
+        "nii": 323.44,
         "qib": 0.01,
-        "total": 36.95,
-        "asOf": "28 December 2026, the end of the first day"
+        "total": 194.49,
+        "asOf": "29 December 2026, 5:10 pm"
       },
       "notes": [
         "₹5.96 crore was placed with anchor investors before the issue opens."
@@ -850,6 +860,28 @@
     }
   ],
   "listed": [
+    {
+      "name": "Ecofuel Systems India",
+      "date": "2026-12-29",
+      "issue": 108,
+      "list": 90,
+      "source": {
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/ecofuel-systems-india-falls-16-7percent-on-nse-sme-debut"
+      },
+      "board": "SME"
+    },
+    {
+      "name": "Neptune Holidays",
+      "date": "2026-12-29",
+      "issue": 72,
+      "list": 72,
+      "source": {
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/neptune-holidays-shares-make-flat-debut"
+      },
+      "board": "SME"
+    },
     {
       "name": "Anjali Labtech",
       "date": "2026-12-28",
