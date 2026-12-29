@@ -54,7 +54,7 @@ ${x.us.tv ? table(['Company', 'Offer', 'First trade', 'First close', 'First trad
 <h2>5. Principal stockholders</h2><p>Who owns it, and how many votes they have. Some founders hold shares with ten or more votes each, so they can win any vote while owning far less than half.</p>
 <h2>6. Dilution</h2><p>What earlier investors paid on average, next to what you would pay.</p>
 <h2>Where to get it</h2><p>All of it is free on <a href="https://www.sec.gov/edgar/search/" rel="nofollow noopener">SEC EDGAR</a>. Every company page here links to its filing.</p>` },
-  require('./year-2026.js'),
+  require('./year-2026.js'), ...require('./studies.js'),
   { us: true, path: 'guides/drug-company-ipos/', name: 'How to read a drug company IPO', blurb: 'No sales, no profit: what to look at instead.', title: 'Biotech IPOs explained: trial phases, cash and risks',
     desc: 'How to read a biotech IPO: what trial phases mean, how often drugs succeed, and how long the cash will last.',
     body: (b, x) => {
