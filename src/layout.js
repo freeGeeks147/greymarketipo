@@ -5,7 +5,7 @@ const { graph } = require('./seo.js');
 const MARK = require('fs').readFileSync(require('path').join(__dirname, '../static/favicon.svg'), 'utf8').trim().replace('<svg ', '<svg aria-hidden="true" width="30" height="30" ');
 const TOP = [['us', '', 'US IPOs'], ['in', 'india/', 'India IPOs'], ['guides', 'guides/', 'Guides'], ['tools', 'tools/', 'Tools'], ['start', 'start/', 'Start here']];
 const SUB = {
-  us: [['', 'Overview'], ['us/listed/', 'Listed'], ['us/pipeline/', 'Filed for 2027'], ['us/results/', 'Quarterly'], ['us/news/', 'News'], ['us/industries/', 'By industry'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
+  us: [['', 'Overview'], ['us/listed/', 'Recent IPOs'], ['us/pipeline/', 'Upcoming IPOs'], ['us/results/', 'Quarterly'], ['us/news/', 'News'], ['us/industries/', 'By industry'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
   in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'Listing prices'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-in dates'], ['compare/', 'Compare']]
 };
 

@@ -48,7 +48,8 @@ At weekends markets are shut: steps 1, 2 and 9 are enough unless something impor
    `numbers`, `watch` and `source`. Only from news reports that agree. Leave out what you cannot confirm.
 4. Prices quoted inside `watch` and `numbers` go stale. When a share has moved a lot, or a lock-up or result has
    passed, reread its entry and correct it.
-5. Update `data/us-pipeline.json`: new filings worth knowing, price ranges, delays, withdrawals. Remove a company once it lists.
+5. Update `data/us-pipeline.json`: new filings worth knowing, price ranges, delays, withdrawals. Remove a company once it lists. Rewrite `week` each time:
+   which US IPOs are expected this week, with the date you checked. Say so plainly if there are none.
 6. Rewrite `us` in `data/briefing.json`: it is the lead story on the front page. `{count}`, `{below}`, `{above}`,
    `{halved}`, `{doubled}` and `{median}` are filled in from the data. Say something a table cannot.
 7. SpaceX, Anthropic, LIS Technologies and companies still waiting to list also have entries in `data/ipos.json` and `data/companies.json`. Keep both in step.
