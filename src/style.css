@@ -1,5 +1,5 @@
-@font-face{font-family:Archivo;src:url(fonts/archivo-latin.woff2) format("woff2");font-weight:400 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215}
-@font-face{font-family:Archivo;src:url(fonts/archivo-latin-ext.woff2) format("woff2");font-weight:400 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0100-02BA,U+20A0-20C0}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin.woff2) format("woff2");font-weight:400 800;font-stretch:75% 125%;font-display:optional;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-ext.woff2) format("woff2");font-weight:400 800;font-stretch:75% 125%;font-display:optional;unicode-range:U+0100-02BA,U+20A0-20C0}
 :root{--paper:#f3f6f3;--card:#fff;--ink:#10241d;--mute:#52655d;--line:#d5ded8;--soft:#e8eee9;--link:#0b6647;--bid:#0f7a56;--hold:#d98a00;--list:#8a3b8f;--holdbg:#fdf0d6;--holdink:#6b4300;--bidbg:#dcf1e7;--bidink:#0a5239;--listbg:#f3e4f4;--listink:#6b2b70;color-scheme:light}
 @media(prefers-color-scheme:dark){:root{--paper:#0c1612;--card:#14211c;--ink:#e8f0eb;--mute:#9fb2a8;--line:#2b3d35;--soft:#1b2b24;--link:#5fd0a4;--bid:#22a578;--hold:#c98500;--list:#b56bbd;--holdbg:#3a2a08;--holdink:#ffd58a;--bidbg:#0f3b2b;--bidink:#9be8c9;--listbg:#3a2140;--listink:#ecc4f0;color-scheme:dark}}
 *{box-sizing:border-box}
@@ -177,3 +177,6 @@ table.us td[data-l=Offer],table.us td[data-l^=Company],table.us td[data-l=Listed
 
 /* TradingView price box */
 .tradingview-widget-container{height:25rem!important}.tradingview-widget-container iframe{height:calc(100% - 2.6rem)!important}.tradingview-widget-copyright{font-size:.8rem;padding-top:.3rem}
+
+/* shown only when scripts run, and with their space kept from the start so nothing jumps */
+html:not(.js) .find,html:not(.js) .tools{display:none}#shown{min-height:1.6em}.tradingview-widget-container__widget{height:calc(100% - 2.6rem)}
