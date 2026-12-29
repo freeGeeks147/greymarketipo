@@ -12,7 +12,7 @@ function desc(...parts) {
 /* page.trail: [[path, name], ...] from the section down to the parent. page.kind: 'Article' or 'WebApplication' */
 function graph(cfg, page, url) {
   const home = cfg.baseUrl + '/', org = { '@type': 'Organization', '@id': home + '#org', name: cfg.siteName, url: home, logo: { '@type': 'ImageObject', url: home + 'icon-512.png', width: 512, height: 512 } };
-  const site = { '@type': 'WebSite', '@id': home + '#site', name: cfg.siteName, alternateName: 'USIPOTracker', url: home, publisher: { '@id': org['@id'] }, inLanguage: 'en' };
+  const site = { '@type': 'WebSite', '@id': home + '#site', name: cfg.siteName, alternateName: 'USIPOTracker', url: home, publisher: { '@id': org['@id'] }, inLanguage: 'en', ...(cfg.developer ? { creator: { '@type': 'Person', name: cfg.developer, url: home + 'about/' } } : {}) };
   const main = { '@type': page.kind || 'WebPage', '@id': url + '#page', url, name: page.title, description: page.description, inLanguage: 'en', isPartOf: { '@id': site['@id'] } };
   if (page.kind === 'Article') Object.assign(main, { headline: page.title, image: home + 'share.png', author: { '@id': org['@id'] }, publisher: { '@id': org['@id'] }, mainEntityOfPage: url });
   if (page.kind === 'WebApplication') Object.assign(main, { applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: 0, priceCurrency: 'INR' } });

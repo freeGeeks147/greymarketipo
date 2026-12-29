@@ -1,6 +1,7 @@
 {
   "siteName": "US IPO Tracker",
   "baseUrl": "https://usipotracker.com",
+  "developer": "Anshu Ana",
   "contactEmail": "",
   "adsenseClient": "",
   "googleSiteVerification": "",
