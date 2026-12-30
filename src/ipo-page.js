@@ -43,12 +43,14 @@ ${paras(c.numbers)}<details><summary>All the figures</summary>${table([us ? '$ m
 function worth(i, c, base) {
   const v = L.valuation(c);
   if (!v) return '';
-  const rows = [['Whole company at the top price', `₹${L.num(c.mcap, 0)} crore`], ['Times last year\'s income', v.sales.toFixed(1)], ['Times last year\'s profit', v.pe.toFixed(1)]];
-  if (v.latest) rows.push([`Times profit, if the latest ${c.accounts.lastMonths} months ran all year`, v.latest.toFixed(1)]);
-  if (c.lossInLatest) rows.push(['Times profit in the latest months', `None: ${esc(c.lossInLatest)}`]);
+  const rows = [['Market cap: the whole company at the top price', `₹${L.num(c.mcap, 0)} crore`], ['P/E: times last year\'s profit', v.pe.toFixed(1)]], pb = L.book(i, c);
+  if (v.latest) rows.push([`P/E, if the latest ${c.accounts.lastMonths} months ran all year`, v.latest.toFixed(1)]);
+  if (c.lossInLatest) rows.push(['P/E on the latest months', `None: ${esc(c.lossInLatest)}`]);
+  if (pb) rows.push(['P/B: times book value, after the IPO', pb.toFixed(1)]);
+  rows.push(['Times last year\'s income', v.sales.toFixed(1)]);
   const gap = v.latest && Math.max(v.pe, v.latest) / Math.min(v.pe, v.latest) >= 1.3;
-  return `<section id="price"><h2>What the price works out to</h2>${table(['At ' + price(i, i.high) + ' a share', ''], rows, 'plain')}
-<p>${gap ? 'The last two lines are far apart because recent months were very different from last year. Sites pick one or the other, so you may see either figure quoted. ' : ''}These counts include the new shares. To judge them, compare with listed companies in the same line of work; the prospectus has a table under "Basis for Offer Price". <a href="${base}guides/pe-ratio/">How to read these figures</a></p></section>`;
+  return `<section id="price"><h2>Market cap, P/E and P/B</h2>${table(['At ' + price(i, i.high) + ' a share', ''], rows, 'plain')}
+<p>${gap ? 'The two P/E figures are far apart because recent months were very different from last year. Sites pick one or the other, so you may see either figure quoted. ' : ''}These counts include the new shares. Book value is what the company owns minus what it owes, plus the new money from this IPO. Sites that leave out the new money show a higher P/B. To judge them, compare with listed companies in the same line of work; the prospectus has a table under "Basis for Offer Price". <a href="${base}guides/pe-ratio/">How to read these figures</a></p></section>`;
 }
 
 function money(i, c, base) {

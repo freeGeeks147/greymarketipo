@@ -79,17 +79,17 @@
     plot.addEventListener('pointermove', point); plot.addEventListener('pointerdown', point); plot.addEventListener('pointerleave', idle); plot.addEventListener('pointercancel', idle);
   }
   /* TradingView's price box: their script, loaded when the reader gets close to it */
-  var tv = document.querySelector('[data-tv]');
-  if (tv) {
+  [].forEach.call(document.querySelectorAll('[data-tv]'), function (tv) {
     var fillTv = function () {
       var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches, slot = tv.querySelector('.tradingview-widget-container__widget'), t = document.createElement('script');
-      t.src = 'https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js'; t.async = true;
-      t.text = JSON.stringify({ symbols: [[tv.dataset.name, tv.dataset.tv + '|3M']], chartOnly: false, width: '100%', height: '100%', locale: 'en', colorTheme: dark ? 'dark' : 'light', autosize: true, showVolume: false, showMA: false, hideDateRanges: false, hideMarketStatus: false, hideSymbolLogo: false, scalePosition: 'right', scaleMode: 'Normal', fontSize: '12', noTimeScale: false, valuesTracking: '1', changeMode: 'price-and-percent', chartType: 'area', dateRanges: ['1w|60', '1m|1D', '3m|1D', '12m|1D'] });
-      t.onerror = function () { slot.innerHTML = '<p>The price did not load. An ad blocker may be stopping it. The link below opens it on TradingView.</p>'; };
+      var fin = tv.dataset.kind === 'financials';
+      t.src = 'https://s3.tradingview.com/external-embedding/embed-widget-' + (fin ? 'financials' : 'symbol-overview') + '.js'; t.async = true;
+      t.text = JSON.stringify(fin ? { symbol: tv.dataset.tv, displayMode: 'regular', isTransparent: true, colorTheme: dark ? 'dark' : 'light', locale: 'en', width: '100%', height: '100%' } : { symbols: [[tv.dataset.name, tv.dataset.tv + '|3M']], chartOnly: false, width: '100%', height: '100%', locale: 'en', colorTheme: dark ? 'dark' : 'light', autosize: true, showVolume: false, showMA: false, hideDateRanges: false, hideMarketStatus: false, hideSymbolLogo: false, scalePosition: 'right', scaleMode: 'Normal', fontSize: '12', noTimeScale: false, valuesTracking: '1', changeMode: 'price-and-percent', chartType: 'area', dateRanges: ['1w|60', '1m|1D', '3m|1D', '12m|1D'] });
+      t.onerror = function () { slot.innerHTML = '<p>This box did not load. An ad blocker may be stopping it. The link below opens it on TradingView.</p>'; };
       slot.textContent = ''; tv.appendChild(t);
     };
     if ('IntersectionObserver' in window) { var seeTv = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { seeTv.disconnect(); fillTv(); } }, { rootMargin: '200px' }); seeTv.observe(tv); } else fillTv();
-  }
+  });
   /* open a folded part when a link points at it */
   var unfold = function () { var t = location.hash.length > 1 && $(location.hash.slice(1)); if (t && t.tagName === 'DETAILS') { t.open = true; t.scrollIntoView(); } };
   unfold(); addEventListener('hashchange', unfold);

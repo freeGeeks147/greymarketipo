@@ -92,3 +92,5 @@ At weekends markets are shut: steps 1, 2 and 9 are enough unless something impor
 
 **Cash clock (`us/cash/`).** `data/us-runway.json` holds what a company itself said about how long its money lasts, and money the table misses.
 When new quarterly accounts arrive, the old entry is ignored: look up the company's own results release and write a new one. Always check the companies at the top of the page for new funding first.
+
+**Market cap, P/E, P/B.** US company pages show TradingView's box, so nothing to update. `us/market-cap/` uses `data/us.json` and carries its date. Indian pages work it out from `mcap`, `accounts.worth` and `fresh`, so fill in all three for a new IPO.

@@ -164,6 +164,13 @@
     if (a.profit[full] <= 0) return null;
     return { pe: c.mcap / a.profit[full], sales: c.mcap / a.income[full], latest: a.lastMonths < 12 && a.profit[last] > 0 ? c.mcap / (a.profit[last] * 12 / a.lastMonths) : null };
   }
+  /* value of the company at the top price, against shareholders' funds after the new money comes in */
+  function book(i, c) {
+    var a = c && c.accounts;
+    if (!a || !a.worth || !c.mcap || i.fresh == null) return null;
+    var w = a.worth[a.worth.length - 1] + i.fresh;
+    return w > 0 ? c.mcap / w : null;
+  }
   function keyFigures(c) {
     var a = c && c.accounts, v = valuation(c);
     if (!a || !a.debt) return null;
@@ -253,5 +260,5 @@
 
   return { esc: esc, addDays: addDays, addWorking: addWorking, diff: diff, nowIST: nowIST, fmt: fmt, num: num, inr: inr, price: price,
     band: band, size: size, minAmount: minAmount, pct: pct, status: status, badge: badge, timeline: timeline, table: table, groups: groups,
-    agenda: agenda, lots: lots, valuation: valuation, keyFigures: keyFigures, sources: sources, unlocks: unlocks, unlockTable: unlockTable, odds: odds, plan: plan, blockDates: blockDates, profit: profit, usCost: usCost, spark: spark };
+    agenda: agenda, lots: lots, valuation: valuation, book: book, keyFigures: keyFigures, sources: sources, unlocks: unlocks, unlockTable: unlockTable, odds: odds, plan: plan, blockDates: blockDates, profit: profit, usCost: usCost, spark: spark };
 });

@@ -1,6 +1,6 @@
 'use strict';
 /* Pages built only from our own table: how long the cash lasts, a guessing game, dates for a phone calendar, and a guide to SEC forms. */
-const L = require('./lib.js'), X = require('./us-extra.js');
+const L = require('./lib.js'), X = require('./us-extra.js'), V = require('./live.js'), U = require('./us.js');
 const { esc, fmt } = L, OWN = require('../data/us-runway.json').by;
 const last = (f) => (f.latest && f.latest.net != null ? f.latest : { to: f.years[f.years.length - 1], sales: (f.sales || []).slice(-1)[0], net: (f.net || []).slice(-1)[0] });
 const link = (r, b) => `<a href="${b}ipo/${r.slug}/">${esc(r.n)}</a>`;
@@ -15,6 +15,7 @@ function cash(us) {
 }
 const span = (y) => (y < 0.5 ? 'Under 6 months' : y < 1.75 ? `${Math.round(y * 12)} months` : y > 10 ? 'More than 10 years' : `${L.num(y, 1)} years`);
 
+const L0 = (s) => (s.length ? (s[(s.length - 1) >> 1] + s[s.length >> 1]) / 2 : 0);
 /* what the game may show: no prices, only up or down */
 const quiz = (us) => us.list.filter((r) => r.ret != null && Math.abs(r.ret) >= 1 && r.fin && r.fin.years && r.day1).map((r) => {
   const z = last(r.fin);
@@ -50,7 +51,17 @@ const until = (to, y) => { const d = new Date(to + 'T00:00:00Z'); d.setUTCMonth(
 module.exports.pages = (us, now, cfg) => {
   const c = cash(us), top = 10, short = c.rows.filter((x) => x.years < 2).length, q = quiz(us), up = q.filter((x) => x[7]).length;
   const coming = us.unlocks.filter((u) => u.date >= now.day), host = new URL(cfg.baseUrl).host, feed = `${host}/us/dates.ics`;
+  const val = us.list.map((r) => ({ r, w: V.worth(r) })).sort((p, q) => q.w.mc - p.w.mc), withPe = val.filter((x) => x.w.pe != null).map((x) => x.w.pe).sort((p, q) => p - q);
   return [
+    { path: 'us/market-cap/', nav: 'us', updated: us.asOf, trail: [], crumb: 'Market cap and P/E', title: 'Recent US IPOs by market cap, with P/E ratios', description: `Market cap and P/E ratio of ${val.length} companies that listed in the US in the last 12 months, largest first, and why most have no P/E at all.`,
+      body: (b) => `${crumb(b, '', 'US IPOs')}<h1>Market cap and P/E of recent US IPOs</h1><p class="lead">What each company is worth in total, largest first, and how that compares with a year of its profit.</p>
+<p>These figures are for the close on <b>${fmt(us.asOf, 'year')}</b>. Open a company to see today's market cap, P/E and P/B.</p>
+<div class="scroll"><table class="stack us"><thead><tr><th>Company</th><th>Industry</th><th class="n">Market cap</th><th class="n">P/E</th></tr></thead><tbody>${val.map(({ r, w }) => `<tr><th scope="row"><a href="${b}ipo/${r.slug}/#value">${esc(r.n)}</a> <span class="tick">${esc(r.t)}</span></th><td data-l="Industry">${us.group[r.g].name}</td><td class="n" data-l="Market cap">${U.usd(w.mc)}</td><td class="n" data-l="P/E">${V.pe(w)}</td></tr>`).join('')}</tbody></table></div>
+<h2>Why so few have a P/E</h2><p>P/E is the market cap divided by a year of profit. Only ${withPe.length} companies here have one we can work out. Most of the others lost money, so there is nothing to divide by.</p><p>"Skewed by unusual items" means that most of the profit did not come from running the business, so a P/E would mislead. A one-time gain or a tax credit can do this.</p><p>The middle P/E of those ${withPe.length} is ${L.num(L0(withPe), 0)}. That means buyers pay about $${L.num(L0(withPe), 0)} for each $1 of yearly profit.</p>
+<h2>Be careful with very low and very high ones</h2><p>A very high P/E can mean that profit is tiny for now. A very low one can mean that buyers expect profit to fall. In both cases, look at several years on the company's page before you compare.</p>
+<h2>What about P/B?</h2><p>P/B compares the market cap with what the company owns minus what it owes. It suits banks and insurers, whose business is money. It says less about software or drug makers, because ideas hardly show in the accounts. It is on each company's page.</p>
+<p><small>Market caps and profits from <a href="${us.source.url}" rel="nofollow noopener">${us.source.name}</a>. The P/E is our own sum, using net profit for the latest twelve months. Other sites may differ. Companies that report in another currency show "See its page".</small></p>` },
+
     { path: 'us/cash/', nav: 'us', updated: us.asOf, trail: [], crumb: 'Cash clock', title: 'Biotech cash runway: how long will the money last?', description: `How long the cash of ${c.rows.length} newly listed US companies would last at the pace they spend it, shortest first. Mostly biotech, with how we worked it out.`,
       body: (b) => `${crumb(b, '', 'US IPOs')}<h1>The cash clock</h1><p class="lead">These ${c.rows.length} companies are not earning their keep yet, so they live on the money they raised. This is how long it would last at the pace of the last twelve months, next to what some of the companies say themselves.</p>
 <p><b>${short}</b> of them had less than two years of cash. When it runs low, a company has to sell more shares, borrow, find a partner or cut its plans.</p>

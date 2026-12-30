@@ -131,6 +131,7 @@ module.exports = function usPage(r, c, us, data, now) {
 <p class="oneline">${esc(r.line)}.</p>
 ${us.tv ? V.box(r, ex) : chart(r, us)}
 <dl class="stats">${stats.filter((s) => s[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+${us.tv ? V.value(r, base) : ''}
 ${answer(r, ex, first, us.tv)}
 ${events(r, us, now, base)}
 ${financials(r, us, deep || '')}
