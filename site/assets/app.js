@@ -225,4 +225,32 @@
     $('cmp-pick').addEventListener('input', draw);
     draw();
   }
+
+  /* the up or down quiz: [name, slug, industry, line, sales, profit, first day, went up] */
+  var qz = document.querySelector('[data-quiz]');
+  if (qz) {
+    var pool = JSON.parse(qz.dataset.quiz), set, at, right;
+    var begin = function () {
+      for (var i = pool.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = pool[i]; pool[i] = pool[j]; pool[j] = t; }
+      set = pool.slice(0, 10); at = right = 0; ask();
+    };
+    var focus = function () { var h = qz.querySelector('h2'); h.tabIndex = -1; h.focus({ preventScroll: true }); };
+    var ask = function (said) {
+      var c = set[at], ok = said == null ? null : said === c[7];
+      if (ok) right++;
+      qz.innerHTML = '<p class="step">Company ' + (at + 1) + ' of 10. Right so far: ' + right + '</p><h2>' + (said == null ? L.esc(c[3]) : (ok ? 'Right. ' : 'Not this time. ') + L.esc(c[0]) + ' was ' + (c[7] ? 'above' : 'below') + ' its IPO price on ' + qz.dataset.day + '.') + '</h2>' +
+        (said == null ? '' : '<p>' + L.esc(c[3]) + '. <a href="' + base + 'ipo/' + c[1] + '/">Read about it</a></p>') +
+        rows([['Industry', L.esc(c[2])], ['Sales in a year', c[4] || 'None yet'], ['Profit or loss', c[5] ? 'Made a profit' : 'Lost money'], ['First day of trading', c[6] > 0 ? 'Closed above the IPO price' : c[6] < 0 ? 'Closed below the IPO price' : 'Closed at the IPO price']]) +
+        '<p class="pick2">' + (said == null ? '<button type="button" class="btn" data-a="1">Up</button><button type="button" class="btn" data-a="0">Down</button>' : '<button type="button" class="btn" data-next>' + (at < 9 ? 'Next company' : 'See your score') + '</button>') + '</p>';
+    };
+    var end = function () {
+      qz.innerHTML = '<h2>You got ' + right + ' of 10</h2><p>' + (right > 7 ? 'That is well above what a coin would get. Play again and see if it lasts.' : right > 3 ? 'A coin would get about 5. This is why nobody can promise you how an IPO will do.' : 'A coin would have done better. You are in good company.') + '</p><p class="pick2"><button type="button" class="btn" data-again>Play again</button></p>';
+    };
+    qz.addEventListener('click', function (e) {
+      var k = e.target.closest('button'); if (!k) return;
+      if (k.dataset.a) ask(+k.dataset.a); else if ('again' in k.dataset) begin(); else if (++at < 10) ask(); else end();
+      focus();
+    });
+    begin();
+  }
 })();

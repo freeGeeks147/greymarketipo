@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//US IPO Tracker//US lock-ups//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US IPO lock-up dates
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lockup-ANT-2027-01-05@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Anthropic: insiders may sell
+DESCRIPTION:Up to 303 million shares. Dates can change. Check the company
+ 's filing. https://usipotracker.com/ipo/anthropic/
+URL:https://usipotracker.com/ipo/anthropic/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-BUDA-2027-01-11@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Buda Juice: insiders may sell
+DESCRIPTION:Up to 10 million shares. Dates can change. Check the company'
+ s filing. https://usipotracker.com/ipo/buda-juice/
+URL:https://usipotracker.com/ipo/buda-juice/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-CSQR-2027-01-12@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Csquare: insiders may sell
+DESCRIPTION:Up to 106.9 million shares. Dates can change. Check the compa
+ ny's filing. https://usipotracker.com/ipo/csquare/
+URL:https://usipotracker.com/ipo/csquare/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-STDN-2027-01-12@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Standard Nuclear: insiders may sell
+DESCRIPTION:Up to 150.7 million shares. Dates can change. Check the compa
+ ny's filing. https://usipotracker.com/ipo/standard-nuclear/
+URL:https://usipotracker.com/ipo/standard-nuclear/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-ANT-2027-01-19@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Anthropic: insiders may sell
+DESCRIPTION:Up to 354 million shares. Dates can change. Check the company
+ 's filing. https://usipotracker.com/ipo/anthropic/
+URL:https://usipotracker.com/ipo/anthropic/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-SCTX-2027-01-20@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Scribe: insiders may sell
+DESCRIPTION:Up to 0.5 million shares. Dates can change. Check the company
+ 's filing. https://usipotracker.com/ipo/scribe/
+URL:https://usipotracker.com/ipo/scribe/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-JMKE-2027-01-26@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Jersey Mike's: insiders may sell
+DESCRIPTION:Up to 274.2 million shares. Dates can change. Check the compa
+ ny's filing. https://usipotracker.com/ipo/jersey-mikes/
+URL:https://usipotracker.com/ipo/jersey-mikes/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-REF-2027-01-26@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Reformation: insiders may sell
+DESCRIPTION:Up to 45 million shares. Dates can change. Check the company'
+ s filing. https://usipotracker.com/ipo/reformation/
+URL:https://usipotracker.com/ipo/reformation/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-APMD-2027-01-27@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:Apnimed: insiders may sell
+DESCRIPTION:Up to 27.8 million shares. Dates can change. Check the compan
+ y's filing. https://usipotracker.com/ipo/apnimed/
+URL:https://usipotracker.com/ipo/apnimed/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-ATTO-2027-02-01@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Attovia: insiders may sell
+DESCRIPTION:Up to 26.7 million shares. Dates can change. Check the compan
+ y's filing. https://usipotracker.com/ipo/attovia/
+URL:https://usipotracker.com/ipo/attovia/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-IMC-2027-02-01@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:IMC Rare Earths: insiders may sell
+DESCRIPTION:Up to 101.1 million shares. Dates can change. Check the compa
+ ny's filing. https://usipotracker.com/ipo/imc-rare-earths/
+URL:https://usipotracker.com/ipo/imc-rare-earths/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-ANT-2027-02-02@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Anthropic: insiders may sell
+DESCRIPTION:Up to 354 million shares. Dates can change. Check the company
+ 's filing. https://usipotracker.com/ipo/anthropic/
+URL:https://usipotracker.com/ipo/anthropic/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-BRVE-2027-02-02@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Braveheart Bio: insiders may sell
+DESCRIPTION:Up to 51.9 million shares. Dates can change. Check the compan
+ y's filing. https://usipotracker.com/ipo/braveheart-bio/
+URL:https://usipotracker.com/ipo/braveheart-bio/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-BLSM-2027-02-03@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:BlossomHill: insiders may sell
+DESCRIPTION:Up to 21.3 million shares. Dates can change. Check the compan
+ y's filing. https://usipotracker.com/ipo/blossomhill/
+URL:https://usipotracker.com/ipo/blossomhill/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-LTGO-2027-02-03@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Latigo: insiders may sell
+DESCRIPTION:Up to 44 million shares. Dates can change. Check the company'
+ s filing. https://usipotracker.com/ipo/latigo/
+URL:https://usipotracker.com/ipo/latigo/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-TP-2027-02-04@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+SUMMARY:Ticketplus: insiders may sell
+DESCRIPTION:Up to 10.7 million shares. Dates can change. Check the compan
+ y's filing. https://usipotracker.com/ipo/ticketplus/
+URL:https://usipotracker.com/ipo/ticketplus/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-BOBS-2027-02-05@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Bob's Discount Furniture: insiders may sell
+DESCRIPTION:Up to 6.3 million shares. Dates can change. Check the company
+ 's filing. https://usipotracker.com/ipo/bobs-discount-furniture/
+URL:https://usipotracker.com/ipo/bobs-discount-furniture/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-SPCX-2027-03-18@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+TRANSP:TRANSPARENT
+SUMMARY:SpaceX: insiders may sell
+DESCRIPTION:Dates can change. Check the company's filing. https://usipotr
+ acker.com/ipo/spacex/
+URL:https://usipotracker.com/ipo/spacex/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-SPCX-2027-05-17@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+TRANSP:TRANSPARENT
+SUMMARY:SpaceX: insiders may sell
+DESCRIPTION:Dates can change. Check the company's filing. https://usipotr
+ acker.com/ipo/spacex/
+URL:https://usipotracker.com/ipo/spacex/
+END:VEVENT
+BEGIN:VEVENT
+UID:lockup-SPCX-2027-06-12@usipotracker.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:SpaceX: insiders may sell
+DESCRIPTION:Dates can change. Check the company's filing. https://usipotr
+ acker.com/ipo/spacex/
+URL:https://usipotracker.com/ipo/spacex/
+END:VEVENT
+END:VCALENDAR

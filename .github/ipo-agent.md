@@ -89,3 +89,6 @@ At weekends markets are shut: steps 1, 2 and 9 are enough unless something impor
 - Say what a figure means, not whether it is good to invest. No adjectives such as strong, robust or attractive.
 - Leave out private matters about people, including criminal cases. Point to the litigation section instead.
 - If one site is the only source for something important, say so in `check`.
+
+**Cash clock (`us/cash/`).** `data/us-runway.json` holds what a company itself said about how long its money lasts, and money the table misses.
+When new quarterly accounts arrive, the old entry is ignored: look up the company's own results release and write a new one. Always check the companies at the top of the page for new funding first.

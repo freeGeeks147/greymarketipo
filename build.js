@@ -45,6 +45,8 @@ for (const i of data.ipos.filter((x) => x.market === 'IN')) {
     'END:VCALENDAR', ''].join('\r\n'));
 }
 
+write('us/dates.ics', require('./src/extra.js').calendar(require('./src/us.js')(raw, usText, data.ipos), now, cfg));
+
 const host = new URL(cfg.baseUrl).hostname;
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   pages.filter((p) => !p.absolute && !p.thin).map((p) => `<url><loc>${cfg.baseUrl}/${p.path}</loc>${p.updated ? `<lastmod>${p.updated}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');

@@ -1,0 +1,17 @@
+{
+  "about": "What companies themselves said about their money, for us/cash/. said: finishes 'The company says'. cash: total in the accounts currency (million) when the table leaves out longer investments. since: news after the accounts date. to: accounts date it belongs to; an entry is ignored once newer accounts arrive.",
+  "by": {
+    "GENB": { "to": "2026-09-30", "said": "it lasts into the first half of 2028, counting $30 million it received in October" },
+    "EIKN": { "to": "2026-09-30", "said": "it lasts into the first three months of 2028" },
+    "ODTX": { "to": "2026-09-30", "said": "it lasts into the second half of 2028" },
+    "BLSM": { "to": "2026-09-30", "said": "it lasts into the second quarter of 2028" },
+    "KLRA": { "to": "2026-09-30", "said": "it lasts to the middle of 2028" },
+    "AVLN": { "to": "2026-09-30", "said": "it lasts into 2029" },
+    "SPTX": { "to": "2026-09-30", "cash": 404, "said": "it lasts into 2029" },
+    "KARD": { "to": "2026-09-30", "cash": 591 },
+    "MANE": { "to": "2026-09-30", "said": "it lasts into 2030" },
+    "ADRX": { "to": "2026-09-30", "said": "it lasts into 2030" },
+    "FISN": { "to": "2026-09-30", "said": "there is substantial doubt that it can last twelve months without new money" },
+    "SBMT": { "to": "2026-09-30", "since": "Most of that spending was investment, not daily costs. In December it signed deals for $88 million of funding and guarantees." }
+  }
+}
