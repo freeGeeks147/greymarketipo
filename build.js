@@ -24,7 +24,7 @@ const pages = require('./src/pages.js')({ ipos: data, companies, brief, filings,
 /* what the search box looks through: name, note, path */
 const find = [...raw.list.filter((r) => usText[r.t]).map((r) => [usText[r.t].n, `${r.t}, US. ${usText[r.t].line}`, `ipo/${usText[r.t].slug}/`]),
   ...data.ipos.filter((i) => !raw.list.some((r) => r.t === i.ticker)).map((i) => [i.name, `${i.market === 'US' ? `${i.ticker}, US, waiting to list` : `India, ${i.board}`}. ${companies[i.slug].line}`, `ipo/${i.slug}/`]),
-  ...require('./src/us.js')(raw, usText, data.ipos, { ft, wait }).filed.filter((x) => !x.slug).map((x) => [x.n, `${x.t}, US, has filed. ${x.line || x.what}`, `us/pipeline/#f-${x.t.toLowerCase()}`]),
+  ...require('./src/us.js')(raw, usText, data.ipos, { ft, wait }).filed.filter((x) => x.own).map((x) => [x.n, `${x.t}, US, has filed. ${x.line || x.what}`, `ipo/${x.slug}/`]),
   ...wait.talked.map((x) => [x.n, 'US, not filed in public yet', 'us/pipeline/']),
   ...pages.filter((p) => p.group).map((p) => [p.title.split(':')[0], 'US industry', p.path]),
   ...require('./src/pages.js').search];

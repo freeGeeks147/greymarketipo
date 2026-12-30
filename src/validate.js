@@ -75,6 +75,13 @@ function validateUS(us, text, wait, data, steps, more) {
     for (const [t, l] of Object.entries((more.notes || { by: {} }).by)) for (const x of l) if (!DATE.test(x.d || '') || !x.text || x.text.length > 240 || !x.src) errors.push(`us-notes ${t}: needs d, src and a text of up to 240 letters: ${x.text}`);
     for (const [t, v] of Object.entries(more.news.by)) for (const x of v.news) if (!okTitle(x.title) || !DATE.test(x.d) || !/^https:/.test(x.url)) errors.push(`us-news ${t}: headline not allowed: ${x.title}`);
   }
+  const F = require('../data/us-filings.json');
+  scan('us-filings', F.by);
+  for (const [t, f] of Object.entries(F.by)) {
+    if (!/^[a-z0-9-]+$/.test(f.slug || '') || !f.short || !f.money || !f.blank || (f.points || []).length < 2 || !(f.docs || []).length || f.docs.some((d) => !/^https:\/\/www\.sec\.gov\//.test(d[2]))) errors.push(`us-filings ${t}: incomplete`);
+    if (text[t] && text[t].slug !== f.slug) errors.push(`us-filings ${t}: keep the slug ${f.slug} in us-text.json, so the address does not change`);
+  }
+  if (more) for (const x of require('./us.js')(us, text, data.ipos, { ft: more.ft, wait }).filed.filter((y) => y.own)) { if (slugs.has(x.slug)) errors.push(`${x.t}: slug ${x.slug} is used twice`); slugs.add(x.slug); }
   for (const [t, s] of Object.entries(steps || {})) if (t !== 'checked') { scan(`us-lockups ${t}`, s); if (!us.list.some((r) => r.t === t) || !text[t]) errors.push(`us-lockups: no company ${t}`); if (s.rows.some((x) => !(x.when || DATE.test(x.date || '')) || !x.who) || (s.sources || []).length < 2) errors.push(`us-lockups ${t}: incomplete`); }
   return errors;
 }

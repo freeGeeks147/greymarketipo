@@ -90,8 +90,10 @@ ${EXTRA[g.k](b)}<h2>Other industries</h2><p class="chips">${us.groups.filter((x)
     body: (b) => `<h1>By industry</h1><p class="lead">The same year looks very different depending on what the company does.</p>${tiles(us, b)}${us.tv ? '' : `
 <h2>How each has done</h2>${h.table(['Industry', 'Companies', 'Above offer', 'Below offer', 'Middle change'], [...us.groups].sort((x, y) => y.median - x.median).map((g) => [`<a href="${b}us/${g.slug}/">${g.name}</a>`, g.count, g.above, g.below, chg(g.median)]))}<p>With only a few companies in some groups, one share can move the middle a lot.</p>${asOf(us)}`}` });
 
+  for (const x of us.filed.filter((y) => y.own)) add(require('./filing-page.js')(x, us, wait));
+
   add({ path: 'us/pipeline/', updated: wait.checked, trail: [], crumb: `Filed for ${us.next}`, title: `Upcoming US IPOs ${us.next}: list of companies that have filed`, description: `Upcoming US IPOs for ${us.next}: ${us.filed.length} companies that have filed papers, what each does, its price range, sales and profit. Plus OpenAI, Databricks and Stripe.`,
-    body: (b) => `<p class="crumb"><a href="${b}">US IPOs</a></p><h1>Upcoming US IPOs for ${us.next}</h1><p class="lead">These ${us.filed.length} companies filed papers with the SEC, the US regulator, in the last 12 months and have not listed yet. A filing is a plan, not a date.</p>
+    body: (b) => `<p class="crumb"><a href="${b}">US IPOs</a></p><h1>Upcoming US IPOs for ${us.next}</h1><p class="lead">These ${us.filed.length} companies filed papers with the SEC, the US regulator, in the last 12 months and have not listed yet. A filing is a plan, not a date. Tap a name to see what its filing says.</p>
 ${wait.week ? `<h2>US IPOs this week</h2><p>${esc(wait.week)}</p>` : ''}<h2>Larger or better known</h2>${X.filed(us, big, b)}
 <h2>The ones people ask about</h2><dl class="points">${wait.talked.map((x) => `<div><dt>${esc(x.n)}</dt><dd>${esc(x.what)}</dd></div>`).join('')}</dl><p>If someone offers you shares of these before a listing, be careful. Most such offers are not from the company, and some are frauds.</p>
 <h2>Changed their minds</h2>${wait.withdrawn.map((x) => `<p><b>${esc(x.n)}.</b> ${esc(x.what)}</p>`).join('')}

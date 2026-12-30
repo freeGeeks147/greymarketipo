@@ -169,3 +169,9 @@ test('news is told on our own pages, with no links to news sites', () => {
   const html = X.feed(X.headlines(x, x.list, 200, 9)) + x.industry.map(X.item).join('');
   assert.ok(html.length > 5000); assert.doesNotMatch(html, /href="https?:/);
 });
+test('every company that has filed has its own page, and short ones stay out of Google', () => {
+  const x = loadUS(us, usText, data.ipos, { ft: require('../data/us-filed-text.json'), wait }), P = require('../src/filing-page.js');
+  assert.ok(x.filed.every((f) => f.slug));
+  assert.equal(new Set(x.filed.map((f) => f.slug)).size, x.filed.length);
+  for (const f of x.filed.filter((y) => y.own)) { const p = P(f, x, wait); assert.equal(p.thin, !f.view); assert.ok(!/undefined|NaN|null/.test(p.body('../../')), f.t); }
+});

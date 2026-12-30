@@ -1,6 +1,7 @@
 'use strict';
 /* Joins the US numbers (data/us.json) with the written text (data/us-text.json). */
-const L = require('./lib.js');
+const L = require('./lib.js'), FILINGS = require('../data/us-filings.json');
+const slugify = (n) => n.toLowerCase().replace(/&/g, ' and ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const GROUPS = {
   ai: ['ai-and-software', 'AI and software', 'Chips, AI models, apps and the software that companies run on.'],
   bio: ['drugs-and-biotech', 'Drugs and biotech', 'The largest group by far. Most have nothing on sale yet and live on the money they raised.'],
@@ -32,6 +33,8 @@ module.exports = function load(us, text, ipos, more = {}) {
   const ys = list.map((r) => r.date.slice(0, 4)).sort(), y0 = ys[0], y1 = ys[ys.length - 1], year = y0 === y1 ? y0 : `${y0} and ${y1}`, tag = y0 === y1 ? y0 : `${y0}–${y1.slice(2)}`;
   const { ft = {}, wait = { filed: [], withdrawn: [] }, news = { by: {} }, industry = { items: [] }, prices = { days: [], by: {} }, notes = { by: {} } } = more, told = Object.fromEntries(wait.filed.map((x) => [x.t, x])), gone = new Set(wait.withdrawn.map((x) => x.t)), now = Object.fromEntries((us.pipeline || []).map((x) => [x.t, x]));
   const filed = [...(us.pipeline || []), ...wait.filed.filter((x) => !now[x.t])].filter((x) => !by[x.t] && !gone.has(x.t) && (told[x.t] || ft[x.t])).map((x) => ({ ...x, ...(ft[x.t] || {}), ...(told[x.t] ? { ...told[x.t], big: true } : {}) })).sort((a, b) => b.filed.localeCompare(a.filed));
+  /* every company that has filed gets a page: a full view when us-filings.json has one, a short one otherwise */
+  for (const x of filed) if (!x.slug) { const f = FILINGS.by[x.t]; x.own = true; x.view = f || null; x.slug = f ? f.slug : slugify(x.n); if (f) { x.paper = f.docs[0][2]; x.fin = f.fin || x.fin; } }
   const unlocks = [...us.unlocks, ...ipos.filter((i) => i.market === 'US').flatMap((i) => (i.unlocks || []).map((u) => ({ t: i.ticker, date: u.date, text: u.text })))]
     .filter((u) => by[u.t] && !seen[u.t + u.date + (u.shares || '')] && (u.shares || !seen[u.t + u.date]) && (seen[u.t + u.date] = seen[u.t + u.date + (u.shares || '')] = true))
     .map((u) => { const r = by[u.t], all = r.mc && r.last ? r.mc * 1e6 / r.last : 0, p = u.shares && all ? u.shares / all * 100 : null; return { ...u, r, part: p && p <= 100 ? p : null }; })

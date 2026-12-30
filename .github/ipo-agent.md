@@ -94,3 +94,11 @@ At weekends markets are shut: steps 1, 2 and 9 are enough unless something impor
 When new quarterly accounts arrive, the old entry is ignored: look up the company's own results release and write a new one. Always check the companies at the top of the page for new funding first.
 
 **Market cap, P/E, P/B.** US company pages show TradingView's box, so nothing to update. `us/market-cap/` uses `data/us.json` and carries its date. Indian pages work it out from `mcap`, `accounts.worth` and `fresh`, so fill in all three for a new IPO.
+
+## Pages for companies that have filed
+Every company in the filed list gets `ipo/<slug>/` by itself, built by `src/filing-page.js`. With an entry in `data/us-filings.json` it is a full page. Without one it is a short page from the figures, marked noindex so that Google does not see a hundred thin pages.
+- When a larger company files (it goes in `us-pipeline.json`), write its entry: `slug`, `docs` (form, date, sec.gov address, newest first), `short`, `money`, three or four `points`, and `blank`. Set `read` to the day.
+- The SEC website refuses automated visits that do not give a name and contact email. Do not disguise the request. Use a web search limited to sec.gov, and write only what the results say. If something was not found, leave it out or say so.
+- When a new version of a filing changes the terms, add it on top of `docs` and correct the text.
+- When a company lists, give it the same `slug` in `us-text.json`. The build stops if it differs.
+- Our own words, no copied sentences, no opinion on whether to buy.
