@@ -12,6 +12,8 @@
     "MANE": { "to": "2026-09-30", "said": "it lasts into 2030" },
     "ADRX": { "to": "2026-09-30", "said": "it lasts into 2030" },
     "FISN": { "to": "2026-09-30", "said": "there is substantial doubt that it can last twelve months without new money" },
-    "SBMT": { "to": "2026-09-30", "since": "Most of that spending was investment, not daily costs. In December it signed deals for $88 million of funding and guarantees." }
+    "SBMT": { "to": "2026-09-30", "since": "Most of that spending was investment, not daily costs. In December it signed deals for $88 million of funding and guarantees." },
+    "CTY": { "to": "2026-09-30", "said": "it lasts into 2029, counting the money from its October IPO" },
+    "TRXB": { "to": "2026-09-30", "said": "it lasts into the second half of 2029, counting the money from its October IPO" }
   }
 }

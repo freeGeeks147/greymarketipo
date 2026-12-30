@@ -1178,9 +1178,29 @@
   "g": "bio",
   "line": "Is testing long-lasting injections for asthma and eczema",
   "what": [
-   "Windward's antibodies are designed to stay in the body for months, so that patients need fewer injections. The main one has finished its first safety study in people."
+   "Windward's antibodies are designed to stay in the body for months, so that patients need fewer injections. The main one has finished its first safety study in people.",
+   "The idea is an injection only twice a year. The last and largest stage of its asthma trial, Phase 3, began in September 2026."
   ],
-  "slug": "windward-bio"
+  "slug": "windward-bio",
+  "watch": [
+   [
+    "The next dates",
+    "It expects results from the middle stage of its asthma trial in the first half of 2027. A second trial, in smokers' lung disease, is due in the second half."
+   ],
+   [
+    "It does not own the drug outright",
+    "It licensed the drug from two companies in China, Kelun and Harbour BioMed. It has paid them $10 million for reaching goals so far, and does not hold the rights in China."
+   ],
+   [
+    "One drug carries most of the weight",
+    "If the main antibody fails, there is little else far enough along to replace it."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000119312526461203/d111653d424b4.htm"
+  },
+  "written": "2026-12-30"
  },
  "ASPE": {
   "n": "Aspen Neuroscience",
@@ -1196,18 +1216,58 @@
   "g": "bio",
   "line": "Is testing long-lasting injections for eczema and hives",
   "what": [
-   "Bambusa makes antibodies that block two causes of inflammation at once, for skin and lung conditions."
+   "Bambusa makes antibodies that block two causes of inflammation at once, for skin and lung conditions.",
+   "Its main antibody, BBT001, blocks one signal behind inflammation and one behind itching. It is being tested in China and other countries."
   ],
-  "slug": "bambusa"
+  "slug": "bambusa",
+  "watch": [
+   [
+    "Early signs, from very few people",
+    "In an early eczema trial with 17 patients, 64% of those given the drug saw their skin clear by three-quarters after six weeks. A group that small can mislead, and larger trials often look weaker."
+   ],
+   [
+    "What comes next",
+    "It planned to start preparing a mid-stage eczema trial by the end of 2026. A trial for hives has begun in China."
+   ],
+   [
+    "The cash figure is from before the IPO",
+    "The $57 million in its September accounts does not count the money from the October sale."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026078025/bbtx-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "CTY": {
   "n": "City Therapeutics",
   "g": "bio",
   "line": "Is designing drugs that switch off single genes",
   "what": [
-   "The method is called RNA interference: a short strand of genetic material stops a cell from making one protein. City's early targets include diseases of the eye."
+   "The method is called RNA interference: a short strand of genetic material stops a cell from making one protein. City's early targets include diseases of the eye.",
+   "It earns some money already. Larger companies, Biogen and Bausch + Lomb, pay it to design drugs with them. That was $7.7 million in the third quarter of 2026."
   ],
-  "slug": "city-therapeutics"
+  "slug": "city-therapeutics",
+  "watch": [
+   [
+    "The money is planned to last into 2029",
+    "The company says so, counting about $209 million from its October IPO."
+   ],
+   [
+    "Income that comes and goes",
+    "Partner payments depend on the work done and the goals reached. They are not steady sales."
+   ],
+   [
+    "Research costs are rising",
+    "It spent $25.5 million on research in the third quarter, mostly on a second drug and on its method."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/tmb-20260930x10q.htm"
+  },
+  "written": "2026-12-30"
  },
  "IAM": {
   "n": "Iambic",
@@ -1223,18 +1283,58 @@
   "g": "bio",
   "line": "Is testing a pill for high blood pressure",
   "what": [
-   "Its one drug belongs to the same family as Viagra, which was itself first studied as a heart drug. It has 12 staff."
+   "Its one drug belongs to the same family as Viagra, which was itself first studied as a heart drug. It has 12 staff.",
+   "The drug, RTN-001, is one pill a day. It is in a mid-stage trial that compares several doses in adults whose blood pressure stays high."
   ],
-  "slug": "retension"
+  "slug": "retension",
+  "watch": [
+   [
+    "One pill, one result",
+    "The first results are due in the first half of 2027. It has no other drug, so a great deal hangs on that date."
+   ],
+   [
+    "Where the IPO money goes",
+    "About $18 million finishes this trial. About $10 million goes on starting the next one."
+   ],
+   [
+    "There are cheap rivals",
+    "Many old and inexpensive pills lower blood pressure. A new one has to help people for whom those are not enough."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2002988/000110465926129357/rtsn-20260930x10q.htm"
+  },
+  "written": "2026-12-30"
  },
  "TRXB": {
   "n": "TRex Bio",
   "g": "bio",
   "line": "Is designing drugs that calm the immune system",
   "what": [
-   "TRex works on the cells whose job is to hold the immune system back. When they fail, the body attacks itself."
+   "TRex works on the cells whose job is to hold the immune system back. When they fail, the body attacks itself.",
+   "Its first drug, TRB-061, wakes up those calming cells. It passed a first safety test in August 2026 and is now being tried in people with eczema."
   ],
-  "slug": "trex-bio"
+  "slug": "trex-bio",
+  "watch": [
+   [
+    "The next result",
+    "It expects the first eczema results in the middle of 2027."
+   ],
+   [
+    "The money is planned to last into late 2029",
+    "It had $78 million in September 2026. The IPO in October added about $119 million."
+   ],
+   [
+    "Still very early",
+    "Healthy volunteers can show that a drug is safe. They cannot show that it works."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2139097/000119312526460786/ck0002139097-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "ADRX": {
   "n": "ADARx",
@@ -1259,9 +1359,29 @@
   "g": "bio",
   "line": "Is testing a drug for low blood sugar after stomach surgery",
   "what": [
-   "Some people who have had weight-loss surgery get dangerous drops in blood sugar after meals. Vogenx is testing a treatment. It has nine staff."
+   "Some people who have had weight-loss surgery get dangerous drops in blood sugar after meals. Vogenx is testing a treatment. It has nine staff.",
+   "The drug, mizagliflozin, slows how fast sugar passes from the gut into the blood. That is meant to stop the high and then the crash after a meal."
   ],
-  "slug": "vogenx"
+  "slug": "vogenx",
+  "watch": [
+   [
+    "It is preparing its main trial",
+    "In August it said it would begin checking patients for a mid-stage trial, called EMERGE, in 2026. A last-stage trial would follow only if that one works."
+   ],
+   [
+    "One drug, two uses",
+    "It hopes to use the same drug for stomachs that empty too slowly. In December 2026 it asked the regulator for permission to begin that trial."
+   ],
+   [
+    "Nine staff",
+    "So small a company hires others to run its trials. It costs little to run, but there are few people to fall back on."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenx10q063026.htm"
+  },
+  "written": "2026-12-30"
  },
  "BLSM": {
   "n": "BlossomHill",
@@ -1306,18 +1426,58 @@
   "g": "bio",
   "line": "Is testing a pill for thickened hearts",
   "what": [
-   "In this inherited condition the heart muscle grows thick and squeezes too hard. The pill relaxes it. The drug came from Hengrui in China, and rivals already sell similar ones."
+   "In this inherited condition the heart muscle grows thick and squeezes too hard. The pill relaxes it. The drug came from Hengrui in China, and rivals already sell similar ones.",
+   "It is spending on two forms of the disease. In one the thick muscle blocks the blood on its way out, and in the other it does not. Each needs its own large trial."
   ],
-  "slug": "braveheart-bio"
+  "slug": "braveheart-bio",
+  "watch": [
+   [
+    "Rich in cash",
+    "The IPO brought in $440 million before costs. It had about $503 million at the end of September 2026."
+   ],
+   [
+    "Rivals got there first",
+    "Similar pills are already on sale. Braveheart is changing its plan so that doctors need to adjust the dose less often, which is a nuisance with this kind of drug."
+   ],
+   [
+    "The drug came from someone else",
+    "Hengrui of China invented it. Deals like this usually mean paying the inventor when goals are met and when the drug sells."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072702/brve-q3268xkex991xearnings.htm"
+  },
+  "written": "2026-12-30"
  },
  "ATTO": {
   "n": "Attovia",
   "g": "bio",
   "line": "Is testing drugs for severe, lasting itch",
   "what": [
-   "Attovia makes small antibodies that grip a target in two places. Its first aims at the signal that makes skin itch."
+   "Attovia makes small antibodies that grip a target in two places. Its first aims at the signal that makes skin itch.",
+   "Its lead drug is ATTO-1310. One injection cut the itch signal in the blood by about 95% for twelve weeks, so it might be needed only four times a year."
   ],
-  "slug": "attovia"
+  "slug": "attovia",
+  "watch": [
+   [
+    "A strong but small early result",
+    "After twelve weeks, 82% of patients who got the drug had much less itching, against 22% on a dummy injection. The next trial has to show the same in more people."
+   ],
+   [
+    "One drug, many diseases",
+    "It wants to test it for itching from eczema, liver disease and kidney disease too. That gives it more chances and larger bills."
+   ],
+   [
+    "Costs are climbing",
+    "It spent $20.3 million on research in the third quarter of 2026, up from $12.3 million a year before."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/atto-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "APMD": {
   "n": "Apnimed",
@@ -1336,54 +1496,182 @@
   "g": "bio",
   "line": "Uses gene editing to lower cholesterol for good",
   "what": [
-   "Scribe uses CRISPR, a tool that changes genes inside the body. The hope is one treatment in place of years of tablets."
+   "Scribe uses CRISPR, a tool that changes genes inside the body. The hope is one treatment in place of years of tablets.",
+   "Its main target is a gene called PCSK9, which keeps \"bad\" cholesterol high. Eli Lilly and Sanofi pay Scribe to use its tools for other diseases."
   ],
-  "slug": "scribe"
+  "slug": "scribe",
+  "watch": [
+   [
+    "It was short of money before the IPO",
+    "In March 2026 it warned that it might not last a year. The IPO and a private sale brought in about $140 million after costs, and it had $174 million in September."
+   ],
+   [
+    "Partner income has dropped",
+    "It was $51 million in 2025 and $15 million in the latest twelve months. Such payments come in lumps."
+   ],
+   [
+    "Monkeys are not people",
+    "Two years of lower cholesterol in monkeys is promising. A treatment that lasts for years also means a side effect may be hard to undo."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "KARD": {
   "n": "Kardigan",
   "g": "bio",
   "line": "Is testing several heart drugs at once",
   "what": [
-   "Kardigan is large for a new drug company, with 241 staff. It aims at the causes of heart disease rather than its symptoms."
+   "Kardigan is large for a new drug company, with 241 staff. It aims at the causes of heart disease rather than its symptoms.",
+   "Its three drugs are for a weak, stretched heart, a stiff heart valve and high blood pressure. All three are in mid-stage or late trials."
   ],
-  "slug": "kardigan"
+  "slug": "kardigan",
+  "watch": [
+   [
+    "2027 is the big year",
+    "It expects results for all three drugs in 2027. The first, for weak hearts, is due between April and June."
+   ],
+   [
+    "It did not wait",
+    "For its lead drug it has already started the last and most expensive stage, before the middle one has reported. That saves time if the drug works and wastes money if it does not."
+   ],
+   [
+    "It spends a lot",
+    "It lost $287 million in twelve months. The company says its cash covers the results and the start of the last trials for all three."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456885/ck0002123613-ex99_1.htm"
+  },
+  "written": "2026-12-30"
  },
  "PBLS": {
   "n": "Parabilis",
   "g": "bio",
   "line": "Is testing drugs that reach \"undruggable\" cancer targets",
   "what": [
-   "Many cancer proteins have no pocket for a normal drug to sit in. Parabilis makes short, coiled proteins that can get inside cells and block them."
+   "Many cancer proteins have no pocket for a normal drug to sit in. Parabilis makes short, coiled proteins that can get inside cells and block them.",
+   "Its first drug, zolucatetide, is for desmoid tumours. These do not spread, but they grow into nearby tissue and can be very painful. The drug regulator has put it on a faster track."
   ],
-  "slug": "parabilis"
+  "slug": "parabilis",
+  "watch": [
+   [
+    "The final trial is still ahead",
+    "It plans to begin in the first half of 2027 and expects results in 2029. That is a long wait."
+   ],
+   [
+    "The good result came from 18 people",
+    "Tumours shrank clearly in 13 of 18 patients on the higher doses. The final trial will test many more."
+   ],
+   [
+    "Money is not the worry now",
+    "It raised $770 million in its IPO. In June 2026 it said its cash would last into 2030."
+   ],
+   [
+    "Others want its method",
+    "Regeneron signed a deal in May 2026 to look for new drugs with it, and Revolution Medicines is sharing the cost of a cancer trial."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/ck0001657677-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "ODTX": {
   "n": "Odyssey",
   "g": "bio",
   "line": "Is testing a pill for inflamed bowels",
   "what": [
-   "Its lead drug is in a mid-stage trial for ulcerative colitis, a painful bowel disease. Others aim at autoimmune illness."
+   "Its lead drug is in a mid-stage trial for ulcerative colitis, a painful bowel disease. Others aim at autoimmune illness.",
+   "The pill, OD-001, blocks a protein called RIPK2 that keeps the gut inflamed. It is being tested alone and together with a drug that is already sold."
   ],
-  "slug": "odyssey"
+  "slug": "odyssey",
+  "watch": [
+   [
+    "What the first trial showed",
+    "After twelve weeks, 27% of 41 patients on the main dose were nearly free of symptoms. The group was small, so the larger trial matters more."
+   ],
+   [
+    "The next result",
+    "It is due in the second half of 2027, for both trials."
+   ],
+   [
+    "Money until the second half of 2028",
+    "That is the company's own estimate, on $387 million of cash. It leaves about a year after the results."
+   ],
+   [
+    "Many rivals",
+    "Several drugs for this disease are on sale already. A new pill has to work better, or be easier to live with."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526446208/odtx-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "SPTX": {
   "n": "Seaport",
   "g": "bio",
   "line": "Is testing new drugs for depression and anxiety",
   "what": [
-   "Some useful molecules are destroyed by the liver when swallowed. Seaport attaches them to a carrier that takes another route, so that they can be given as a pill."
+   "Some useful molecules are destroyed by the liver when swallowed. Seaport attaches them to a carrier that takes another route, so that they can be given as a pill.",
+   "Its main drug, called GlyphAllo, is a pill form of a natural substance that calms the brain. A similar medicine was first given only through a drip."
   ],
-  "slug": "seaport"
+  "slug": "seaport",
+  "watch": [
+   [
+    "One trial matters most",
+    "About 360 people with depression are taking part. Results are due in the first half of 2027. If they are strong, the trial may count towards approval."
+   ],
+   [
+    "Depression trials often fail",
+    "Many patients feel better on a dummy pill too. That makes it hard to prove that a real one works."
+   ],
+   [
+    "It is also checking safety at the wheel",
+    "A drug that calms can make people sleepy. A test in a driving simulator went well in September 2026."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442625/sptx-ex99_1.htm"
+  },
+  "written": "2026-12-30"
  },
  "AVLN": {
   "n": "Avalyn",
   "g": "bio",
   "line": "Is testing inhaled drugs for scarred lungs",
   "what": [
-   "Two pills already slow lung scarring, but side effects make many patients stop. Avalyn puts the same medicines into a mist, so more reaches the lungs and less the rest of the body."
+   "Two pills already slow lung scarring, but side effects make many patients stop. Avalyn puts the same medicines into a mist, so more reaches the lungs and less the rest of the body.",
+   "The first, AP01, is in a one-year trial with 398 patients, more than it had planned for. The second, AP02, is still looking for patients."
   ],
-  "slug": "avalyn"
+  "slug": "avalyn",
+  "watch": [
+   [
+    "Two results due in 2027",
+    "AP01 reports in the second half of the year, and AP02 near the end."
+   ],
+   [
+    "The medicines are known to work",
+    "That removes one doubt. The open question is whether breathing them in works as well with fewer side effects."
+   ],
+   [
+    "Money until 2029",
+    "That is the company's own estimate, on $387 million of cash. It covers both results."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/ck0001540171-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "GENB": {
   "n": "Generate",
@@ -1408,33 +1696,99 @@
   "g": "bio",
   "line": "Is testing a lens that treats glaucoma after cataract surgery",
   "what": [
-   "Millions of people have a clouded lens replaced each year. SpyGlass attaches a slow-release drug to the new lens, to control eye pressure without daily drops."
+   "Millions of people have a clouded lens replaced each year. SpyGlass attaches a slow-release drug to the new lens, to control eye pressure without daily drops.",
+   "It is running two large final trials with about 400 patients each. They compare its lens with an ordinary one plus eye drops twice a day."
   ],
-  "slug": "spyglass-pharma"
+  "slug": "spyglass-pharma",
+  "watch": [
+   [
+    "A wait of some years",
+    "It expects to have all its patients in 2027 and to ask for approval in 2028."
+   ],
+   [
+    "Good results from the first patients",
+    "Four years on, 86% of those it could check needed no drops. That was a first, small study."
+   ],
+   [
+    "It bought its supplier",
+    "The lens it uses came from Advanced Vision Science. Owning that company removes one risk and adds a factory to run."
+   ],
+   [
+    "Only for people having the operation",
+    "The drug sits on a new lens, so it can be given only when the old lens is being replaced."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "EIKN": {
   "n": "Eikon",
   "g": "bio",
   "line": "Is testing cancer drugs",
   "what": [
-   "Eikon has several cancer drugs in trials and a microscope system that watches single proteins move in living cells."
+   "Eikon has several cancer drugs in trials and a microscope system that watches single proteins move in living cells.",
+   "The furthest along, EIK1001, is meant to wake up the immune system. It is given with a widely used cancer drug to people with skin cancer that has spread, and also tested in lung cancer."
   ],
   "watch": [
    [
     "Spending is large",
-    "It lost $337 million in twelve months. The share has fallen by more than two-thirds."
+    "It lost $337 million in twelve months."
+   ],
+   [
+    "The share has fallen by more than two-thirds",
+    "It was sold at $18 and was at $5.56 on 24 December 2026."
+   ],
+   [
+    "The next step",
+    "A committee chose one dose for the skin cancer trial and said that it can go on. It looks at the results again in the first half of 2027."
+   ],
+   [
+    "Money until early 2028",
+    "That is the company's own estimate. Before that it had said late 2027. Its office costs fell 24% this year."
    ]
   ],
-  "slug": "eikon"
+  "slug": "eikon",
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456794/eikn-ex99_1.htm"
+  },
+  "written": "2026-12-30"
  },
  "AKTS": {
   "n": "Aktis Oncology",
   "g": "bio",
   "line": "Is testing drugs that carry radiation to tumours",
   "what": [
-   "A small protein finds the tumour and brings a radioactive atom with it. The aim is to hit the cancer and spare what is around it."
+   "A small protein finds the tumour and brings a radioactive atom with it. The aim is to hit the cancer and spare what is around it.",
+   "It has two drugs in early trials. AKY-1189 looks for a marker found on bladder and some other cancers. AKY-2519 looks for one that is common in prostate cancer."
   ],
-  "slug": "aktis-oncology"
+  "slug": "aktis-oncology",
+  "watch": [
+   [
+    "The next dates",
+    "It expects first results for AKY-1189 between January and March 2027, and for AKY-2519 later that year."
+   ],
+   [
+    "Costs have doubled",
+    "It spent $32 million on research in the third quarter of 2026, against $16.5 million a year before."
+   ],
+   [
+    "Hard to make and move",
+    "Radioactive drugs fade within days. They have to be made close to the day the patient needs them."
+   ],
+   [
+    "Fast Track is not approval",
+    "It means more contact with the regulator and perhaps a quicker review. The drug still has to be shown to work."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457045/ck0002035832-ex99_1.htm"
+  },
+  "written": "2026-12-30"
  },
  "VVVV": {
   "n": "vVARDIS",
@@ -1450,9 +1804,33 @@
   "g": "health",
   "line": "Sells an implant that helps stroke patients use their arms",
   "what": [
-   "A small device under the skin stimulates a nerve in the neck during physiotherapy, which helps the brain relearn a movement. It is approved in the US and already on sale."
+   "A small device under the skin stimulates a nerve in the neck during physiotherapy, which helps the brain relearn a movement. It is approved in the US and already on sale.",
+   "The system is called Vivistim. In 2026 the American Heart Association added this kind of treatment to its advice on recovering from a stroke."
   ],
-  "slug": "mobia-medical"
+  "slug": "mobia-medical",
+  "watch": [
+   [
+    "It keeps most of each sale",
+    "After the cost of making the device, it kept $83 of every $100 in the third quarter of 2026."
+   ],
+   [
+    "Selling it costs more than it earns",
+    "Running the company cost $31.5 million in the quarter, twice its sales. A new kind of treatment has to be explained hospital by hospital."
+   ],
+   [
+    "The forecast went up again",
+    "It now expects sales of about $57 million for 2026, against $32 million in 2025."
+   ],
+   [
+    "Somebody has to pay for it",
+    "An implant like this sells only if insurers and the public health plan cover it. That decision is not in its hands."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526450041/mobi-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "ALMR": {
   "n": "Alamar",
@@ -1528,9 +1906,33 @@
   "g": "ai",
   "line": "Makes navigation and dashboard software for cars",
   "what": [
-   "A Japanese company that writes the software behind the screens in cars. It is profitable, on sales of about 22 billion yen a year."
+   "A Japanese company that writes the software behind the screens in cars. It is profitable, on sales of about 22 billion yen a year.",
+   "Its customers are carmakers such as Honda and Toyota. Sales in the six months to August 2026 rose 3.4%."
   ],
-  "slug": "micware"
+  "slug": "micware",
+  "watch": [
+   [
+    "Half of the sales come from one group",
+    "Honda was about 51% of sales in its last financial year. The three largest customers made up 78%."
+   ],
+   [
+    "The share fell by more than three-quarters",
+    "It was sold at $8 and touched $13.95, then fell to $0.78. It was at $1.71 on 24 December 2026, while the business stayed profitable."
+   ],
+   [
+    "Close to a limit",
+    "Nasdaq can remove shares that stay under $1 for a long time. This one has been below that at least once."
+   ],
+   [
+    "It reports in yen",
+    "If the yen falls, the same profit is worth fewer dollars."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083526/000182912626012200/micware_6k.htm"
+  },
+  "written": "2026-12-30"
  },
  "SWMR": {
   "n": "Swarmer",
@@ -1552,45 +1954,132 @@
   "g": "ai",
   "line": "Makes face and fingerprint recognition software",
   "what": [
-   "US police and the military are among the users of this kind of software. Sales are about $19 million a year."
+   "US police and the military are among the users of this kind of software.",
+   "It sells licences for its software and does research for the US government. In August 2026 it bought a small company called ZTC, which brought it service contracts."
   ],
-  "slug": "rank-one-computing"
+  "slug": "rank-one-computing",
+  "watch": [
+   [
+    "One good quarter",
+    "Sales rose 50% to a record $8 million in the third quarter of 2026. A single large government licence helped, so the next quarter may look different."
+   ],
+   [
+    "A contract larger than the company's yearly sales",
+    "The justice department deal is worth up to $64.3 million over eight years, about $8 million a year."
+   ],
+   [
+    "Cash is running down",
+    "It had $16.6 million in March 2026 and $7.5 million in September. It bought ZTC in between."
+   ],
+   [
+    "Rules can change",
+    "Several American cities limit how the police may use face recognition."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "TP": {
   "n": "Ticketplus",
   "g": "ai",
   "line": "Sells concert and match tickets in Latin America",
   "what": [
-   "It runs ticket sales, entry gates and payments for events in 12 countries, including Brazil. It is small and profitable."
+   "It runs ticket sales, entry gates and payments for events in 13 countries, including Brazil. It is small and profitable.",
+   "It keeps a small part of each sale. In the third quarter of 2026 it handled $178 million of sales and earned $14 million from them."
   ],
-  "slug": "ticketplus"
+  "slug": "ticketplus",
+  "watch": [
+   [
+    "Growth is very fast",
+    "Sales on its platform rose 145% from a year before, and its own income 90%."
+   ],
+   [
+    "Growing sales, thinner share",
+    "Its income grew more slowly than the sales it handled. So it kept less of each ticket than a year before."
+   ],
+   [
+    "Few shares trade",
+    "Insiders hold about 81%. On 24 December 2026 only 443 shares changed hands, so one order can move the price."
+   ],
+   [
+    "The IPO money is not at work yet",
+    "It raised about $15.5 million after costs. In the third quarter most of it was sitting in the bank."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2104296/000121390026113117/ea030972901ex99-2.htm"
+  },
+  "written": "2026-12-30"
  },
  "AADX": {
   "n": "Applied Aerospace & Defense",
   "g": "space",
   "line": "Makes fuel tanks, nose cones and other rocket parts",
   "what": [
-   "It makes light, tough structures for rockets, satellites, missiles and military aircraft."
-  ],
-  "numbers": [
-   "Sales were $635 million in the twelve months to September 2026, with a loss of $146 million."
+   "It makes light, tough structures for rockets, satellites, missiles and military aircraft.",
+   "It is growing partly by buying other companies. Without those, sales still rose about 20% in the third quarter of 2026. It has orders worth nearly $1.3 billion."
   ],
   "watch": [
    [
     "Less than half the offer",
-    "It was sold at $20. The lock-up on 138 million shares ended on 30 November."
+    "It was sold at $20 and was at $8.57 on 24 December 2026. The lock-up on 138 million shares ended on 30 November."
+   ],
+   [
+    "A profit in the latest quarter",
+    "It made $30.6 million in the third quarter of 2026. Over twelve months it still lost $146 million."
+   ],
+   [
+    "Little cash, a lot of debt",
+    "It had $11.5 million of cash and $435 million of debt in September 2026."
+   ],
+   [
+    "Defence is the larger part",
+    "Military aircraft and missiles bring in more than three times as much as space and rockets."
    ]
   ],
-  "slug": "applied-aerospace-defense"
+  "slug": "applied-aerospace-defense",
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118195/000162828026073095/appliedearningsrelease3q26.htm"
+  },
+  "written": "2026-12-30"
  },
  "ELMT": {
   "n": "Elmet",
   "g": "space",
   "line": "Makes parts from tungsten and other heat-proof metals",
   "what": [
-   "Tungsten and molybdenum stay solid at temperatures that melt steel. Elmet shapes them for weapons, aircraft, X-ray machines and chip factories. China controls much of the world's supply of the raw metal."
+   "Tungsten and molybdenum stay solid at temperatures that melt steel. Elmet shapes them for weapons, aircraft, X-ray machines and chip factories. China controls much of the world's supply of the raw metal.",
+   "The US government wants a supply that does not depend on China. It has promised to buy tungsten from Elmet for up to $2 billion, and the company reports an investment of $450 million from the defence department."
   ],
-  "slug": "elmet"
+  "slug": "elmet",
+  "watch": [
+   [
+    "A record order book",
+    "It had $347 million of orders in October 2026. About $162 million of that is the first part of the tungsten deal."
+   ],
+   [
+    "Most of the $2 billion is not certain",
+    "Only the first part has money behind it so far. The rest is still to come."
+   ],
+   [
+    "Medical customers ordered less",
+    "Sales outside defence and aircraft fell in the quarter, partly because of the timing of medical orders."
+   ],
+   [
+    "Growing costs cash",
+    "More cash went out than came in over twelve months, by $58 million."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2101698/000162828026072288/elmt-2026102xexx991.htm"
+  },
+  "written": "2026-12-30"
  },
  "STDN": {
   "n": "Standard Nuclear",
@@ -1643,9 +2132,33 @@
   "g": "energy",
   "line": "Owns land in Texas and charges oil companies to use it",
   "what": [
-   "EagleRock does not drill. It owns or controls about 236,000 acres in the Permian Basin, and is paid when oil companies cross it, use its water or bury their waste."
+   "EagleRock does not drill. It owns or controls about 236,000 acres in the Permian Basin, and is paid when oil companies cross it, use its water or bury their waste.",
+   "Its income comes in three parts: a share of what others earn on its land, fees for using the land, and sales of water and other materials. It spends very little to earn it."
   ],
-  "slug": "eaglerock-land"
+  "slug": "eaglerock-land",
+  "watch": [
+   [
+    "Very little of the income goes on costs",
+    "Before interest, tax and wear, it kept about $78 of every $100 it earned in the third quarter of 2026."
+   ],
+   [
+    "The forecast went up",
+    "It now expects $133 million to $137 million for 2026, on that same measure."
+   ],
+   [
+    "It still depends on oil",
+    "It does not drill, but its customers do. If oil gets cheap and they drill less, fewer trucks and pipes cross its land."
+   ],
+   [
+    "It is buying more",
+    "Its latest presentation already counts in a purchase called Intrepid. Buying land needs new shares or new debt."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526445637/d25264dex991.htm"
+  },
+  "written": "2026-12-30"
  },
  "WHK": {
   "n": "WhiteHawk Minerals",
@@ -1661,9 +2174,33 @@
   "g": "energy",
   "line": "Makes drilling equipment for oil rigs",
   "what": [
-   "HMH sells and repairs the heavy machines on offshore and onshore rigs, from the US and Norway. Sales have slipped from $843 million in 2024 to $716 million in the latest twelve months."
+   "HMH sells and repairs the heavy machines on offshore and onshore rigs, from the US and Norway. Sales have slipped from $843 million in 2024 to $716 million in the latest twelve months.",
+   "Most of the work now is service and spare parts for machines that are already on rigs. New machines are a small part, because oil companies order few of them."
   ],
-  "slug": "hmh"
+  "slug": "hmh",
+  "watch": [
+   [
+    "Sales of new machines collapsed",
+    "They fell 69% in the third quarter of 2026. The company blames fewer orders and delays from the conflict in the Middle East."
+   ],
+   [
+    "Orders are a better sign",
+    "It took $191 million of orders in the quarter, 12% more than a year before and more than it sold."
+   ],
+   [
+    "Service holds it up",
+    "Service sales fell 7%, but service orders rose 16%. Rigs need repairs even when nobody buys a new one."
+   ],
+   [
+    "It still makes money",
+    "It made $27.6 million over twelve months, down from $45.5 million in 2025."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2021880/000162828026070106/q32026exhibit991.htm"
+  },
+  "written": "2026-12-30"
  },
  "APC": {
   "n": "Arko Petroleum",
@@ -1712,9 +2249,33 @@
   "g": "build",
   "line": "Owns lobbying firms in Washington",
   "what": [
-   "Companies hire its firms to speak to politicians, handle a crisis or follow new laws. It was already listed in London."
+   "Companies hire its firms to speak to politicians, handle a crisis or follow new laws. It was already listed in London.",
+   "It grows mostly by buying other firms. Sales rose 13% in the third quarter of 2026, but only 5% without the firms it bought."
   ],
-  "slug": "public-policy-holding"
+  "slug": "public-policy-holding",
+  "watch": [
+   [
+    "Two versions of profit",
+    "By normal accounting it lost $32 million in twelve months. By its own measure it made $28.6 million in the first nine months. Look at both. Its own measure leaves out some costs that come with buying firms."
+   ],
+   [
+    "It pays a dividend, but a smaller one",
+    "It paid 23 cents a share in the first nine months of 2026, against 28 cents a year before."
+   ],
+   [
+    "The people are the business",
+    "If well-known lobbyists leave, their clients can follow them."
+   ],
+   [
+    "More debt than cash",
+    "It owed $71 million and had $18 million in September 2026."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903508/000162828026072113/pphc-earningsreleasex2026q.htm"
+  },
+  "written": "2026-12-30"
  },
  "MDRN": {
   "n": "Modern Mining",
@@ -1739,42 +2300,128 @@
   "g": "mine",
   "line": "Is looking for rare earths in Brazil",
   "what": [
-   "Rare earths go into the magnets in electric cars and wind turbines, and China supplies most of them. IMC has exploration rights over about 111,700 acres. It has no mine yet."
+   "Rare earths go into the magnets in electric cars and wind turbines, and China supplies most of them. IMC has exploration rights over about 111,700 acres. It has no mine yet.",
+   "The metal is held in clay near the surface. That can be cheaper to dig than hard rock, but only if enough of it washes out. The two projects are called Itarantim and Mandim."
   ],
-  "slug": "imc-rare-earths"
+  "slug": "imc-rare-earths",
+  "watch": [
+   [
+    "A large estimate, mostly a rough one",
+    "Experts put Itarantim at about 1.8 billion tonnes. All but 126 million of those are \"inferred\", the least certain kind. The metal is about one part in a thousand."
+   ],
+   [
+    "No sales, and none expected soon",
+    "The company says so in its filings. A mine would need years of studies, permits and much more money."
+   ],
+   [
+    "Hardly any shares trade",
+    "Insiders hold about 91%. On 24 December 2026 fewer than 7,000 shares changed hands, so the price says less than usual."
+   ],
+   [
+    "The loss looks larger than the spending",
+    "It lost $26.4 million in twelve months, but running the company cost about $9 million. The rest came from other items in the accounts."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226056435/formf-1.htm"
+  },
+  "written": "2026-12-30"
  },
  "SIND": {
   "n": "Sinda",
   "g": "mine",
   "line": "Is looking for silver and gold in Mexico",
   "what": [
-   "It owns one property near San Miguel de Allende and is still drilling to find out what is there. The lock-up on 139 million shares, most of the company, ended on 23 December 2026."
+   "It owns one property near San Miguel de Allende and is still drilling to find out what is there. The lock-up on 139 million shares, most of the company, ended on 23 December 2026.",
+   "The property is called Caracol. In the third quarter of 2026 it had 18 drilling machines at work there."
   ],
-  "slug": "sinda"
+  "slug": "sinda",
+  "watch": [
+   [
+    "What it has found so far",
+    "A June 2026 estimate counts 385 million ounces of silver, with the gold counted at its value in silver. Only 16 million of those are in the more certain group."
+   ],
+   [
+    "A new estimate was due by the end of 2026",
+    "It will show whether the drilling made the find larger or surer."
+   ],
+   [
+    "A tunnel comes first",
+    "It plans to spend about $98 million over three and a half years on a tunnel to explore from below, and $44 million on drilling from it. None of this produces silver to sell."
+   ],
+   [
+    "A large miner bought in",
+    "Fresnillo, one of the world's largest silver producers, bought about $95 million of shares."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096861/000114036126041401/ef20080588_10q.htm"
+  },
+  "written": "2026-12-30"
  },
  "SSMR": {
   "n": "Sunshine Silver",
   "g": "mine",
   "line": "Wants to reopen a famous silver mine in Idaho",
   "what": [
-   "The Sunshine mine was once one of the richest silver mines in the US. The company plans to bring it back, with a refinery."
+   "The Sunshine mine was once one of the richest silver mines in the US. The company plans to bring it back, with a refinery.",
+   "It also wants to refine silver and antimony, a metal used in ammunition and batteries. Few places in the US can do that."
   ],
-  "slug": "sunshine-silver"
+  "slug": "sunshine-silver",
+  "watch": [
+   [
+    "The restart is a plan, not a promise",
+    "It depends on a study due between April and June 2027. Only after that will the company decide whether to go ahead."
+   ],
+   [
+    "We do not know the cost yet",
+    "The filings we read give no total. The company says it will need a lot more money to finish the job."
+   ],
+   [
+    "The refinery study slipped a little",
+    "In the summer it was due in early 2027. Now it is due in the second quarter."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091017/000162828026073381/ssmr-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "REA": {
   "n": "Rare Earths Americas",
   "g": "mine",
   "line": "Is looking for rare earths in Georgia and Brazil",
   "what": [
-   "It has three exploration projects and no sales."
+   "It has three exploration projects and no sales.",
+   "It spends its money about equally in the US and Brazil. It is also testing whether the metals can be washed out of clay, which would be cheaper than crushing rock."
   ],
   "watch": [
    [
     "From $30 to $4",
-    "It was sold at $19 and touched $30.02."
+    "It was sold at $19 and touched $30.02. It was at $4.09 on 24 December 2026."
+   ],
+   [
+    "The money covers about a year",
+    "It had $68 million in September 2026. The company says that is enough for twelve months and that more is not certain."
+   ],
+   [
+    "Spending is speeding up",
+    "It spent $11.6 million on exploring in the third quarter alone, out of $18.2 million since January."
+   ],
+   [
+    "No mine for years",
+    "Drilling is the first step. Studies, permits and building come after it, and most projects never get that far."
    ]
   ],
-  "slug": "rare-earths-americas"
+  "slug": "rare-earths-americas",
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095743/000119312526455611/rea-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "SBMT": {
   "n": "Silver Bow Mining",
@@ -1820,36 +2467,128 @@
   "g": "bank",
   "line": "Insures homes in storm-prone states",
   "what": [
-   "Based in Florida, it sells home and flood insurance through its own software. It is profitable. One bad hurricane season can change that."
+   "Based in Florida, it sells home and flood insurance through its own software. It is profitable. One bad hurricane season can change that.",
+   "It keeps only part of the risk. It pays other insurers, called reinsurers, to carry much of the rest. That protects it in a bad storm but takes a share of the premiums."
   ],
-  "slug": "orion180"
+  "slug": "orion180",
+  "watch": [
+   [
+    "Growing very fast",
+    "New premiums rose 60% in the third quarter of 2026. Fast growth in insurance is only good if the prices are right, and that shows years later."
+   ],
+   [
+    "Claims took a bigger share",
+    "Claims used about $33 of every $100 of premium in that quarter, against $27 a year before."
+   ],
+   [
+    "Slightly more customers left",
+    "It kept 88% of its policies at renewal, down from 90%."
+   ],
+   [
+    "It depends on what cover costs",
+    "If reinsurers raise their prices after a storm, its profit shrinks even if its own homes were not hit."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026072706/ex-991x2026q3earningsrelea.htm"
+  },
+  "written": "2026-12-30"
  },
  "ASBH": {
   "n": "American Savings Bank",
   "g": "bank",
   "line": "One of Hawaii's largest banks",
   "what": [
-   "An old-fashioned bank: it takes deposits and lends on homes and businesses in Hawaii. It used to belong to the state's electricity company."
+   "An old-fashioned bank: it takes deposits and lends on homes and businesses in Hawaii. It used to belong to the state's electricity company.",
+   "It has 35 branches and nearly 400,000 customers, on islands with about 1.4 million people. In June 2026 it held $8.2 billion of deposits and had lent $6.2 billion."
   ],
-  "slug": "american-savings-bank"
+  "slug": "american-savings-bank",
+  "watch": [
+   [
+    "The bank got nothing from the IPO",
+    "All 9.3 million shares were sold by existing owners. The bank has no new money to grow with."
+   ],
+   [
+    "More shares may be sold",
+    "Hawaiian Electric Industries, its old parent, sold about a third of what it still held. Owners who have sold once can sell again after the lock-up."
+   ],
+   [
+    "Everything is in one place",
+    "Its loans depend on Hawaii's homes, tourism and jobs. A storm or a weak travel year touches all of them at once."
+   ]
+  ],
+  "source": {
+   "name": "Hawaiian Electric Industries, SEC filing",
+   "url": "https://www.sec.gov/Archives/edgar/data/354707/000035470726000066/he-20260916.htm"
+  },
+  "written": "2026-12-30"
  },
  "FCBM": {
   "n": "First Carolina",
   "g": "bank",
   "line": "Local bank in the south-east of the US",
   "what": [
-   "It takes deposits and lends to businesses and homeowners. It also provides banking behind other firms' apps."
+   "It takes deposits and lends to businesses and homeowners. It also provides banking behind other firms' apps.",
+   "It bought a company called BM Technologies, which brought in cheaper deposits. It is now closing one of the partnerships that came with it."
   ],
-  "slug": "first-carolina"
+  "slug": "first-carolina",
+  "watch": [
+   [
+    "Lending is growing quickly",
+    "Loans rose by $154 million in the third quarter of 2026, a pace of 22% a year. Fast growth is safe only if the borrowers pay back."
+   ],
+   [
+    "Less borrowed money",
+    "Deposits bought through brokers fell from 31% to 14% of the total in a year. Those are the ones that leave first when rates change."
+   ],
+   [
+    "It earns more on each loan",
+    "The gap between what it earns and what it pays was 3.38%, up by about a third of a point."
+   ],
+   [
+    "Fee income nearly halved",
+    "It fell 48% to $6.7 million, partly because of the partnership it is closing."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1531193/000162828026067640/exhibit991fcfsq32026earnin.htm"
+  },
+  "written": "2026-12-30"
  },
  "FRBT": {
   "n": "Forbright",
   "g": "bank",
   "line": "Bank that lends to mid-sized firms",
   "what": [
-   "Based near Washington, it gathers savings online and lends to companies, clinics and property owners."
+   "Based near Washington, it gathers savings online and lends to companies, clinics and property owners.",
+   "It is growing fast for a bank. It had $9.6 billion of assets in September 2026, up from $7.9 billion nine months before."
   ],
-  "slug": "forbright"
+  "slug": "forbright",
+  "watch": [
+   [
+    "It pays up for savings",
+    "Online savers brought in $1 billion in one quarter because of a special offer. Savers who come for a high rate often leave when it ends."
+   ],
+   [
+    "What it earns on lending",
+    "The gap between what it earns and what it pays was 3.18%, about the same as the quarter before."
+   ],
+   [
+    "Bad loans are down",
+    "Loans and property in trouble were 0.78% of assets, against 1.10% at the end of 2025."
+   ],
+   [
+    "Loans to companies, not households",
+    "Each one is larger than a home loan, so a few failures would show quickly."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1925062/000192506226000046/frbt-20260930.htm"
+  },
+  "written": "2026-12-30"
  },
  "AGBK": {
   "n": "Agi",
@@ -1874,27 +2613,105 @@
   "g": "shop",
   "line": "Runs petrol station shops famous for burritos",
   "what": [
-   "Yesway owns shops in small towns, many under the Allsup's name in Texas and New Mexico. It is profitable."
+   "Yesway owns shops in small towns, many under the Allsup's name in Texas and New Mexico. It is profitable.",
+   "It had 423 shops in September 2026. It had just sold 29 in Iowa and Kansas to put its effort into Texas, New Mexico and nearby states."
   ],
-  "slug": "yesway"
+  "slug": "yesway",
+  "watch": [
+   [
+    "Fuel did most of the work",
+    "It earned 46 cents on each gallon in the third quarter of 2026, 14% more than a year before. That can go down as fast as it went up."
+   ],
+   [
+    "The shops grew slowly",
+    "Sales inside shops open for at least a year rose 1.9%. Food matters, because it earns far more per dollar than petrol."
+   ],
+   [
+    "Few new shops",
+    "It plans to open six to eight in 2026, so growth has to come mainly from the shops it has."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859836/000110465926125848/tm2629585d1_ex99-1.htm"
+  },
+  "written": "2026-12-30"
  },
  "BUDA": {
   "n": "Buda Juice",
   "g": "shop",
   "line": "Makes fresh juice for supermarkets",
   "what": [
-   "A small, profitable company in Dallas, with sales of about $16 million a year."
+   "A small, profitable company in Dallas, with sales of about $16 million a year.",
+   "Its juice is sold fresh and chilled, so it has to reach the shops quickly. In 2026 its Buda Fresh line went into Walmart shops in nine states."
   ],
-  "slug": "buda-juice"
+  "slug": "buda-juice",
+  "watch": [
+   [
+    "Sales up, profit down",
+    "Sales jumped in 2026, but running costs more than doubled in the third quarter. Profit over twelve months was $2.4 million, against $3.5 million in 2025."
+   ],
+   [
+    "Large customers set the terms",
+    "A big supermarket chain can lift sales quickly. It can also ask for lower prices or stop ordering."
+   ],
+   [
+    "Very few shares trade",
+    "Insiders hold about 76%. On 24 December 2026 fewer than 6,000 shares changed hands."
+   ],
+   [
+    "It has cash and almost no debt",
+    "It had $19 million of cash in September 2026, most of it from the IPO in January."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079720/000149315226051515/form10-q.htm"
+  },
+  "written": "2026-12-30"
  },
  "NHP": {
   "n": "National Healthcare Properties",
   "g": "prop",
   "line": "Owns senior housing and doctors' offices",
   "what": [
-   "A property trust that is moving towards homes for older people. It has lost money each year shown, partly because buildings are written down in value over time."
+   "A property trust that is moving towards homes for older people. It has lost money each year shown, partly because buildings are written down in value over time.",
+   "It is selling its doctors' offices and buying homes for older people. The offices bring steady rent. The homes can earn more as they fill up, but they also carry the cost of staff and food."
   ],
-  "slug": "national-healthcare-properties"
+  "slug": "national-healthcare-properties",
+  "watch": [
+   [
+    "The change is large and quick",
+    "In 2026 it bought or agreed to buy $664 million of senior homes. It now expects to sell about $1.1 billion of other buildings, twice its earlier plan."
+   ],
+   [
+    "The homes are earning more",
+    "Income from those it has owned for a year rose 13.6% in the third quarter of 2026. It raised its forecast."
+   ],
+   [
+    "Expensive shares were paid off",
+    "It bought back two sets of special shares that cost it more than 7% a year."
+   ],
+   [
+    "More new shares",
+    "It sold another 13 million in December 2026. That pays for growth, but each old share owns a smaller part."
+   ]
+  ],
+  "source": {
+   "name": "Company filing with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561032/000156103226000071/q32026earningspressrelease.htm"
+  },
+  "written": "2026-12-30"
  },
- "CHWM": {"n": "Chilwa Minerals", "slug": "chilwa-minerals", "g": "mine", "line": "Is looking for niobium and rare earths in Malawi", "what": ["Niobium makes steel stronger. Chilwa is drilling around Lake Chilwa in southern Malawi to find out how much is there, and has no mine yet.", "It is an Australian company and was already listed in Australia. Its US IPO was tiny: it raised $3.5 million."], "raised": 3.5}
+ "CHWM": {
+  "n": "Chilwa Minerals",
+  "slug": "chilwa-minerals",
+  "g": "mine",
+  "line": "Is looking for niobium and rare earths in Malawi",
+  "what": [
+   "Niobium makes steel stronger. Chilwa is drilling around Lake Chilwa in southern Malawi to find out how much is there, and has no mine yet.",
+   "It is an Australian company and was already listed in Australia. Its US IPO was tiny: it raised $3.5 million."
+  ],
+  "raised": 3.5
+ }
 }

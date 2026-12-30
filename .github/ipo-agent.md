@@ -102,3 +102,6 @@ Every company in the filed list gets `ipo/<slug>/` by itself, built by `src/fili
 - When a new version of a filing changes the terms, add it on top of `docs` and correct the text.
 - When a company lists, give it the same `slug` in `us-text.json`. The build stops if it differs.
 - Our own words, no copied sentences, no opinion on whether to buy.
+
+## Text on listed US companies
+In `us-text.json`, `what` holds two short paragraphs and `watch` three or four points, each from a filing named in `source`. Set `written` to the day you change the text, so the page shows the right date. A share price in the text always carries its date. When new quarterly results arrive, check the points that quote the old ones.
