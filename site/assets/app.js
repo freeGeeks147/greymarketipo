@@ -115,6 +115,22 @@
     run();
   }
 
+  /* company announcements: choose a type, 25 at a time */
+  var ann = document.querySelector('[data-kinds]');
+  if (ann) {
+    var kb = [].slice.call(ann.querySelectorAll('button')), al = [].slice.call(document.querySelectorAll('[data-k]')), more = $('more'), kind = '', cap = 25;
+    var draw = function () {
+      var n = 0;
+      al.forEach(function (li) { var ok = !kind || li.dataset.k === kind; if (ok) n++; li.hidden = !ok || n > cap; });
+      kb.forEach(function (b) { b.setAttribute('aria-pressed', String(b.value === kind)); });
+      more.hidden = n <= cap; $('count').textContent = 'Showing ' + Math.min(n, cap) + ' of ' + n;
+    };
+    ann.hidden = false;
+    kb.forEach(function (b) { b.addEventListener('click', function () { kind = b.value; cap = 25; draw(); }); });
+    more.addEventListener('click', function () { cap += 25; draw(); });
+    draw();
+  }
+
   /* comments: loaded by the button, which the scroll watcher below presses */
   var talk = document.querySelector('[data-disqus]');
   if (talk) talk.addEventListener('click', function () {

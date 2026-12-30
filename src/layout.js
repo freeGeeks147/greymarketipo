@@ -5,7 +5,7 @@ const { graph } = require('./seo.js');
 const MARK = require('fs').readFileSync(require('path').join(__dirname, '../static/favicon.svg'), 'utf8').trim().replace('<svg ', '<svg aria-hidden="true" width="30" height="30" ');
 const TOP = [['us', '', 'US IPOs'], ['in', 'india/', 'India IPOs'], ['guides', 'guides/', 'Guides'], ['tools', 'tools/', 'Tools'], ['start', 'start/', 'Start here']];
 const SUB = {
-  us: [['', 'Overview'], ['us/listed/', 'Recent IPOs'], ['us/pipeline/', 'Upcoming IPOs'], ['us/results/', 'Quarterly'], ['us/news/', 'News'], ['us/industries/', 'By industry'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
+  us: [['', 'Overview'], ['us/listed/', 'Recent IPOs'], ['us/pipeline/', 'Upcoming IPOs'], ['us/results/', 'Quarterly'], ['us/announcements/', 'Announcements'], ['us/news/', 'News'], ['us/industries/', 'By industry'], ['us/lockups/', 'Lock-up dates'], ['guides/us-ipos-from-india/', 'How to buy']],
   in: [['india/', 'Mainboard'], ['sme/', 'SME'], ['allotment/', 'Allotment'], ['listed/', 'Listing prices'], ['filings/', 'Upcoming'], ['unlocks/', 'Lock-in dates'], ['compare/', 'Compare']]
 };
 
@@ -58,11 +58,11 @@ ${cfg.adsenseClient ? `<script async src="https://pagead2.googlesyndication.com/
 <header class="top"><div class="wrap"><a class="brand" href="${base}">${MARK}<span>${esc(cfg.siteName).replace(/ (\S+)$/, ' <span>$1</span>')}</span></a>
 <nav class="main" aria-label="Main">${TOP.map(([k, p, t]) => link(p, t, k === sec)).join('')}</nav>
 <form class="find" role="search" action="${base}us/listed/"><input type="search" aria-label="Find a company or a word" placeholder="Find a company or a word" autocomplete="off"><ul hidden></ul></form></div>
-${SUB[sec] ? `<nav class="sub" aria-label="${sec === 'us' ? 'US IPOs' : 'India IPOs'}"><div class="wrap">${SUB[sec].map(([p, t]) => link(p, t, page.path === p || (p === 'us/industries/' && page.group) || (p === 'us/lockups/' && page.path.startsWith(p)))).join('')}</div></nav>` : ''}</header>
+${SUB[sec] ? `<nav class="sub" aria-label="${sec === 'us' ? 'US IPOs' : 'India IPOs'}"><div class="wrap">${SUB[sec].map(([p, t]) => link(p, t, page.path === p || (p === 'us/industries/' && page.group) || (/lockups|announcements/.test(p) && page.path.startsWith(p)))).join('')}</div></nav>` : ''}</header>
 <main id="main" class="wrap">
 ${page.body(base)}
 ${page.kind === 'Article' ? `<p class="made"><small>By ${esc(cfg.siteName)}${page.updated ? `. Updated ${fmt(page.updated, 'year')}` : ''}. Facts are gathered, and text is drafted, with the help of AI software. <a href="${base}about/">How we work and check</a></small></p>\n` : ''}${comments(cfg, page, url)}</main>
-<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}us/pipeline/">Upcoming US IPOs</a><a href="${base}india/">India IPOs</a><a href="${base}allotment/">IPO allotment</a><a href="${base}us/results/">Quarterly reports</a><a href="${base}us/news/">IPO news</a><a href="${base}guides/glossary/">Glossary</a>${contact}<a href="${base}start/">New to IPOs? Start here</a></nav>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="${base}about/">About and sources</a><a href="${base}disclaimer/">Disclaimer</a><a href="${base}privacy/">Privacy</a><a href="${base}us/listed/">US listings</a><a href="${base}us/lockups/">US lock-ups</a><a href="${base}us/pipeline/">Upcoming US IPOs</a><a href="${base}india/">India IPOs</a><a href="${base}allotment/">IPO allotment</a><a href="${base}us/results/">Quarterly reports</a><a href="${base}us/announcements/">Company announcements</a><a href="${base}us/news/">IPO news</a><a href="${base}guides/glossary/">Glossary</a>${contact}<a href="${base}start/">New to IPOs? Start here</a></nav>
 ${cfg.developer ? `<p>Developed by <a href="${base}about/">${esc(cfg.developer)}</a></p>\n` : ''}<p>${esc(cfg.siteName)} is an independent information site. It is not a SEBI-registered research analyst or investment adviser, and has no link with any government, SEBI, NSE, BSE, the SEC or any company listed here. Check every figure in the prospectus before you apply.</p></div></footer>
 <script src="${base}assets/lib.js?v=${ver}"></script>
 <script src="${base}assets/data.js?v=${ver}"></script>

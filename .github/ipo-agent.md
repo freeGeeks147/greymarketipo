@@ -105,3 +105,11 @@ Every company in the filed list gets `ipo/<slug>/` by itself, built by `src/fili
 
 ## Text on listed US companies
 In `us-text.json`, `what` holds two short paragraphs and `watch` three or four points, each from a filing named in `source`. Set `written` to the day you change the text, so the page shows the right date. A share price in the text always carries its date. When new quarterly results arrive, check the points that quote the old ones.
+
+## Company announcements (`us/announcements/`)
+Every line in `us-notes.json` needs `k`: `results`, `drugs`, `deals`, `money` (share sales, buybacks, dividends, loans), `people`, `papers` (IPO filings), `other`, or `news` for things others said or did, which stay off this page.
+- When a large announcement comes out, also write an entry in `data/us-announcements.json`, and only then: a result that surprises, a late-stage trial, a deal or loan that is large for the company, a possible takeover. Up to three a week. Small ones stay as one line. A thin page helps nobody.
+- Shape: `t`, `d` (day announced), `of` (only if the line in `us-notes.json` has another date), `k`, `slug`, `title` (up to 60 letters), `lead`, `what`, `nums` (three to five), `means`, `open`, `src` (the company's own announcement or SEC filing, never a list of news sites). Set `written` to the day, and `updated` in an entry you correct.
+- `means` explains, for a beginner, why it matters and what a headline may hide, such as a profit by the company's own measure. No opinion on whether to buy, no price guesses. A share price carries its date.
+- Never copy sentences from a press release. No company may pay to appear.
+- Check the numbers against the filing or two reports. Correct the page if a deal is changed, finished or dropped.

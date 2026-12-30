@@ -35,7 +35,7 @@ module.exports = function filingPage(x, us, wait) {
 ${fin && fin.year ? `<p><small>Sales and profit are for its ${esc(fin.year)} financial year.</small></p>` : ''}
 ${f ? card('money', 'Where the money goes', `<p>${esc(f.money)}</p>`) + card('notice', 'What stands out in the filing', points(f.points)) + card('open', 'Not known yet', `<p>${esc(f.blank)}</p>${/raise/.test(x.state || '') ? `<p>${esc(x.state)}.</p>` : ''}${plan}`)
     : card('notice', 'What the figures show', points(figures(x, lo, hi)) + plan)}
-${news.length ? card('news', 'News', X.feed(news)) : ''}
+${news.length ? card('news', 'News', X.feed(news, null, b)) : ''}
 ${card('filing', 'Read the filing', `${docs.length ? `<ul>${docs.map(([n, d, u]) => `<li>${X.ext(u, `${n}${d ? `, ${fmt(d, 'year')}` : f ? ', newer version, date not shown' : ' on the SEC website'}`)}</li>`).join('')}</ul>` : ''}<p><a href="${b}guides/reading-an-s-1/">How to read a filing</a></p><p><a href="${b}guides/sec-filings-explained/">What the form names mean</a></p><p><small>${f ? `This is our own short view, written on ${fmt(READ, 'year')}. A filing runs to hundreds of pages. We worked from search extracts of it, not from every page, and a newer version may say something else.` : 'We have not written a full view of this filing. The figures come from our list of companies that have filed.'} Facts only, not advice to buy or sell.</small></p>`)}
 ${others.length ? card('others', 'Also waiting to list', `<ul class="peers">${others.map((o) => `<li><a href="${b}ipo/${o.slug}/">${esc(o.n)}<small>${esc(o.view ? o.view.short.split('. ')[0].replace(/\.?$/, '.') : o.line || (o.what || '').split('. ')[0])}</small></a></li>`).join('')}</ul>`) : ''}</div>`
   };

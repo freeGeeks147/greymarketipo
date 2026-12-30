@@ -20,7 +20,7 @@ const reported = (n, to) => { const r = ((n || {}).reports || []).filter((x) => 
 const gap = (q, n) => q.to.slice(0, n - 1).some((d, k) => (new Date(d) - new Date(q.to[k + 1])) / 864e5 > (/^H/.test(q.name[k]) ? 200 : 100));
 const sec = (cik) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=&dateb=&owner=include&count=40`;
 
-const feed = (items, name) => `<ul class="feed">${items.map((x) => `<li>${name ? name(x) : ''}${esc(x.text)}<small>${fmt(x.d, 'year')}. ${esc(x.src)}</small></li>`).join('')}</ul>`;
+const feed = (items, name, b) => `<ul class="feed">${items.map((x) => `<li>${name ? name(x) : ''}${esc(x.text)}${x.page && b != null ? ` <a href="${b}us/announcements/${x.page}/">What it means</a>` : ''}<small>${fmt(x.d, 'year')}. ${esc(x.src)}</small></li>`).join('')}</ul>`;
 function companyNews(t, us) {
   const n = us.notes[t] || [];
   return `<section id="news"><h2>Latest news</h2>${n.length ? `${feed(n.slice(0, 5))}` : '<p>No recent news.</p>'}</section>`;

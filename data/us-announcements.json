@@ -1,0 +1,400 @@
+{
+ "written": "2026-12-30",
+ "list": [
+  {
+   "t": "BXDC",
+   "d": "2026-12-21",
+   "k": "deals",
+   "slug": "blackstone-amazon-data-centres",
+   "title": "Blackstone data centre trust buys into 13 Amazon sites",
+   "lead": "It now owns most of 13 data centres that Amazon uses, in a deal that values them at $5 billion.",
+   "what": [
+    "Blackstone Digital Infrastructure took 75.1% of two groups of new data centres. Nine are in northern Indiana and four are in Mississippi. Amazon keeps the other 24.9% and stays on as the tenant.",
+    "The trust put in $1.9 billion from its May IPO. Loans backed by the buildings cover much of the rest."
+   ],
+   "nums": [
+    [
+     "Value of the sites",
+     "$5.0 billion"
+    ],
+    [
+     "Data centres",
+     "13"
+    ],
+    [
+     "Computing power they can feed",
+     "647 megawatts"
+    ],
+    [
+     "Average first lease",
+     "12 years"
+    ],
+    [
+     "Yearly rent, after costs, against the value",
+     "7.0%"
+    ]
+   ],
+   "means": "This is where the IPO money went. From here nearly all of the trust's income should be rent from one customer, Amazon, which guarantees the payments. That makes the income easy to predict, but it also means nearly everything rests on one tenant.",
+   "open": "What the trust buys next, and how much more it borrows to do it. A second tenant would make it less dependent on Amazon.",
+   "src": [
+    [
+     "The company's notice to the SEC, 21 December 2026",
+     "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm"
+    ]
+   ]
+  },
+  {
+   "t": "XE",
+   "d": "2026-12-21",
+   "k": "deals",
+   "slug": "x-energy-pennsylvania-reactors",
+   "title": "X-energy and Amazon study 12 reactors in Pennsylvania",
+   "lead": "Twelve small reactors may be built beside an existing nuclear plant. For now it is a study, not a building plan.",
+   "what": [
+    "X-energy, Amazon and the power company Vistra will study a new plant at Beaver Valley in Pennsylvania, where Vistra already runs a nuclear station. It would use 12 of X-energy's small reactors.",
+    "Amazon helps to pay for the design, the site checks and the environmental work. If the study says yes, Amazon would sign a long contract to buy the power."
+   ],
+   "nums": [
+    [
+     "Reactors in the plan",
+     "12"
+    ],
+    [
+     "Power from each",
+     "80 megawatts"
+    ],
+    [
+     "Power in all",
+     "960 megawatts"
+    ],
+    [
+     "Building permit",
+     "Not applied for yet"
+    ]
+   ],
+   "means": "X-energy sells a reactor design that is not running anywhere yet, so its value rests on projects like this one going ahead. A partner with money and a site with a nuclear plant next door remove two common obstacles. They do not replace a permit or a final decision.",
+   "open": "The result of the study, then an application to the US nuclear regulator, then a decision to build. The companies gave no opening date that we could find.",
+   "src": [
+    [
+     "The announcement on X-energy's website",
+     "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
+    ],
+    [
+     "Vistra's notice to the SEC",
+     "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+    ]
+   ]
+  },
+  {
+   "t": "FRVO",
+   "d": "2026-12-16",
+   "k": "money",
+   "slug": "fervo-energy-government-loan",
+   "title": "Fervo Energy offered a $4.8 billion US government loan",
+   "lead": "The US energy department offered to lend up to $4.8 billion for a much larger geothermal plant in Utah. The offer has conditions.",
+   "what": [
+    "Fervo makes electricity from hot rock deep underground. The loan would pay for the next stages of its Cape Station site, which would take it to about 1,000 megawatts.",
+    "Of the total, $4.3 billion is for building. Up to $500 million more covers interest while the work goes on."
+   ],
+   "nums": [
+    [
+     "Largest possible loan",
+     "$4.8 billion"
+    ],
+    [
+     "Stage already being built",
+     "400 megawatts"
+    ],
+    [
+     "Stage after that",
+     "600 megawatts"
+    ],
+    [
+     "Date to choose the second stage",
+     "30 September 2027"
+    ],
+    [
+     "Fervo's sales in the third quarter",
+     "$116,000"
+    ]
+   ],
+   "means": "The loan is tens of thousands of times what Fervo sold in the quarter, because the plant has hardly begun to earn. Fervo would pay only about half a percentage point more than the US government pays to borrow, which is cheap for a young company. Cheap or not, it is debt that the plant must one day repay.",
+   "open": "The final papers are not signed. The department can still change the terms. The 600 megawatt stage also needs a customer for its power that the department accepts.",
+   "src": [
+    [
+     "Fervo's notice to the SEC, 16 December 2026",
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm"
+    ],
+    [
+     "Fervo's announcement",
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm"
+    ]
+   ]
+  },
+  {
+   "t": "SUJA",
+   "d": "2026-12-11",
+   "k": "deals",
+   "slug": "suja-life-possible-buyout",
+   "title": "Suja Life: its main owner may offer to buy the rest",
+   "lead": "The fund that owns 69% of this juice maker told the board that it may offer to buy the other shares. No offer has been made.",
+   "what": [
+    "Paine Schwartz, an investment firm, controlled Suja before its IPO in May and still does. In December it said it is reviewing its holding, and that an offer for the whole company is one possible result.",
+    "It suggested that the board set up a committee of independent directors to judge any offer. It has also been buying Suja shares on the market since August."
+   ],
+   "nums": [
+    [
+     "Owned by Paine Schwartz",
+     "69.3%"
+    ],
+    [
+     "IPO price, May 2026",
+     "$21.00"
+    ],
+    [
+     "Closing price, 24 December 2026",
+     "$7.93"
+    ],
+    [
+     "Sales in the last twelve months",
+     "$357 million"
+    ],
+    [
+     "Loss in the last twelve months",
+     "$10.8 million"
+    ]
+   ],
+   "means": "If it bought every share, Suja could leave the stock market soon after joining it. The shares are far below what IPO buyers paid, so many of them would be left with a loss unless the offer was well above the December price. The independent committee matters because the main owner would be the buyer, and a buyer wants a low price.",
+   "open": "Whether an offer comes, and at what price. Paine Schwartz says there may be none. Suja also cut its sales forecast for 2026 in November.",
+   "src": [
+    [
+     "Paine Schwartz's statement to the SEC, 11 December 2026",
+     "https://www.sec.gov/Archives/edgar/data/1934114/000114036126047761/xslSCHEDULE_13D_X02/primary_doc.xml"
+    ]
+   ]
+  },
+  {
+   "t": "BSP",
+   "d": "2026-11-19",
+   "k": "deals",
+   "slug": "bending-spoons-buys-mailchimp",
+   "title": "Bending Spoons to buy Mailchimp for about $3.7 billion",
+   "lead": "The Italian app owner is buying one of the best-known email tools for small businesses.",
+   "what": [
+    "Mailchimp lets shops and small firms send emails to their customers. Its owner, Intuit, is selling it to Bending Spoons for $3.68 billion. Intuit takes $3.31 billion in cash and the rest in new Bending Spoons shares.",
+    "On the same day Bending Spoons agreed to sell 32.5 million new shares at $40 each to large investors, which brings in about $1.3 billion."
+   ],
+   "nums": [
+    [
+     "Price",
+     "$3.68 billion"
+    ],
+    [
+     "Paid in cash",
+     "$3.31 billion"
+    ],
+    [
+     "Mailchimp's sales, August to October 2026",
+     "$313 million"
+    ],
+    [
+     "Change on a year before",
+     "Down 1%"
+    ],
+    [
+     "Bending Spoons' own sales, July to September 2026",
+     "$780 million"
+    ]
+   ],
+   "means": "Bending Spoons grows by buying apps that many people know and then running them itself. This is a large step: Mailchimp sells about 40% as much in a quarter as all of Bending Spoons did. Mailchimp's sales have stopped growing, so the plan has to work through better products, higher prices or lower costs.",
+   "open": "Regulators still have to agree. The companies expect to finish in early 2027. We found no details on how much of the cash will be borrowed; it owed about $5 billion at the end of September.",
+   "src": [
+    [
+     "Bending Spoons' announcement",
+     "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp_ex99-1.htm"
+    ],
+    [
+     "Its accounts to 30 September 2026",
+     "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000027/bsp_ex99-2.htm"
+    ]
+   ]
+  },
+  {
+   "t": "CBRS",
+   "d": "2026-11-12",
+   "of": "2026-11-13",
+   "k": "results",
+   "slug": "cerebras-third-quarter-2026",
+   "title": "Cerebras results: sales double, but is it in profit?",
+   "lead": "The AI chip maker sold twice as much as a year before. It reported a profit by its own measure and a loss by the official one.",
+   "what": [
+    "Cerebras makes very large computer chips that run AI programs. Its official sales for July to September were $211 million, against $103 million a year before.",
+    "It also raised its forecast for the year. It expects between $940 million and $960 million, counted in its own way."
+   ],
+   "nums": [
+    [
+     "Official sales",
+     "$210.8 million"
+    ],
+    [
+     "Sales by its own measure",
+     "$230.9 million"
+    ],
+    [
+     "Official result",
+     "Loss of $161 million"
+    ],
+    [
+     "Result by its own measure",
+     "Profit of $30 million"
+    ],
+    [
+     "Orders not yet delivered",
+     "About $26 billion"
+    ]
+   ],
+   "means": "Headlines spoke of a first profit. That is the company's own \"core\" figure, which is worked out differently from the official one. By the official rules it still lost $161 million in three months. Both numbers are in the same report, so it is worth looking for both.",
+   "open": "How much depends on OpenAI. It brought in about 34% of sales in the quarter. The large pile of orders becomes sales only as Cerebras delivers.",
+   "src": [
+    [
+     "Cerebras' results, 12 November 2026",
+     "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"
+    ]
+   ]
+  },
+  {
+   "t": "OFRM",
+   "d": "2026-11-12",
+   "k": "results",
+   "slug": "once-upon-a-farm-recall",
+   "title": "Once Upon a Farm: one recalled snack changes the year",
+   "lead": "Sales of its children's food rose 35%. Then a recall made it cut its forecast for 2026 and expect a loss, before some costs, where it had hoped for a small profit.",
+   "what": [
+    "Once Upon a Farm makes chilled food for babies and children. It called back its Tractor Wheels snacks, which had made up 18% of its sales.",
+    "It expects the recall to cost about $30 million. Most of that will show in the next report, not in this one."
+   ],
+   "nums": [
+    [
+     "Sales, July to September 2026",
+     "$89.1 million, up 34.9%"
+    ],
+    [
+     "Loss in the quarter",
+     "$3.8 million"
+    ],
+    [
+     "Sales forecast for 2026",
+     "$290 to $300 million"
+    ],
+    [
+     "The forecast before",
+     "$327 to $335 million"
+    ],
+    [
+     "Cash at the end of September",
+     "$106 million"
+    ]
+   ],
+   "means": "The sales figure looks back at the summer. The forecast looks ahead, and it is the one that changed. The case shows how much a young food company can rest on a single product. It has cash and almost no debt, so it can pay for the recall without borrowing.",
+   "open": "Whether and when the snack returns to shops, and whether parents buy it again. The company is aiming for sales of at least $330 million in 2027.",
+   "src": [
+    [
+     "The company's results, 12 November 2026",
+     "https://www.sec.gov/Archives/edgar/data/1696556/000169655626000032/ofrm-ex99_1.htm"
+    ]
+   ]
+  },
+  {
+   "t": "ACCV",
+   "d": "2026-11-12",
+   "k": "results",
+   "slug": "accelevation-third-quarter-2026",
+   "title": "Accelevation results: orders jump, profit falls",
+   "lead": "New orders were more than four times those of a year before. Profit went the other way.",
+   "what": [
+    "Accelevation makes the steel frames and power units inside data centres. In its first report since listing in September, sales rose 66% to $202 million.",
+    "Customers placed $769 million of new orders in three months. Orders still to be delivered reached $1.7 billion."
+   ],
+   "nums": [
+    [
+     "Sales, July to September 2026",
+     "$202.2 million, up 65.9%"
+    ],
+    [
+     "Net profit",
+     "$3.2 million, down $10.5 million"
+    ],
+    [
+     "New orders",
+     "$768.9 million"
+    ],
+    [
+     "Orders to deliver",
+     "$1.7 billion"
+    ],
+    [
+     "Sales forecast for 2026",
+     "$905 to $915 million"
+    ]
+   ],
+   "means": "Orders are promises, sales are deliveries and profit is what stays. Here the first two rose fast and the third fell. Out of every $100 it sold, it kept less than $2. The company also carried about $705 million of debt at the end of September.",
+   "open": "Whether profit catches up as the orders are delivered. It says it will give a forecast for 2027 with its next results, early in the year.",
+   "src": [
+    [
+     "Accelevation's results, revised version",
+     "https://www.sec.gov/Archives/edgar/data/2141406/000162828026074006/a3q2026earningsreleasedate.htm"
+    ],
+    [
+     "Its full quarterly report",
+     "https://www.sec.gov/Archives/edgar/data/2141406/000162828026073820/accv-20260930.htm"
+    ]
+   ]
+  },
+  {
+   "t": "MANE",
+   "d": "2026-11-10",
+   "k": "drugs",
+   "slug": "veradermics-hair-loss-pill-trials",
+   "title": "Veradermics hair loss pill: what the two trials showed",
+   "lead": "Men who took the pill grew clearly more hair than men who took a dummy pill, in two late-stage trials.",
+   "what": [
+    "The pill is a slow-release form of minoxidil, a medicine long used on the scalp. In the newer trial, 536 men took the pill once a day, twice a day, or a dummy pill for six months. Researchers counted the hairs in a small patch of scalp.",
+    "In the older trial some men went on for a year. Those on two pills a day had gained about 44 hairs per square centimetre by then."
+   ],
+   "nums": [
+    [
+     "Extra hairs after 6 months, two pills a day",
+     "36.4 per square cm"
+    ],
+    [
+     "One pill a day",
+     "28.6 per square cm"
+    ],
+    [
+     "Dummy pill",
+     "6.6 per square cm"
+    ],
+    [
+     "Cash and investments, 30 September 2026",
+     "$798 million"
+    ],
+    [
+     "Company expects that to last",
+     "Into 2030"
+    ]
+   ],
+   "means": "A trial compares a drug with a dummy pill because some people improve anyway. Here the gap was wide in both trials. The company reported no serious side effects caused by the pill and no heart problems of the kind it was watching for. These are its own figures, and we found no version checked by outside scientists yet.",
+   "open": "The pill is not approved. We found no date for the request to the US drug regulator. A trial in women is due to report in the first half of 2027.",
+   "src": [
+    [
+     "Veradermics' third-quarter report, 10 November 2026",
+     "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000041/ex991q326earnings.htm"
+    ],
+    [
+     "Its announcement of the newer trial",
+     "https://ir.veradermics.com/node/7126/pdf"
+    ]
+   ]
+  }
+ ]
+}

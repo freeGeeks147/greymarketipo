@@ -75,6 +75,15 @@ function validateUS(us, text, wait, data, steps, more) {
     for (const [t, l] of Object.entries((more.notes || { by: {} }).by)) for (const x of l) if (!DATE.test(x.d || '') || !x.text || x.text.length > 240 || !x.src) errors.push(`us-notes ${t}: needs d, src and a text of up to 240 letters: ${x.text}`);
     for (const [t, v] of Object.entries(more.news.by)) for (const x of v.news) if (!okTitle(x.title) || !DATE.test(x.d) || !/^https:/.test(x.url)) errors.push(`us-news ${t}: headline not allowed: ${x.title}`);
   }
+  const A = require('./announcements.js'), told = require('../data/us-announcements.json').list, seen = new Set();
+  scan('us-announcements', told);
+  for (const a of told) {
+    const notes = more && more.notes ? more.notes.by[a.t] || [] : null;
+    if (!text[a.t] || !DATE.test(a.d || '') || !A.KINDS[a.k] || !/^[a-z0-9-]+$/.test(a.slug || '') || seen.has(a.slug) || !a.title || a.title.length > 60 || !a.lead || !(a.what || []).length || (a.nums || []).length < 3 || !a.means || !a.open || !(a.src || []).length || a.src.some((x) => !/^https:/.test(x[1]))) errors.push(`us-announcements ${a.slug}: incomplete, or the title is over 60 letters`);
+    if (notes && !notes.some((x) => x.d === (a.of || a.d))) errors.push(`us-announcements ${a.slug}: no line for that day in us-notes.json`);
+    seen.add(a.slug);
+  }
+  if (more && more.notes) for (const [t, l] of Object.entries(more.notes.by)) for (const x of l) if (x.k !== 'news' && !A.KINDS[x.k]) errors.push(`us-notes ${t}: k must be news or one of ${Object.keys(A.KINDS).join(', ')}: ${x.text}`);
   const F = require('../data/us-filings.json');
   scan('us-filings', F.by);
   for (const [t, f] of Object.entries(F.by)) {

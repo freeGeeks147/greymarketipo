@@ -43,6 +43,7 @@ module.exports = function load(us, text, ipos, more = {}) {
   const steps = [['Down half or more', -1e9, -50], ['Down 20% to 50%', -50, -20], ['Down up to 20%', -20, 0], ['Up to 20% higher', 0, 20], ['Up 20% to 100%', 20, 100], ['Doubled or more', 100, 1e9]];
   const stats = { ...stat(list), asOf: us.asOf, source: us.source, buckets: steps.map(([n, a, b]) => [n, list.filter((r) => r.ret != null && (r.ret > a || (a >= 100 && r.ret === a)) && (a < 0 ? r.ret <= b && r.ret < 0 || (b === -50 && r.ret <= -50) : r.ret < b)).length]) };
   const groups = Object.entries(GROUPS).map(([k, [slug, name, blurb]]) => { const l = list.filter((r) => r.g === k); return { k, slug, name, blurb, list: l, ...stat(l) }; });
+  for (const a of require('../data/us-announcements.json').list) { const n = (notes.by[a.t] || []).find((x) => x.d === (a.of || a.d)); if (n) n.page = a.slug; }
   return { list, by, unlocks, stats, groups, group: Object.fromEntries(groups.map((g) => [g.k, g])), asOf: us.asOf, source: us.source, year, tag, next: String(+y1 + 1), ref, filed, prices, notes: notes.by, news: news.by, newsChecked: notes.checked || news.checked, industry: industry.items, raw: us };
 };
 Object.assign(module.exports, { GROUPS, SEARCH, CUR, unit, usd, mid });
