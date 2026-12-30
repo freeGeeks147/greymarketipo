@@ -60,13 +60,18 @@
    [
     "It now works with its rival",
     "In December it announced a multi-year deal with Nvidia, and the share jumped. It also fell about 15% in one day that month."
+   ],
+   [
+    "A lawsuit about how long its chips last",
+    "An investor sued in December 2026, saying the chips wear out faster than the IPO papers suggested. That matters because a machine that lasts fewer years costs more for each year of use. Part of the claim rests on a short seller, who gains if the share falls. Cerebras disputes it, and no court has ruled."
    ]
   ],
   "source": {
    "name": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-just-pulled-off-biggest-041800597.html"
   },
-  "slug": "cerebras-systems"
+  "slug": "cerebras-systems",
+  "written": "2026-12-30"
  },
  "BSP": {
   "n": "Bending Spoons",

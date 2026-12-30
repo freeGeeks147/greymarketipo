@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29",
- "week": "When we checked on 29 December 2026, we found no confirmed listing date for any company on this page. New listings are rare in the last week of the year. One new name: Soteria Battery Innovation Group, whose parts are meant to stop battery fires, has filed to sell 3.5 million shares at $4 to $6 each on NYSE American.",
+ "checked": "2026-12-30",
+ "week": "When we checked on 30 December 2026, we found no confirmed listing date for any company on this page. New listings are rare in the last week of the year. One new name: Soteria Battery Innovation Group, whose parts are meant to stop battery fires, has filed to sell 3.5 million shares at $4 to $6 each on NYSE American.",
  "filed": [
   {
    "n": "American Barrick Gold",
@@ -166,7 +166,8 @@
  ],
  "withdrawn": [
   {
-   "n": "OPay", "t": "OPAY",
+   "n": "OPay",
+   "t": "OPAY",
    "what": "The African payments app had already set its price, $19, when it pulled out on 30 October, the day it was due to start trading. It said a regulator outside the US was asking questions."
   }
  ],

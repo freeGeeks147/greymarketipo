@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "by": {
   "LIS": [
    {
@@ -454,6 +454,13 @@
   ],
   "SKHY": [
    {
+    "d": "2026-12-29",
+    "text": "Its US shares fell more than 3%. Memory prices are forecast to rise more slowly next quarter, and the Pentagon moved to take a Chinese rival, CXMT, off a blacklist.",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+    "k": "news"
+   },
+   {
     "d": "2026-12-28",
     "text": "Its Seoul shares fell 3.7% after President Trump said he would let new US limits on chip sales to China become law. It had just started making its next AI memory chip.",
     "src": "The Korea Times",
@@ -606,6 +613,13 @@
    }
   ],
   "SPCX": [
+   {
+    "d": "2026-12-28",
+    "text": "It asked the US communications regulator for permission to put 605 satellites around the Moon and on the way there, for internet, navigation and pictures. The regulator has not decided.",
+    "src": "New Atlas",
+    "url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application",
+    "k": "other"
+   },
    {
     "d": "2026-12-27",
     "text": "The yearly cost of insuring its debt against default passed 3% this month, a record. A higher price usually means investors see more risk.",
@@ -807,6 +821,13 @@
     "text": "Its share fell as much as 9% during the day after a report that OpenAI, one of its largest customers, missed its own targets for the quarter. OpenAI brought in about 34% of its sales in the third quarter.",
     "src": "Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html",
+    "k": "news"
+   },
+   {
+    "d": "2026-12-22",
+    "text": "An investor sued it, saying its chips wear out faster than its IPO papers suggested. Cerebras disputes this and says fewer than 0.5% of its newest machines have been retired. Nothing has been proved.",
+    "src": "Analytics India Magazine",
+    "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
     "k": "news"
    },
    {

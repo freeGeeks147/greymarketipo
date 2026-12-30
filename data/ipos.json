@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-29",
+  "lastChecked": "2026-12-30",
   "ipos": [
     {
       "slug": "supreet-chemicals",
@@ -26,9 +26,14 @@
         "₹120 crore was placed with anchor investors before the issue opened."
       ],
       "check": [
-        "Some sites show allotment on 25 or 29 December and listing on 29 December. We use the dates most sources give."
+        "Some sites show allotment on 25 or 29 December and listing on 29 December. We use the dates most sources give.",
+        "The opening price comes from news sites, not from the exchange."
       ],
       "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/supreet-chemicals-shares-rise-7-75percent-on-nse-debut"
+        },
         {
           "name": "Chittorgarh",
           "url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
@@ -53,7 +58,8 @@
         "total": 45.24,
         "asOf": "24 December 2026, 5:54 pm",
         "apps": 1758444
-      }
+      },
+      "listPrice": 153
     },
     {
       "slug": "krishna-buildspace",
@@ -77,8 +83,14 @@
       "registrar": "MUFG Intime India",
       "leads": "Mefcom Capital Markets",
       "notes": [],
-      "check": [],
+      "check": [
+        "The opening price comes from news sites, not from the exchange."
+      ],
       "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/krishna-buildspace-shares-rise-2-21percent-on-nse-debut"
+        },
         {
           "name": "Anand Rathi",
           "url": "https://anandrathi.com/blog/krishna-buildspace-ipo-details"
@@ -99,7 +111,8 @@
         "total": 6.52,
         "asOf": "24 December 2026, 5:54 pm",
         "apps": 222186
-      }
+      },
+      "listPrice": 138.99
     },
     {
       "slug": "sagar-defence-engineering",
@@ -129,9 +142,14 @@
       "check": [
         "One site shows a lot of 152 shares. Most show 153.",
         "One site rounds the issue size to ₹3,412 crore.",
-        "One source puts the promoters' holding before the issue at 41.11%, counting all possible shares. We show the 62.27% figure from another."
+        "One source puts the promoters' holding before the issue at 41.11%, counting all possible shares. We show the 62.27% figure from another.",
+        "The opening price comes from news sites, not from the exchange."
       ],
       "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/sagar-defence-engineering-shares-rise-7-14percent-on-nse-debut"
+        },
         {
           "name": "ETV Bharat",
           "url": "https://www.etvbharat.com/en/business/sagar-defence-engineering-ipo-opens-anchor-investors-price-allotment-details-enn26122201368"
@@ -152,7 +170,8 @@
         "total": 1.84,
         "asOf": "24 December 2026, 5:54 pm",
         "apps": 553657
-      }
+      },
+      "listPrice": 105
     },
     {
       "slug": "maharaja-polyfab",
@@ -179,9 +198,14 @@
         "Fixed price issue: everyone pays ₹84."
       ],
       "check": [
-        "The allotment and listing dates come from one source."
+        "The allotment and listing dates come from one source.",
+        "The opening price comes from news sites, not from the exchange."
       ],
       "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/maharaja-polyfab-shares-make-flat-debut-at-rs-84-on-bse-sme"
+        },
         {
           "name": "IPO Ji",
           "url": "https://www.ipoji.com/"
@@ -198,7 +222,8 @@
         "total": 1.32,
         "asOf": "24 December 2026, 5:54 pm",
         "apps": 1516
-      }
+      },
+      "listPrice": 84
     },
     {
       "slug": "neptune-holidays",
@@ -320,11 +345,11 @@
       "registrar": "MUFG Intime India",
       "leads": "Pantomath Capital Advisors",
       "subscription": {
-        "retail": 1.75,
-        "nii": 1.83,
-        "qib": 0.46,
-        "total": 1.4,
-        "asOf": "29 December 2026, 5:04 pm"
+        "retail": 5.08,
+        "nii": 14.59,
+        "qib": 1.46,
+        "total": 6.08,
+        "asOf": "30 December 2026, 4:59 pm"
       },
       "notes": [
         "The offer for sale is by the promoters."
@@ -367,11 +392,11 @@
       "registrar": "MUFG Intime India",
       "leads": "Choice Capital Advisors",
       "subscription": {
-        "retail": 2.23,
-        "nii": 13.84,
-        "qib": 15.81,
-        "total": 5.72,
-        "asOf": "29 December 2026, 5:04 pm"
+        "retail": 7.36,
+        "nii": 24.68,
+        "qib": 23.03,
+        "total": 12.53,
+        "asOf": "30 December 2026, 5:04 pm"
       },
       "notes": [
         "Staff get ₹5 off each share."
@@ -414,11 +439,11 @@
       "registrar": "Bigshare Services",
       "leads": "Motilal Oswal Investment Advisors",
       "subscription": {
-        "retail": 2.24,
-        "nii": 9.12,
-        "qib": 0.79,
-        "total": 3.3,
-        "asOf": "29 December 2026, 5:05 pm"
+        "retail": 7.84,
+        "nii": 36.42,
+        "qib": 1.64,
+        "total": 12.19,
+        "asOf": "30 December 2026, 4:59 pm"
       },
       "notes": [
         "The whole issue is an offer for sale, so the company itself receives nothing.",
@@ -461,16 +486,18 @@
       "registrar": "Integrated Registry Management Services",
       "leads": "GYR Capital Advisors",
       "subscription": {
-        "retail": 249.34,
-        "nii": 323.44,
-        "qib": 0.01,
-        "total": 194.49,
-        "asOf": "29 December 2026, 5:10 pm"
+        "retail": 1076.6,
+        "nii": 1997.08,
+        "qib": 239.27,
+        "total": 1037.39,
+        "asOf": "30 December 2026, 5:02 pm"
       },
       "notes": [
         "₹5.96 crore was placed with anchor investors before the issue opens."
       ],
-      "check": [],
+      "check": [
+        "Some sites still show almost no bids from large institutions. We use the figure that fits the total."
+      ],
       "sources": [
         {
           "name": "Zerodha",
@@ -512,7 +539,8 @@
       ],
       "check": [
         "One site says the lot size is not announced yet. Another shows 2,000 shares, with two lots as the smallest bid.",
-        "Issue expenses and working capital figures come from one source."
+        "Issue expenses and working capital figures come from one source.",
+        "We found no bid figures after it closed on 30 December. One site marks the issue as withdrawn, others say it closed as planned. Check with BSE or the registrar."
       ],
       "sources": [
         {
@@ -860,6 +888,53 @@
     }
   ],
   "listed": [
+    {
+      "name": "Supreet Chemicals",
+      "date": "2026-12-30",
+      "issue": 142,
+      "list": 153,
+      "other": 155,
+      "source": {
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/supreet-chemicals-shares-rise-7-75percent-on-nse-debut"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Sagar Defence Engineering",
+      "date": "2026-12-30",
+      "issue": 98,
+      "list": 105,
+      "other": 104.9,
+      "source": {
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/sagar-defence-engineering-shares-rise-7-14percent-on-nse-debut"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Krishna Buildspace",
+      "date": "2026-12-30",
+      "issue": 136,
+      "list": 138.99,
+      "other": 140,
+      "source": {
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/krishna-buildspace-shares-rise-2-21percent-on-nse-debut"
+      },
+      "board": "Mainboard"
+    },
+    {
+      "name": "Maharaja Polyfab",
+      "date": "2026-12-30",
+      "issue": 84,
+      "list": 84,
+      "source": {
+        "name": "HDFC Sky",
+        "url": "https://hdfcsky.com/news/maharaja-polyfab-shares-make-flat-debut-at-rs-84-on-bse-sme"
+      },
+      "board": "SME"
+    },
     {
       "name": "Ecofuel Systems India",
       "date": "2026-12-29",
