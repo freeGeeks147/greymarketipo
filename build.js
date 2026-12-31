@@ -54,6 +54,8 @@ write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.baseUrl}/sitemap.xm
 for (const f of fs.readdirSync(path.join(__dirname, 'static'))) fs.copyFileSync(path.join(__dirname, 'static', f), path.join(OUT, f));
 /* the US overview used to live at /us/ */
 write('us/index.html', `<!doctype html><html lang="en"><meta charset="utf-8"><title>US IPOs</title><link rel="canonical" href="${cfg.baseUrl}/"><meta http-equiv="refresh" content="0; url=../"><p><a href="../">US IPOs are now on the front page</a></p></html>\n`);
+/* pages taken down on 31 December 2026 because they were built on share prices that had gone out of date */
+for (const [from, to, name] of [['us/market-cap', 'us/prices/', 'Prices now'], ['guides/ipo-lock-up-expiration-price', 'guides/us-lock-ups/', 'How US lock-ups work'], ['guides/ipo-price-after-one-month', 'guides/us-first-day/', 'The first day of a US IPO']]) write(`${from}/index.html`, `<!doctype html><html lang="en"><meta charset="utf-8"><title>${name}</title><link rel="canonical" href="${cfg.baseUrl}/${to}"><meta http-equiv="refresh" content="0; url=../../${to}"><p><a href="../../${to}">${name}</a></p></html>\n`);
 write('.nojekyll', '');
 if (!host.endsWith('github.io')) write('CNAME', host + '\n');
 if (cfg.adsenseClient) write('ads.txt', `google.com, ${cfg.adsenseClient.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);

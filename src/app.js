@@ -283,7 +283,7 @@
     draw();
   }
 
-  /* the up or down quiz: [name, slug, industry, line, sales, profit, first day, went up] */
+  /* the up or down quiz: [name, slug, industry, line, sales, profit, money raised, first day up] */
   var qz = document.querySelector('[data-quiz]');
   if (qz) {
     var pool = JSON.parse(qz.dataset.quiz), set, at, right;
@@ -295,9 +295,9 @@
     var ask = function (said) {
       var c = set[at], ok = said == null ? null : said === c[7];
       if (ok) right++;
-      qz.innerHTML = '<p class="step">Company ' + (at + 1) + ' of 10. Right so far: ' + right + '</p><h2>' + (said == null ? L.esc(c[3]) : (ok ? 'Right. ' : 'Not this time. ') + L.esc(c[0]) + ' was ' + (c[7] ? 'above' : 'below') + ' its IPO price on ' + qz.dataset.day + '.') + '</h2>' +
+      qz.innerHTML = '<p class="step">Company ' + (at + 1) + ' of 10. Right so far: ' + right + '</p><h2>' + (said == null ? L.esc(c[3]) : (ok ? 'Right. ' : 'Not this time. ') + L.esc(c[0]) + ' ended its first day ' + (c[7] ? 'above' : 'below') + ' its IPO price.') + '</h2>' +
         (said == null ? '' : '<p>' + L.esc(c[3]) + '. <a href="' + base + 'ipo/' + c[1] + '/">Read about it</a></p>') +
-        rows([['Industry', L.esc(c[2])], ['Sales in a year', c[4] || 'None yet'], ['Profit or loss', c[5] ? 'Made a profit' : 'Lost money'], ['First day of trading', c[6] > 0 ? 'Closed above the IPO price' : c[6] < 0 ? 'Closed below the IPO price' : 'Closed at the IPO price']]) +
+        rows([['Industry', L.esc(c[2])], ['Sales in a year', c[4] || 'None yet'], ['Profit or loss', c[5] ? 'Made a profit' : 'Lost money'], ['Raised in the IPO', c[6] || 'Not known']]) +
         '<p class="pick2">' + (said == null ? '<button type="button" class="btn" data-a="1">Up</button><button type="button" class="btn" data-a="0">Down</button>' : '<button type="button" class="btn" data-next>' + (at < 9 ? 'Next company' : 'See your score') + '</button>') + '</p>';
     };
     var end = function () {

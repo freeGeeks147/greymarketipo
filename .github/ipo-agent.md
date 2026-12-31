@@ -93,7 +93,7 @@ At weekends markets are shut: steps 1, 2 and 9 are enough unless something impor
 **Cash clock (`us/cash/`).** `data/us-runway.json` holds what a company itself said about how long its money lasts, and money the table misses.
 When new quarterly accounts arrive, the old entry is ignored: look up the company's own results release and write a new one. Always check the companies at the top of the page for new funding first.
 
-**Market cap, P/E, P/B.** US company pages show TradingView's box, so nothing to update. `us/market-cap/` uses `data/us.json` and carries its date. Indian pages work it out from `mcap`, `accounts.worth` and `fresh`, so fill in all three for a new IPO.
+**Market cap, P/E, P/B.** US company pages show TradingView's box, so nothing to update. Companies the box does not cover show none. Indian pages work it out from `mcap`, `accounts.worth` and `fresh`, so fill in all three for a new IPO.
 
 ## Pages for companies that have filed
 Every company in the filed list gets `ipo/<slug>/` by itself, built by `src/filing-page.js`. With an entry in `data/us-filings.json` it is a full page. Without one it is a short page from the figures, marked noindex so that Google does not see a hundred thin pages.
@@ -115,5 +115,8 @@ Every line in `us-notes.json` needs `k`: `results`, `drugs`, `deals`, `money` (s
 - Check the numbers against the filing or two reports. Correct the page if a deal is changed, finished or dropped.
 
 ## Prices now (`us/prices/`)
-The front page (ten largest IPOs) and each industry page show the same kind of table through `table()` in `src/prices.js`. Pages whose sums use older prices are named in `DATED` in `src/layout.js`; if our own prices are ever updated again, change the date there.
+The front page (ten largest IPOs) and each industry page show the same kind of table through `table()` in `src/prices.js`.
 TradingView's free table, one industry at a time, with our IPO price in each name (`src/prices.js`). Nothing to update: new companies appear by themselves. Do not read, copy or store the prices from the table. The sum on the page uses only what the reader types.
+
+## No old prices
+The owner does not want share prices that go out of date, or anything worked out from them. Never write a later share price, a market cap, or "up/down since the IPO" into a page, a guide or a company text. Allowed: the IPO price and range, the first trade, the first-day close, what shares were sold for in a later sale, and a dated news line about a move on one day. Prices now appear only inside TradingView's own boxes. Do not copy figures out of them unless the owner shows TradingView's written yes to that.

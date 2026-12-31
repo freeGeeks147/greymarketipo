@@ -1381,8 +1381,8 @@
   ],
   "watch": [
    [
-    "The price has been a wild ride",
-    "It was offered at $135, first traded at $150, has been as high as $225.64 and as low as $104.83, and closed at $155.15 on 24 December 2026."
+    "The first trade was above the IPO price",
+    "It was offered at $135 and first traded at $150."
    ],
    [
     "More shares become free to sell in 2027",
@@ -1429,8 +1429,8 @@
   ],
   "watch": [
    [
-    "A sharp fall, then a sharp rise",
-    "First trade at $111.50. Four trading days later it touched $73.85. It closed at $157.05 on 24 December 2026."
+    "The first trade was a third higher",
+    "It was offered at $83 and first traded at $111.50."
    ],
    [
     "Three large releases of shares are close",
@@ -1477,7 +1477,7 @@
   "watch": [
    [
     "Few shares, big swings",
-    "In its first seven trading days the price ranged from $6.50 to $16.85. It rose 25% on 24 December alone, to $9.83."
+    "In its first seven trading days the price ranged from $6.50 to $16.85."
    ]
   ],
   "sources": [
