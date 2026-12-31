@@ -35,7 +35,7 @@ function accounts(c, us) {
   const pick = us ? [['Sales', a.income, 'c1'], ['Operating profit or loss', a.op, 'c2']] : [['Income', a.income, 'c1'], ['Profit after tax', a.profit, 'c2'], ['Borrowings', a.debt, 'c3']];
   const f = (v) => L.num(v).replace('-', '−');
   const rows = us ? pick.map(([n, v]) => [n, ...v.map(f)])
-    : [['Income', ...a.income.map(f)], ['Profit before interest, tax and depreciation', ...a.ebitda.map(f)], ['Profit after tax', ...a.profit.map(f)], ['Profit on each ₹100 of income', ...a.profit.map((p, k) => (p < 0 ? 'Loss' : '₹' + (p / a.income[k] * 100).toFixed(1)))], ['Borrowings', ...a.debt.map(f)], ['Shareholders\' funds', ...a.worth.map(f)]];
+    : [['Income', ...a.income.map(f)], ...(a.ebitda ? [['Profit before interest, tax and depreciation', ...a.ebitda.map(f)]] : []), ['Profit after tax', ...a.profit.map(f)], ['Profit on each ₹100 of income', ...a.profit.map((p, k) => (p < 0 ? 'Loss' : '₹' + (p / a.income[k] * 100).toFixed(1)))], ['Borrowings', ...a.debt.map(f)], ...(a.worth ? [['Shareholders\' funds', ...a.worth.map(f)]] : [])];
   return `<div class="charts">${pick.map((p) => bars(p[0], p[1], a, p[2])).join('')}</div><p><small>${us ? 'In $ million, calendar years.' : `In ₹ crore. FY26 is the year to 31 March 2026.${a.lastMonths < 12 ? ` The pale column covers only ${a.lastMonths} months, so do not compare it with a full year.` : ''}`}</small></p>
 ${paras(c.numbers)}<details><summary>All the figures</summary>${table([us ? '$ million' : '₹ crore', ...a.periods], rows)}</details>`;
 }

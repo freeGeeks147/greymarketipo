@@ -1579,5 +1579,90 @@
     "url": "https://stockanalysis.com/stocks/diag/"
    }
   ]
+ },
+ "nexa-defence": {
+  "line": "Makes ground equipment and test rigs for aircraft and defence",
+  "founded": 2025,
+  "base": "Panvel, Maharashtra",
+  "face": 10,
+  "mcap": 153.4,
+  "promoters": "Jyothi Kumar Nannat and Sunitha J Kumar",
+  "hold": [
+   91,
+   66.06
+  ],
+  "sellers": [],
+  "what": [
+   "Aircraft need a lot of equipment on the ground: stands, test benches, and rigs that check a part before it flies. Nexa designs, makes and repairs these for state-owned defence firms, the armed forces, research bodies and aerospace companies.",
+   "One of the founders ran the business as a one-owner firm from 2015, as Nexa Mumbai. The company was formed in 2025 and took that business over on 31 March 2026."
+  ],
+  "numbers": [
+   "Sales went from ₹19 crore to ₹26 crore, then doubled to ₹53 crore in FY26. Profit went ₹0.8 crore, ₹1.0 crore, ₹5.0 crore. These add the old one-owner firm and the company.",
+   "April to June 2026 brought ₹14.4 crore of sales and ₹2.3 crore of profit. That is about ₹16 of profit on every ₹100, against ₹9 in FY26 and ₹4 the year before. Look in the prospectus for the reason."
+  ],
+  "watch": [
+   [
+    "Nearly all the work comes from tenders",
+    "94% of FY26 sales came from contracts won by bidding. A year with fewer wins shows up directly in sales."
+   ],
+   [
+    "A few customers bring in most of the money",
+    "The ten largest gave 94% of sales in FY26."
+   ],
+   [
+    "Two sets of accounts are going round",
+    "Some sites show ₹21.8 crore of income and ₹2.21 crore of profit for FY26. That is the new company alone. The larger figures add the old firm."
+   ],
+   [
+    "Borrowings came back quickly",
+    "They were ₹0.2 crore in March 2026 and ₹8.4 crore in June. Another site shows ₹7.6 crore for a later date."
+   ],
+   [
+    "Orders in hand were ₹54.5 crore in June",
+    "That is about one year of sales at the FY26 pace."
+   ]
+  ],
+  "accounts": {
+   "periods": [
+    "FY24",
+    "FY25",
+    "FY26",
+    "Apr–Jun 2026"
+   ],
+   "lastMonths": 3,
+   "income": [
+    18.94,
+    26.45,
+    53.24,
+    14.38
+   ],
+   "profit": [
+    0.76,
+    1.04,
+    4.97,
+    2.29
+   ],
+   "debt": [
+    9.66,
+    10.93,
+    0.21,
+    8.37
+   ]
+  },
+  "quota": [
+   "50%",
+   "15%",
+   "35%"
+  ],
+  "sources": [
+   {
+    "name": "IPO360",
+    "url": "https://www.ipo360.in/company/nexa-defence-i-limited-ipo"
+   },
+   {
+    "name": "IPO Index",
+    "url": "https://ipoindex.in/ipo/nexa-defence-i-sme-ipo/"
+   }
+  ]
  }
 }

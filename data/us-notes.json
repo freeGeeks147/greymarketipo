@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "by": {
   "LIS": [
    {
@@ -18,6 +18,13 @@
    }
   ],
   "ANT": [
+   {
+    "d": "2026-12-30",
+    "text": "It is reported to have complained to SpaceX in November that its AI was being used to train a rival. Elon Musk says the matter was settled quickly. SpaceX rents Anthropic computing power, so each needs the other.",
+    "src": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+    "k": "news"
+   },
    {
     "d": "2026-12-27",
     "text": "North Korean hackers used its AI, Claude, along with Google's, OpenAI's and xAI's, in a scheme the FBI says stole over $400 million in crypto. Anthropic says it closed the accounts tied to it.",
@@ -454,6 +461,13 @@
   ],
   "SKHY": [
    {
+    "d": "2026-12-30",
+    "text": "It will buy chipmaking machines worth 6.53 billion euros from ASML, a Dutch company, for delivery by the end of 2028. It says it ordered early because the machines take so long to make.",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/sk-hynix-spend-nearly-7bn-091532790.html",
+    "k": "deals"
+   },
+   {
     "d": "2026-12-29",
     "text": "Its US shares fell more than 3%. Memory prices are forecast to rise more slowly next quarter, and the Pentagon moved to take a Chinese rival, CXMT, off a blacklist.",
     "src": "Yahoo Finance",
@@ -613,6 +627,13 @@
    }
   ],
   "SPCX": [
+   {
+    "d": "2026-12-30",
+    "text": "The New York Times reported that its engineers used Anthropic's Claude to help train Grok, its own AI. Elon Musk said the amount was tiny and the dispute is settled. The share fell about 2%.",
+    "src": "The Hill",
+    "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
+    "k": "news"
+   },
    {
     "d": "2026-12-28",
     "text": "It asked the US communications regulator for permission to put 605 satellites around the Moon and on the way there, for internet, navigation and pictures. The regulator has not decided.",
@@ -1535,6 +1556,13 @@
    }
   ],
   "OURA": [
+   {
+    "d": "2026-12-30",
+    "text": "It updated its IPO papers with a full year of results: sales of $1.75 billion, up 92%, and a profit of $136.5 million. The price range is now blank, and there is no date.",
+    "src": "Stock Analysis",
+    "url": "https://stockanalysis.com/news/oura-ipo-filing-drops-price-range/",
+    "k": "papers"
+   },
    {
     "d": "2026-12-09",
     "text": "The US patent office rejected patent claims it had used to block imports of a rival's smart ring.",

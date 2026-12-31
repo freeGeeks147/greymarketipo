@@ -1,36 +1,36 @@
 {
- "date": "2026-12-30",
- "title": "Four shares began trading, and none opened below its issue price",
+ "date": "2026-12-31",
+ "title": "The first IPO of January has dates: Nexa Defence, 7 to 11 January",
  "paras": [
-  "[Supreet Chemicals](supreet-chemicals) opened at ₹153 on the NSE. Buyers had paid ₹142, so they were up about 8%. [Sagar Defence](sagar-defence-engineering) opened at ₹105 against ₹98, up 7%. The issue raised over ₹3,400 crore and had drawn less than twice its shares.",
-  "[Krishna Buildspace](krishna-buildspace) shows why the opening price is only the start. It opened at ₹138.99, above its issue price of ₹136. By noon it had dropped 5%, the most allowed in a day, and was below what IPO buyers paid. The small issue [Maharaja Polyfab](maharaja-polyfab) opened level, at ₹84.",
-  "Supreet had bids for 45 times its shares. That did not bring a big jump. [Ecofuel](ecofuel-systems-india), an SME share, opened 17% down on Tuesday after 3.9 times."
+  "[Nexa Defence](nexa-defence) makes the stands, test benches and rigs that aircraft need on the ground. It is a small issue of about ₹42 crore on the NSE's SME platform, at ₹119 to ₹125 a share. The smallest bid is two lots, which costs ₹2.5 lakh.",
+  "Sales roughly doubled to ₹53 crore last year. Almost all of it came from winning tenders, and ten customers gave 94%. The business is older than the company: it was a one-owner firm from 2015 and moved into the company only in March 2026.",
+  "No larger IPO has bidding dates for January yet."
  ],
  "more": [
   [
-   "Five issues closed for bids",
-   "[Shriram Food Industry](shriram-food-industry) ended at 12.5 times its shares, [Transline](transline-technologies) at 12.2 and [Oswal Cables](oswal-cables) at 6.1. The small issue [Conceptia](conceptia-technologies) drew 1,037 times. Allotment is due on Thursday 31 December and listing on Monday 4 January."
+   "Allotment day for four issues",
+   "Results were due today for [Oswal Cables](oswal-cables), [Shriram Food Industry](shriram-food-industry), [Transline](transline-technologies) and the small issue [Conceptia](conceptia-technologies). We found no notice that they are out yet. Look on the registrar's website with your PAN. [How to check](allotment/) Listing is due on Monday 4 January."
   ],
   [
-   "No figures for Utazzo",
-   "We could not find how many bids [Utazzo Services](utazzo-services) received. One site marks it as withdrawn and others say it closed as planned. If you applied, check with the registrar."
+   "Still no figures for Utazzo",
+   "[Utazzo Services](utazzo-services) closed on 30 December. We could not find how many bids it drew, and one site marks it as withdrawn. If you applied, check with the registrar."
   ],
   [
-   "Battery Smart files draft papers",
-   "It runs stations where drivers of electric rickshaws and scooters swap an empty battery for a full one. It wants up to ₹1,650 crore, of which ₹1,500 crore would go to the company. [Others in the queue](filings/)"
+   "A warehouse trust opened below its price",
+   "NDR InvIT, a trust that owns warehouses, began trading on 30 December at ₹140 on the BSE. Buyers had paid ₹145, so it opened 3% down. We do not follow trusts of this kind on the site."
   ],
   [
-   "Nothing dated for January yet",
-   "We found no new IPO with bidding dates in January."
+   "Smaller bids for SME issues may come by the end of March",
+   "One website reports that SEBI published the new rules on 30 December, with the ₹1 lakh minimum starting around 30 March. We could not find the official notice. Until it starts, the smallest bid stays above ₹2 lakh. [SME IPOs explained](guides/sme-ipos/)"
   ]
  ],
  "us": {
-  "title": "A record year for US IPOs, but three companies took most of the money",
+  "title": "Oura comes back with bigger sales, but no price",
   "paras": [
-   "New US companies raised about $230 billion in 2026, the most ever, according to Renaissance Capital. Three of its 125 IPOs brought in nearly 80% of that: [Anthropic](anthropic) with $81 billion, [SpaceX](spacex) with $75 billion and [SK hynix](sk-hynix) with $27 billion.",
-   "Most buyers did not share in the record. Of the 110 companies we follow, 66 were below their IPO price on 24 December. Renaissance's index of new shares rose 3% this year, against 6.1% for the S&P 500, which tracks large US companies. [Recent IPOs](us/listed/)",
-   "[SK hynix](sk-hynix) fell more than 3% on Tuesday 29 December. Memory chip prices are expected to rise more slowly next quarter. [Cerebras](cerebras-systems) faces a lawsuit over how long its chips last. The company disputes the claim.",
-   "No US IPO has a confirmed date this week. The next big lock-up date is 5 January, when about 303 million more Anthropic shares are freed. [All lock-up dates](us/lockups/) and the [queue for 2027](us/pipeline/)"
+   "[Oura](ipo/oura/), which makes the sleep-tracking ring, postponed its IPO in September. On 30 December it updated its papers. Sales rose 92% to $1.75 billion in the year to September, and it earned $136.5 million. The price range, once $40 to $44, is now blank.",
+   "[SpaceX](spacex) fell about 2% on Wednesday. The New York Times reported that its engineers had used Claude, made by [Anthropic](anthropic), to help train their own AI. Elon Musk said the amount was tiny and the dispute is over.",
+   "The wider market fell too, by about 1%. Notes from the US central bank showed most officials expect to raise interest rates again in 2027. A 15% tax on imported refined copper starts on 1 January, which matters to [mining companies](us/industries/).",
+   "US markets are closed on Friday. The next big lock-up date is 5 January, when up to 303 million more Anthropic shares are freed. [All lock-up dates](us/lockups/) and the [queue for 2027](us/pipeline/)"
   ]
  }
 }

@@ -1,6 +1,50 @@
 {
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2026-12-31",
   "ipos": [
+    {
+      "slug": "nexa-defence",
+      "name": "Nexa Defence (I)",
+      "market": "IN",
+      "board": "SME",
+      "exchange": "NSE Emerge",
+      "business": "Makes ground equipment and test rigs for aircraft and defence.",
+      "currency": "INR",
+      "low": 119,
+      "high": 125,
+      "lot": 1000,
+      "minLots": 2,
+      "size": 42.05,
+      "fresh": 42.05,
+      "ofs": 0,
+      "open": "2027-01-07",
+      "close": "2027-01-11",
+      "allotment": "2027-01-12",
+      "listing": "2027-01-14",
+      "registrar": "Bigshare Services",
+      "leads": "Diggi Corporate Advisors",
+      "notes": [
+        "Part of the issue is set aside for the market maker, a firm that must keep buying and selling the share."
+      ],
+      "check": [
+        "Some sites show a lot of 2,000 shares. Most show 1,000, with two lots as the smallest bid.",
+        "One site gives the fresh issue as ₹39.53 crore. The share counts fit ₹42.05 crore, all of it new shares.",
+        "The dates come from IPO websites. Check them on the NSE website before you apply."
+      ],
+      "sources": [
+        {
+          "name": "Draft prospectus on NSE",
+          "url": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_23092026182916_DRHP_Nexa_Defence_22-09-2026.pdf"
+        },
+        {
+          "name": "Chittorgarh",
+          "url": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/"
+        },
+        {
+          "name": "IPO Watch",
+          "url": "https://ipowatch.in/nexa-defence-ipo-details/"
+        }
+      ]
+    },
     {
       "slug": "supreet-chemicals",
       "name": "Supreet Chemicals",
@@ -540,7 +584,7 @@
       "check": [
         "One site says the lot size is not announced yet. Another shows 2,000 shares, with two lots as the smallest bid.",
         "Issue expenses and working capital figures come from one source.",
-        "We found no bid figures after it closed on 30 December. One site marks the issue as withdrawn, others say it closed as planned. Check with BSE or the registrar."
+        "We found no bid figures after it closed on 30 December. One site marks the issue as withdrawn, others still show it as closed and waiting for allotment. Check with BSE or the registrar."
       ],
       "sources": [
         {

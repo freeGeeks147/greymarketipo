@@ -1,6 +1,22 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "items": [
+  {
+   "d": "2026-12-30",
+   "g": "mine",
+   "title": "The US will tax imported copper from 1 January",
+   "text": "President Trump set a 15% tax on refined copper from abroad, rising to 30% in 2028. Copper prices jumped. Companies that dig or refine copper in the US may gain, and those that buy it will pay more.",
+   "src": "US News",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1"
+  },
+  {
+   "d": "2026-12-30",
+   "g": "bank",
+   "title": "The US central bank may raise rates again in 2027",
+   "text": "Notes from its December meeting show that almost all officials expect more rises. US shares fell about 1% that day. Higher rates make loans dearer and tend to weigh on companies that do not earn a profit yet.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  },
   {
    "d": "2026-12-29",
    "g": "ai",
