@@ -176,7 +176,7 @@ table.us td[data-l=Offer],table.us td[data-l^=Company],table.us td[data-l=Listed
 @media(max-width:44rem){table.slim{min-width:0;width:100%}table.slim th,table.slim td{padding:.6rem .5rem;font-size:.92rem}table.slim th:first-child{padding-left:.8rem;min-width:0}table.slim td:last-child,table.slim th:last-child{padding-right:.8rem}table.slim thead th{white-space:normal}}
 
 /* TradingView price box */
-.tradingview-widget-container{height:25rem!important}.tradingview-widget-container iframe{height:calc(100% - 2.6rem)!important}.tradingview-widget-copyright{font-size:.8rem;padding-top:.3rem}
+.tradingview-widget-container{height:25rem!important}.tradingview-widget-container iframe{height:calc(100% - 2.6rem)!important}
 
 /* shown only when scripts run, and with their space kept from the start so nothing jumps */
 html:not(.js) .find,html:not(.js) .tools{display:none}#shown{min-height:1.6em}.tradingview-widget-container__widget{height:calc(100% - 2.6rem)}
@@ -184,4 +184,4 @@ html:not(.js) .find,html:not(.js) .tools{display:none}#shown{min-height:1.6em}.t
 .clock .said{display:block;margin-top:.2rem;color:var(--ink)}.quiz dl{margin:1rem 0}.quiz dl div{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:.5rem 0}.quiz dt{color:var(--mute)}.quiz dd{margin:0;font-weight:650;text-align:right}
 .kinds{display:flex;flex-wrap:wrap;gap:.4rem}.kinds[hidden]{display:none}.kinds button{font:inherit;font-size:.92rem;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:.5rem .9rem;background:var(--card);color:var(--ink);cursor:pointer}.kinds button[aria-pressed=true]{background:var(--ink);color:var(--paper)}#more{cursor:pointer}
 #numbers td.r{text-align:right;white-space:normal;font-weight:600}
-form[data-since]{display:grid;gap:.9rem;max-width:30rem}form[data-since][hidden]{display:none}form[data-since] label{display:grid;gap:.3rem;font-weight:600;min-width:0}form[data-since] select{max-width:100%;min-width:0}#si-o{font-weight:600;margin:0}#board{margin-top:1rem;height:var(--h,25rem)!important}
+form[data-since]{display:grid;gap:.9rem;max-width:30rem}form[data-since][hidden]{display:none}form[data-since] label{display:grid;gap:.3rem;font-weight:600;min-width:0}form[data-since] select{max-width:100%;min-width:0}#si-o{font-weight:600;margin:0}#board iframe{color-scheme:light}#board{margin-top:1rem;height:var(--h,25rem)!important}

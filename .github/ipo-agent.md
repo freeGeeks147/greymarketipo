@@ -1,6 +1,6 @@
 # IPO data update
 
-**US price box.** `"tradingview"` in `site.config.json` switches the US pages to TradingView's free price box (`src/live.js`). The owner had it switched on on 28 December 2026, after writing to TradingView to ask if this site may use it; the answer was still awaited. If TradingView says no, set it to `false` and rebuild. Keep their logo and credit line. Never copy prices out of the box. In our own text, give every US price or return its date; never write "now trades at".
+**US price box.** `"tradingview"` in `site.config.json` switches the US pages to TradingView's free price box (`src/live.js`). The owner had it switched on on 28 December 2026, after writing to TradingView to ask if this site may use it; TradingView said yes on 30 December 2026: its boxes are free, need no agreement, and may go on all company pages. Its one condition: the TradingView credit stays visible and unchanged, so never hide, restyle or reword the logo or credit line. Some shares may be missing because of exchange rules (NYSE American is one). Never copy prices out of the box. In our own text, give every US price or return its date; never write "now trades at".
 
 > **Paused, 28 Dec 2026.** Stock Analysis, IPO Market and IPO Track do not allow bots or scripts to collect their data.
 > Do not run `scripts/us-update.js`, and do not fetch those three sites with curl or any script. Until a permitted source is in place,
