@@ -90,6 +90,39 @@
     };
     if ('IntersectionObserver' in window) { var seeTv = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { seeTv.disconnect(); fillTv(); } }, { rootMargin: '200px' }); seeTv.observe(tv); } else fillTv();
   });
+  /* prices of a whole industry in TradingView's table */
+  var bd = document.querySelector('[data-board]');
+  if (bd) {
+    var groupsB = JSON.parse(bd.dataset.board), boxB = $('board'), btn = [].slice.call(bd.querySelectorAll('button'));
+    var showB = function (k) {
+      var g = groupsB.filter(function (x) { return x.k === k; })[0]; if (!g) return;
+      btn.forEach(function (b) { b.setAttribute('aria-pressed', String(b.value === k)); });
+      [].forEach.call(document.querySelectorAll('[data-names]'), function (d) { d.hidden = d.dataset.names !== k; });
+      boxB.style.setProperty('--h', (g.l.length * 36 + 120) + 'px');
+      var credit = boxB.querySelector('.tradingview-widget-copyright'), slot = document.createElement('div'), t = document.createElement('script');
+      /* their script swaps our element for its own, so clear everything but the credit line */
+      [].slice.call(boxB.children).forEach(function (n) { if (n !== credit) n.remove(); });
+      slot.className = 'tradingview-widget-container__widget'; boxB.insertBefore(slot, credit);
+      t.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js'; t.async = true;
+      t.text = JSON.stringify({ width: '100%', height: '100%', symbolsGroups: [{ name: g.n, symbols: g.l.map(function (x) { return { name: x[0], displayName: x[1] }; }) }], showSymbolLogo: false, isTransparent: true, colorTheme: window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', locale: 'en' });
+      t.onerror = function () { slot.innerHTML = '<p>The table did not load. An ad blocker may be stopping it. Each company page has a link to its price.</p>'; };
+      boxB.appendChild(t);
+    };
+    bd.hidden = false;
+    btn.forEach(function (b) { b.addEventListener('click', function () { showB(b.value); }); });
+    var fromHash = function () { var k = location.hash.slice(1); return btn.some(function (b) { return b.value === k; }) ? k : ''; };
+    addEventListener('hashchange', function () { if (fromHash()) showB(fromHash()); });
+    showB(fromHash() || btn[0].value);
+  }
+  var since = document.querySelector('[data-since]');
+  if (since) {
+    since.hidden = false; since.addEventListener('submit', function (e) { e.preventDefault(); });
+    since.addEventListener('input', function (e) {
+      if (e.target.id === 'si-c') $('si-p').value = '';
+      var o = +$('si-c').value, p = parseFloat($('si-p').value), a = parseFloat($('si-a').value), c = (p / o - 1) * 100, m = function (v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+      $('si-o').textContent = !(p > 0 && a > 0) ? 'Type the price now to see the answer.' : m(a) + ' at the IPO price would now be ' + m(a * p / o) + '. That is ' + (Math.abs(c) < 0.05 ? 'no change' : (c > 0 ? 'up ' : 'down ') + Math.abs(c).toFixed(1) + '%') + '.';
+    });
+  }
   /* open a folded part when a link points at it */
   var unfold = function () { var t = location.hash.length > 1 && $(location.hash.slice(1)); if (t && t.tagName === 'DETAILS') { t.open = true; t.scrollIntoView(); } };
   unfold(); addEventListener('hashchange', unfold);

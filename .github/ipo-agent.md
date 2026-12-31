@@ -113,3 +113,6 @@ Every line in `us-notes.json` needs `k`: `results`, `drugs`, `deals`, `money` (s
 - `means` explains, for a beginner, why it matters and what a headline may hide, such as a profit by the company's own measure. No opinion on whether to buy, no price guesses. A share price carries its date.
 - Never copy sentences from a press release. No company may pay to appear.
 - Check the numbers against the filing or two reports. Correct the page if a deal is changed, finished or dropped.
+
+## Prices now (`us/prices/`)
+TradingView's free table, one industry at a time, with our IPO price in each name (`src/prices.js`). Nothing to update: new companies appear by themselves. Do not read, copy or store the prices from the table. The sum on the page uses only what the reader types.
