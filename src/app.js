@@ -90,23 +90,31 @@
     };
     if ('IntersectionObserver' in window) { var seeTv = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { seeTv.disconnect(); fillTv(); } }, { rootMargin: '200px' }); seeTv.observe(tv); } else fillTv();
   });
-  /* prices of a whole industry in TradingView's table */
+  /* TradingView's price table, for a list of companies */
+  var drawTable = function (box, g) {
+    box.style.setProperty('--h', (g.l.length * 36 + 120) + 'px');
+    var credit = box.querySelector('.tradingview-widget-copyright'), slot = document.createElement('div'), t = document.createElement('script');
+    /* their script swaps our element for its own, so clear everything but the credit line */
+    [].slice.call(box.children).forEach(function (n) { if (n !== credit) n.remove(); });
+    slot.className = 'tradingview-widget-container__widget'; box.insertBefore(slot, credit);
+    t.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js'; t.async = true;
+    t.text = JSON.stringify({ width: '100%', height: '100%', symbolsGroups: [{ name: g.n, symbols: g.l.map(function (x) { return { name: x[0], displayName: x[1] }; }) }], showSymbolLogo: false, isTransparent: true, colorTheme: window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', locale: 'en' });
+    t.onerror = function () { slot.innerHTML = '<p>The table did not load. An ad blocker may be stopping it. Each company page has a link to its price.</p>'; };
+    box.appendChild(t);
+  };
+  [].forEach.call(document.querySelectorAll('[data-live]'), function (box) {
+    var go = function () { drawTable(box, JSON.parse(box.dataset.live)); };
+    if ('IntersectionObserver' in window) { var seeT = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { seeT.disconnect(); go(); } }, { rootMargin: '200px' }); seeT.observe(box); } else go();
+  });
+  /* the page with every industry: buttons choose the table */
   var bd = document.querySelector('[data-board]');
   if (bd) {
-    var groupsB = JSON.parse(bd.dataset.board), boxB = $('board'), btn = [].slice.call(bd.querySelectorAll('button'));
+    var groupsB = JSON.parse(bd.dataset.board), btn = [].slice.call(bd.querySelectorAll('button'));
     var showB = function (k) {
       var g = groupsB.filter(function (x) { return x.k === k; })[0]; if (!g) return;
       btn.forEach(function (b) { b.setAttribute('aria-pressed', String(b.value === k)); });
       [].forEach.call(document.querySelectorAll('[data-names]'), function (d) { d.hidden = d.dataset.names !== k; });
-      boxB.style.setProperty('--h', (g.l.length * 36 + 120) + 'px');
-      var credit = boxB.querySelector('.tradingview-widget-copyright'), slot = document.createElement('div'), t = document.createElement('script');
-      /* their script swaps our element for its own, so clear everything but the credit line */
-      [].slice.call(boxB.children).forEach(function (n) { if (n !== credit) n.remove(); });
-      slot.className = 'tradingview-widget-container__widget'; boxB.insertBefore(slot, credit);
-      t.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js'; t.async = true;
-      t.text = JSON.stringify({ width: '100%', height: '100%', symbolsGroups: [{ name: g.n, symbols: g.l.map(function (x) { return { name: x[0], displayName: x[1] }; }) }], showSymbolLogo: false, isTransparent: true, colorTheme: window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', locale: 'en' });
-      t.onerror = function () { slot.innerHTML = '<p>The table did not load. An ad blocker may be stopping it. Each company page has a link to its price.</p>'; };
-      boxB.appendChild(t);
+      drawTable($('board'), g);
     };
     bd.hidden = false;
     btn.forEach(function (b) { b.addEventListener('click', function () { showB(b.value); }); });

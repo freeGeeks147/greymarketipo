@@ -115,4 +115,5 @@ Every line in `us-notes.json` needs `k`: `results`, `drugs`, `deals`, `money` (s
 - Check the numbers against the filing or two reports. Correct the page if a deal is changed, finished or dropped.
 
 ## Prices now (`us/prices/`)
+The front page (ten largest IPOs) and each industry page show the same kind of table through `table()` in `src/prices.js`. Pages whose sums use older prices are named in `DATED` in `src/layout.js`; if our own prices are ever updated again, change the date there.
 TradingView's free table, one industry at a time, with our IPO price in each name (`src/prices.js`). Nothing to update: new companies appear by themselves. Do not read, copy or store the prices from the table. The sum on the page uses only what the reader types.
