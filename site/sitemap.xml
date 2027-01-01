@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://usipotracker.com/start/</loc></url>
-<url><loc>https://usipotracker.com/india/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/sme/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/us/results/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/us/news/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://usipotracker.com/india/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://usipotracker.com/sme/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://usipotracker.com/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://usipotracker.com/us/results/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://usipotracker.com/us/news/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://usipotracker.com/us/listed/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/us/ai-and-software/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/us/drugs-and-biotech/</loc><lastmod>2026-12-24</lastmod></url>
@@ -41,7 +41,7 @@
 <url><loc>https://usipotracker.com/ipo/genneia/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/entrata/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/encore-global/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/us/pipeline/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://usipotracker.com/us/pipeline/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://usipotracker.com/us/lockups/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/us/lockups/anthropic/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://usipotracker.com/us/lockups/spacex/</loc><lastmod>2026-12-25</lastmod></url>
@@ -49,7 +49,7 @@
 <url><loc>https://usipotracker.com/tools/up-or-down/</loc></url>
 <url><loc>https://usipotracker.com/us/calendar/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/guides/sec-filings-explained/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://usipotracker.com/us/announcements/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://usipotracker.com/us/announcements/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://usipotracker.com/us/announcements/blackstone-amazon-data-centres/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://usipotracker.com/us/announcements/x-energy-pennsylvania-reactors/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://usipotracker.com/us/announcements/fervo-energy-government-loan/</loc><lastmod>2026-12-30</lastmod></url>
@@ -59,9 +59,9 @@
 <url><loc>https://usipotracker.com/us/announcements/once-upon-a-farm-recall/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://usipotracker.com/us/announcements/accelevation-third-quarter-2026/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://usipotracker.com/us/announcements/veradermics-hair-loss-pill-trials/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://usipotracker.com/us/prices/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://usipotracker.com/us/prices/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/lis-technologies/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://usipotracker.com/ipo/anthropic/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://usipotracker.com/ipo/anthropic/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/modern-mining/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/vvardis/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/windward-bio/</loc><lastmod>2026-12-30</lastmod></url>
@@ -169,9 +169,9 @@
 <url><loc>https://usipotracker.com/ipo/bitgo/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/aktis-oncology/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://usipotracker.com/ipo/buda-juice/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://usipotracker.com/unlocks/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/listed/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://usipotracker.com/allotment/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://usipotracker.com/unlocks/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://usipotracker.com/listed/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://usipotracker.com/allotment/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://usipotracker.com/filings/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://usipotracker.com/compare/</loc></url>
 <url><loc>https://usipotracker.com/tools/</loc></url>

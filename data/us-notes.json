@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "by": {
   "LIS": [
    {
@@ -18,6 +18,13 @@
    }
   ],
   "ANT": [
+   {
+    "d": "2027-01-01",
+    "text": "It said it wrongly sent the titles of Claude chats to Sift, a firm that checks for fraud, from June 2024 to December 2026. Full chats were not sent. A researcher had published evidence the day before, and the share fell.",
+    "src": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "k": "news"
+   },
    {
     "d": "2026-12-30",
     "text": "It is reported to have complained to SpaceX in November that its AI was being used to train a rival. Elon Musk says the matter was settled quickly. SpaceX rents Anthropic computing power, so each needs the other.",
@@ -38,20 +45,6 @@
     "src": "Stock Analysis",
     "url": "https://stockanalysis.com/news/cryptographer-says-claude-rime-copies-mithril/",
     "k": "news"
-   },
-   {
-    "d": "2026-12-23",
-    "text": "The share rose 10% in a day and took the company's value back above $2 trillion. It had just had its worst two-day fall since listing.",
-    "src": "Stock Analysis",
-    "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/",
-    "k": "news"
-   },
-   {
-    "d": "2026-12-22",
-    "text": "It tested a 14-day wait before a new AI model may help build stronger ones, so that people have more time to check it is safe.",
-    "src": "Stock Analysis",
-    "url": "https://stockanalysis.com/news/anthropic-ai-speed-limit-pilot/",
-    "k": "other"
    }
   ],
   "MDRN": [
@@ -837,6 +830,13 @@
    }
   ],
   "CBRS": [
+   {
+    "d": "2026-12-30",
+    "text": "It is running late on computing power promised to OpenAI, because the data centres are not ready. The contract has an escape clause if the delay goes on.",
+    "src": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/30/cerebras-is-running-late-on-a-20-billion-openai-deal-and-its-cto-just-sold-again/",
+    "k": "news"
+   },
    {
     "d": "2026-12-28",
     "text": "Its share fell as much as 9% during the day after a report that OpenAI, one of its largest customers, missed its own targets for the quarter. OpenAI brought in about 34% of its sales in the third quarter.",

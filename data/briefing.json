@@ -1,36 +1,36 @@
 {
- "date": "2026-12-31",
- "title": "The first IPO of January has dates: Nexa Defence, 7 to 11 January",
+ "date": "2027-01-01",
+ "title": "Allotment is out for three IPOs. They list on Monday",
  "paras": [
-  "[Nexa Defence](nexa-defence) makes the stands, test benches and rigs that aircraft need on the ground. It is a small issue of about ₹42 crore on the NSE's SME platform, at ₹119 to ₹125 a share. The smallest bid is two lots, which costs ₹2.5 lakh.",
-  "Sales roughly doubled to ₹53 crore last year. Almost all of it came from winning tenders, and ten customers gave 94%. The business is older than the company: it was a one-owner firm from 2015 and moved into the company only in March 2026.",
-  "No larger IPO has bidding dates for January yet."
+  "Reports say the results are final for [Oswal Cables](oswal-cables), [Shriram Food Industry](shriram-food-industry) and [Transline Technologies](transline-technologies). Look on the registrar's website with your PAN. [How to check](allotment/)",
+  "If you got shares, they should reach your demat account before trading starts on Monday 4 January. If you did not, the bank releases your money. Nothing was taken from it: the amount was only blocked.",
+  "In Transline's case the company receives nothing from the sale. All the shares came from existing owners."
  ],
  "more": [
   [
-   "Allotment day for four issues",
-   "Results were due today for [Oswal Cables](oswal-cables), [Shriram Food Industry](shriram-food-industry), [Transline](transline-technologies) and the small issue [Conceptia](conceptia-technologies). We found no notice that they are out yet. Look on the registrar's website with your PAN. [How to check](allotment/) Listing is due on Monday 4 January."
+   "Conceptia is due on Monday too",
+   "The small issue [Conceptia](conceptia-technologies) drew about 1,037 times the shares on offer. We could not confirm that its allotment is out."
   ],
   [
    "Still no figures for Utazzo",
-   "[Utazzo Services](utazzo-services) closed on 30 December. We could not find how many bids it drew, and one site marks it as withdrawn. If you applied, check with the registrar."
+   "[Utazzo Services](utazzo-services) closed on 30 December. Two days later we still find no bid figures and no allotment notice. If you applied, ask the registrar."
   ],
   [
-   "A warehouse trust opened below its price",
-   "NDR InvIT, a trust that owns warehouses, began trading on 30 December at ₹140 on the BSE. Buyers had paid ₹145, so it opened 3% down. We do not follow trusts of this kind on the site."
+   "Next to open: one small issue",
+   "[Nexa Defence](nexa-defence) opens on Thursday 7 January at ₹119 to ₹125. No larger IPO has a January opening date yet."
   ],
   [
-   "Smaller bids for SME issues may come by the end of March",
-   "One website reports that SEBI published the new rules on 30 December, with the ₹1 lakh minimum starting around 30 March. We could not find the official notice. Until it starts, the smallest bid stays above ₹2 lakh. [SME IPOs explained](guides/sme-ipos/)"
+   "The new SME rules are official",
+   "SEBI published them on 30 December. The smallest bid falls from above ₹2 lakh to ₹1 lakh. Most reports put the start around 30 March, though one says 30 days. Until then the old minimum applies. [SME IPOs explained](guides/sme-ipos/)"
   ]
  ],
  "us": {
-  "title": "Oura comes back with bigger sales, but no price",
+  "title": "A new US law bars the best AI chips from China",
   "paras": [
-   "[Oura](ipo/oura/), which makes the sleep-tracking ring, postponed its IPO in September. On 30 December it updated its papers. Sales rose 92% to $1.75 billion in the year to September, and it earned $136.5 million. The price range, once $40 to $44, is now blank.",
-   "[SpaceX](spacex) fell about 2% on Wednesday. The New York Times reported that its engineers had used Claude, made by [Anthropic](anthropic), to help train their own AI. Elon Musk said the amount was tiny and the dispute is over.",
-   "The wider market fell too, by about 1%. Notes from the US central bank showed most officials expect to raise interest rates again in 2027. A 15% tax on imported refined copper starts on 1 January, which matters to [mining companies](us/industries/).",
-   "US markets are closed on Friday. The next big lock-up date is 5 January, when up to 303 million more Anthropic shares are freed. [All lock-up dates](us/lockups/) and the [queue for 2027](us/pipeline/)"
+   "The law took effect on 1 January without President Trump's signature. The government must now refuse licences for the most advanced AI chips, where before it could choose. It matters to chip makers such as [Cerebras](cerebras-systems), and to every [AI company](us/ai-and-software/) that buys chips.",
+   "[Anthropic](anthropic) said on 1 January that it had wrongly sent the titles of Claude chats to an outside fraud-checking firm for two and a half years. Full chats were not sent. Its share fell on Thursday, after a researcher published evidence.",
+   "US shares fell for a fourth day on 31 December, by about 1%. Oil rose on reports that the US may strike Iran, and copper jumped almost 10% ahead of the new import tax.",
+   "Markets are closed today and open again on Monday 4 January. On Tuesday up to 303 million more Anthropic shares are freed. [All lock-up dates](us/lockups/) and the [queue for 2027](us/pipeline/)"
   ]
  }
 }

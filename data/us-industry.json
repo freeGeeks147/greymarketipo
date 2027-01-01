@@ -1,6 +1,30 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "items": [
+  {
+   "d": "2027-01-01",
+   "g": "ai",
+   "title": "A US law now bars the best AI chips from China",
+   "text": "It took effect on 1 January without President Trump's signature. The government must refuse licences for the most advanced AI chips. Simpler ones can still be sold to China, with limits. Until now these limits were rules that an official could change.",
+   "src": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law"
+  },
+  {
+   "d": "2027-01-01",
+   "g": "bio",
+   "title": "Medicare starts paying less for 15 more medicines",
+   "text": "Medicare is the US health scheme for older people. From 1 January it pays prices it negotiated, 38% to 85% below the 2024 list prices. Ozempic and Wegovy are on the list. Young drug companies watch this, because it can limit what a successful medicine earns later.",
+   "src": "Quartz",
+   "url": "https://qz.com/15-drugs-getting-medicare-price-cuts-2027"
+  },
+  {
+   "d": "2026-12-31",
+   "g": "mine",
+   "title": "Copper jumped almost 10% in New York in one day",
+   "text": "Traders reacted to the new US tax on imported refined copper. Shares of US copper producers rose while the rest of the market fell.",
+   "src": "Benzinga",
+   "url": "https://www.newsbreak.com/benzinga-520061/5101197083442-s-p-500-slides-1-on-final-day-of-2026-as-copper-soars-oil-jumps-stock-market-today"
+  },
   {
    "d": "2026-12-30",
    "g": "mine",
